@@ -4,7 +4,13 @@ An A2→B2 German acquisition engine. Local-first, offline, no backend, no
 accounts, no telemetry, no network calls at runtime. Your progress is a database
 on your own machine and one JSON file you can export at any time.
 
-Runs as a website, or as a 1.8 MB native macOS app.
+## Try it
+
+**[Open it in your browser →](https://themodelstudent.github.io/sprachwerk/)**  Nothing to install. Works on any machine.
+
+**[Download the macOS app →](https://github.com/TheModelStudent/sprachwerk/releases/latest)**  2 MB, runs offline.
+
+> On first launch macOS will say it cannot verify the developer, because the app is signed but not notarized through Apple's paid Developer Program. **Right-click the app → Open → Open.** Once only.
 
 Built to the spec in [`01_WEBSITE_SPEC.md`](01_WEBSITE_SPEC.md). The
 architecture and the reasoning behind each decision are in

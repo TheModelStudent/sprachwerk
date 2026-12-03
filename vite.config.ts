@@ -21,8 +21,18 @@ import { fileURLToPath, URL } from 'node:url';
  */
 const isAppTarget = process.env.SPRACHWERK_TARGET === 'app';
 
+/**
+ * GitHub Pages serves a project site from a subpath (/sprachwerk/), not from the
+ * domain root, so the base, the manifest start_url and the service-worker scope
+ * all have to agree with it. Getting one of them wrong gives a page that loads
+ * and then 404s every asset.
+ */
+const rawBase = process.env.SPRACHWERK_BASE?.trim();
+const stripped = rawBase?.replace(/^\/+|\/+$/g, '') ?? '';
+const webBase = stripped === '' ? '/' : `/${stripped}/`;
+
 export default defineConfig({
-  base: isAppTarget ? './' : '/',
+  base: isAppTarget ? './' : webBase,
   build: isAppTarget ? { outDir: 'dist-app', emptyOutDir: true } : {},
   plugins: [
     react(),
@@ -35,7 +45,7 @@ export default defineConfig({
         injectRegister: 'auto',
         workbox: {
           globPatterns: ['**/*.{js,css,html,svg,woff2}'],
-          navigateFallback: 'index.html',
+          navigateFallback: webBase + 'index.html',
           cleanupOutdatedCaches: true,
         },
         manifest: {
@@ -45,7 +55,8 @@ export default defineConfig({
           theme_color: '#0b0d10',
           background_color: '#0b0d10',
           display: 'standalone',
-          start_url: '/',
+          start_url: webBase,
+          scope: webBase,
         },
       }),
     ]),

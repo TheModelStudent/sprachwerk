@@ -1,0 +1,70 @@
+# Builds the web version and publishes it to GitHub Pages on every push to main.
+#
+# This exists so the app can be tried without installing anything: no download,
+# no Gatekeeper prompt, and it works on Windows and Linux too, which the macOS
+# build obviously does not.
+#
+# The base path is not hardcoded. A project site is served from /<repo>/ rather
+# than from the domain root, so `configure-pages` reports the real base and the
+# build is told about it; vite.config.ts normalises the slashes. Hardcoding it
+# breaks the moment the repository is renamed, and the failure looks like a page
+# that loads and then 404s every asset.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never let two deploys race; queue instead of cancelling, so the last push wins.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      # Content is validated and the suite is run here too, so a broken build is
+      # never published.
+      - name: Validate content and run tests
+        run: npm run check
+
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Build
+        run: npm run build
+        env:
+          SPRACHWERK_BASE: ${{ steps.pages.outputs.base_path }}
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
