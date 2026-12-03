@@ -4,6 +4,13 @@ import { GenderLegend } from '../../components/GenderChip';
 import { exportProgress, importProgress, suggestedFilename } from '../../db/transfer';
 import { saveJson } from '../../lib/download';
 import {
+  formatBytes,
+  PERSIST_COPY,
+  requestPersistence,
+  storageStatus,
+  type StorageStatus,
+} from '../../db/persist';
+import {
   germanVoices,
   isSupported,
   loadVoices,
@@ -75,12 +82,32 @@ export function SettingsPage() {
   const [voices, setVoices] = useState<VoiceOption[]>([]);
   const [status, setStatus] = useState<{ tone: 'ok' | 'bad'; text: string } | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
+  const [storage, setStorage] = useState<StorageStatus | null>(null);
 
   useEffect(() => {
     void loadVoices().then(setVoices);
   }, []);
 
+  // Read-only. main.tsx already asked for persistence at boot; asking again
+  // here would re-prompt in Firefox on every visit to this page.
+  useEffect(() => {
+    void storageStatus().then(setStorage);
+  }, []);
+
   const de = germanVoices(voices);
+
+  const handleProtect = async (): Promise<void> => {
+    const next = await requestPersistence();
+    setStorage(next);
+    setStatus(
+      next.state === 'persistent'
+        ? { tone: 'ok', text: 'Storage is now protected from automatic deletion.' }
+        : {
+            tone: 'bad',
+            text: 'The browser declined. Install this as an app (or use the macOS build) and try again — browsers grant persistence far more readily to installed apps. Export regularly either way.',
+          },
+    );
+  };
 
   const handleExport = async (): Promise<void> => {
     saveJson(await exportProgress(), suggestedFilename());
@@ -258,6 +285,32 @@ export function SettingsPage() {
         <div className="border-b border-ink-800 py-3">
           <div className="label">Your data</div>
         </div>
+
+        {/* Whether the browser may delete this data is the single most
+            consequential fact about it, and until now it was invisible. It sits
+            above export because it is the reason export matters. */}
+        <Row
+          label="Storage"
+          hint={storage ? PERSIST_COPY[storage.state].detail : 'Checking…'}
+        >
+          <div className="flex items-center gap-3">
+            {storage && (
+              <span className={`font-mono text-2xs ${PERSIST_COPY[storage.state].tone}`}>
+                {PERSIST_COPY[storage.state].glyph} {PERSIST_COPY[storage.state].label}
+              </span>
+            )}
+            {storage?.usage != null && (
+              <span className="font-mono text-2xs text-ink-500">{formatBytes(storage.usage)}</span>
+            )}
+            {/* Only 'best-effort' can be acted on. In the macOS app the answer
+                is already yes, and 'unsupported' means there is no API to ask. */}
+            {storage?.state === 'best-effort' && (
+              <button type="button" className="btn" onClick={() => void handleProtect()}>
+                Protect
+              </button>
+            )}
+          </div>
+        </Row>
 
         <Row
           label="Export progress"

@@ -675,6 +675,21 @@ final class Controller: NSObject, NSApplicationDelegate, WKNavigationDelegate,
         out.voicesTotal = voices.length;
         out.voicesGerman = voices.filter((x) => (x.lang || '').toLowerCase().startsWith('de')).map((x) => x.name);
 
+        // Is this origin's storage evictable? The web build has to ask the
+        // browser for persistence and is often refused; a WKWebView app's data
+        // lives in the app container, so the answer should differ. Settings
+        // shows this to the learner, so it must be measured, not assumed.
+        try {
+          out.storageApi = !!(navigator.storage && navigator.storage.persist);
+          if (out.storageApi) {
+            out.persistedBefore = await navigator.storage.persisted();
+            out.persistReturned = await navigator.storage.persist();
+            out.persistedAfter = await navigator.storage.persisted();
+            const est = await navigator.storage.estimate();
+            out.quotaMB = Math.round((est.quota || 0) / 1048576);
+          }
+        } catch (e) { out.storageApi = 'threw: ' + String(e); }
+
         // Persistence: write a marker once, then report it on every later run.
         try {
           const db = await new Promise((res, rej) => {
@@ -729,6 +744,20 @@ final class Controller: NSObject, NSApplicationDelegate, WKNavigationDelegate,
           });
           out.routes[route] = ok;
         }
+        // Settings now reports whether storage is evictable, and that report is
+        // decided from location.protocol. Read back what it actually says, so a
+        // regression that tells a native-app user their data is "At risk"
+        // cannot ship silently.
+        try {
+          location.hash = "#/settings";
+          await new Promise((r) => setTimeout(r, 900));
+          const text = (document.body.innerText || "").replace(/\\s+/g, " ");
+          const at = text.indexOf("Storage");
+          out.storageRow = at < 0 ? null : text.slice(at, at + 180);
+          out.protectButton = [...document.querySelectorAll("button")]
+            .some((b) => (b.textContent || "").trim() === "Protect");
+        } catch (e) { out.storageRowError = String(e); }
+
         location.hash = "#/";
         out.cspViolations = (window.__cspViolations || []).slice(0, 8);
         out.errorsAfterWalk = (window.__probeErrors || []).slice(0, 8);

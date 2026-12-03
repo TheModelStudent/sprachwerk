@@ -901,7 +901,7 @@ are B1 by definition. They are labelled honestly rather than mislabelled A2.
 
 ## Testing
 
-566 tests. The two files that matter most are `engine/grader.test.ts` and
+574 tests. The two files that matter most are `engine/grader.test.ts` and
 `srs/fsrs.test.ts`, because a silent bug in either costs weeks of study time
 before it is noticed.
 

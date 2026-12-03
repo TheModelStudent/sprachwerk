@@ -66,7 +66,7 @@ in [`macos/README.md`](macos/README.md).
 | `npm run dev` | dev server |
 | `npm run check` | validate content + typecheck + tests |
 | `npm run validate:content` | zod-validate `/content`, with skill-tag coverage |
-| `npm test` | vitest (566 tests) |
+| `npm test` | vitest (574 tests) |
 | `npm run build` | typecheck, production build, service worker |
 | `npm run app` | build the macOS app |
 | `npm run stats` | lexicon coverage and the highest-value words to add next |

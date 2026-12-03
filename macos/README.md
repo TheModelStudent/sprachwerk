@@ -103,9 +103,27 @@ What they reported on the shipped build:
 | microphone | `audio/mp4`, 31,706 bytes, stored and read back byte-identical |
 | speech synthesis | `de-DE` utterance fires `start` and `boundary` |
 | persistence | marker survives quit, relaunch, and a full rebuild |
+| storage quota | 19,661 MB, against 1,589 MB for the same build in a browser |
+| Settings storage row | reports the app container; no Protect button offered |
 
 `--probe` writes a marker on its first run and reports it on every later run, so
 running it twice is the persistence proof.
+
+### `navigator.storage.persisted()` is false here, and it is wrong
+
+The probe measures `persistedBefore: false`, `persistReturned: false`,
+`persistedAfter: false` — and, in the same run, a marker written by a launch two
+hours earlier. WKWebView answers "not persistent" while the data plainly
+persists, because the flag describes browser eviction and this is an app
+container: the database lives in `~/Library/WebKit/com.sprachwerk.app` and
+nothing reclaims it.
+
+Taking the flag at face value would have shipped a native app that tells its own
+user their progress is at risk and that Safari will delete it in seven days,
+with a button advising them to install the macOS app they are already running.
+`src/db/persist.ts` therefore branches on `location.protocol === 'sprachwerk:'`
+rather than on the flag, and the probe reads the Settings row back so that
+regression cannot ship quietly.
 
 `--probe-mic` runs in the foreground on purpose. Run as a background
 (`.accessory`) process it timed out with no prompt and no rejection; in the
