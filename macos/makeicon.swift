@@ -1,70 +1,92 @@
-// Draws the app icon and writes an .icns, using only system frameworks.
+// Draws the app icon and writes an .iconset, using only system frameworks.
 //
-// The mark is the app's own iconography: the three gender shapes (■ ● ▲) in the
-// der/die/das hues from tailwind.config.js. That convention is the one piece of
-// colour the app spends anywhere, so the icon is the product rather than a
-// decoration — and it stays legible at 16px because the shapes differ, not just
-// the hues.
+// THE MARK IS ß — the Eszett.
+//
+// It is the one letter used by no other living language, so it reads as
+// "German" at a glance even to someone who has never studied the language.
+// That is the whole job of an icon in a Dock: say what the thing is before the
+// label is read.
+//
+// An earlier version used the app's three gender shapes (square, circle,
+// triangle in der/die/das hues). That was wrong, and the reason is worth
+// keeping: it only meant something to someone who already knew the app's
+// internal colour convention. An icon has to work on a stranger, and to a
+// stranger it was three random shapes.
+//
+// Scale is the constraint. At 16pt in a Dock or a Finder list, detail is noise,
+// so this is one glyph, one colour, high contrast, and nothing else.
 import AppKit
+import CoreText
 
 let out = CommandLine.arguments.count > 1 ? CommandLine.arguments[1] : "icon.iconset"
 try? FileManager.default.createDirectory(atPath: out, withIntermediateDirectories: true)
 
-let bg   = NSColor(srgbRed: 0x0b/255, green: 0x0d/255, blue: 0x10/255, alpha: 1)
-let edge = NSColor(srgbRed: 0x2a/255, green: 0x31/255, blue: 0x3a/255, alpha: 1)
-let der  = NSColor(srgbRed: 0x60/255, green: 0xa5/255, blue: 0xfa/255, alpha: 1)
-let die  = NSColor(srgbRed: 0xf8/255, green: 0x71/255, blue: 0x71/255, alpha: 1)
-let das  = NSColor(srgbRed: 0x4a/255, green: 0xde/255, blue: 0x80/255, alpha: 1)
+// The app's own palette (tailwind.config.js).
+let top    = NSColor(srgbRed: 0x1a/255, green: 0x20/255, blue: 0x27/255, alpha: 1)
+let bottom = NSColor(srgbRed: 0x0b/255, green: 0x0d/255, blue: 0x10/255, alpha: 1)
+let edge   = NSColor(srgbRed: 0x39/255, green: 0x42/255, blue: 0x4d/255, alpha: 1)
+let glyph  = NSColor(srgbRed: 0xf4/255, green: 0xf6/255, blue: 0xf8/255, alpha: 1)
+
+/// The ß is drawn large and optically centred. Its own bounding box is used
+/// rather than the font's line metrics: ascender/descender padding differs per
+/// family, and centring on those leaves the glyph visibly high in the tile.
+func bestFont(ofSize size: CGFloat) -> NSFont {
+    // Not every system carries every face, so fall back rather than crash.
+    for name in ["Helvetica Neue Bold", "HelveticaNeue-Bold", "Arial Bold", "Arial-BoldMT"] {
+        if let font = NSFont(name: name, size: size) { return font }
+    }
+    return NSFont.systemFont(ofSize: size, weight: .bold)
+}
 
 func draw(_ px: Int) -> Data {
-  let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: px, pixelsHigh: px,
-    bitsPerSample: 8, samplesPerPixel: 4, hasAlpha: true, isPlanar: false,
-    colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)!
-  NSGraphicsContext.saveGraphicsState()
-  NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: rep)
-  let s = CGFloat(px)
+    let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: px, pixelsHigh: px,
+        bitsPerSample: 8, samplesPerPixel: 4, hasAlpha: true, isPlanar: false,
+        colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)!
+    NSGraphicsContext.saveGraphicsState()
+    NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: rep)
+    let s = CGFloat(px)
 
-  // macOS rounded-rect mask, inset like a system icon.
-  let inset = s * 0.055
-  let body = NSRect(x: inset, y: inset, width: s - inset*2, height: s - inset*2)
-  let path = NSBezierPath(roundedRect: body, xRadius: s * 0.2234, yRadius: s * 0.2234)
-  bg.setFill(); path.fill()
-  edge.setStroke(); path.lineWidth = max(1, s * 0.006); path.stroke()
+    // macOS rounded-rect tile, inset the way a system icon is.
+    let inset = s * 0.055
+    let body = NSRect(x: inset, y: inset, width: s - inset * 2, height: s - inset * 2)
+    let tile = NSBezierPath(roundedRect: body, xRadius: s * 0.2234, yRadius: s * 0.2234)
 
-  // Three shapes on a diagonal: square, circle, triangle.
-  let u = s * 0.165            // shape size
-  let cx = s * 0.5, cy = s * 0.5
-  let step = s * 0.175
+    // A flat fill looks dead next to real app icons; this is a very shallow
+    // top-to-bottom lift, not a glossy gradient.
+    tile.addClip()
+    NSGradient(starting: top, ending: bottom)?.draw(in: body, angle: -90)
+    NSGraphicsContext.restoreGraphicsState()
 
-  func centred(_ x: CGFloat, _ y: CGFloat) -> NSRect {
-    NSRect(x: x - u/2, y: y - u/2, width: u, height: u)
-  }
+    NSGraphicsContext.saveGraphicsState()
+    NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: rep)
+    edge.setStroke()
+    tile.lineWidth = max(1, s * 0.005)
+    tile.stroke()
 
-  der.setFill()
-  NSBezierPath(roundedRect: centred(cx - step, cy + step), xRadius: u*0.14, yRadius: u*0.14).fill()
+    // --- the glyph -----------------------------------------------------------
+    let font = bestFont(ofSize: s * 0.62)
+    let attrs: [NSAttributedString.Key: Any] = [.font: font, .foregroundColor: glyph]
+    let text = NSAttributedString(string: "ß", attributes: attrs)
 
-  die.setFill()
-  NSBezierPath(ovalIn: centred(cx, cy)).fill()
+    // Measure the INK, not the line box. CTLineGetBoundsWithOptions with
+    // .useGlyphPathBounds returns the tight outline box; the font's own line
+    // metrics carry ascender/descender padding that differs per family and
+    // would leave the glyph visibly high in the tile.
+    let line = CTLineCreateWithAttributedString(text)
+    let ink = CTLineGetBoundsWithOptions(line, .useGlyphPathBounds)
+    guard let ctx = NSGraphicsContext.current?.cgContext else { fatalError("no context") }
+    ctx.textPosition = CGPoint(x: (s - ink.width) / 2 - ink.minX,
+                               y: (s - ink.height) / 2 - ink.minY)
+    CTLineDraw(line, ctx)
 
-  das.setFill()
-  let t = centred(cx + step, cy - step)
-  let tri = NSBezierPath()
-  tri.move(to: NSPoint(x: t.midX, y: t.maxY))
-  tri.line(to: NSPoint(x: t.minX, y: t.minY))
-  tri.line(to: NSPoint(x: t.maxX, y: t.minY))
-  tri.close()
-  tri.fill()
-
-  NSGraphicsContext.restoreGraphicsState()
-  return rep.representation(using: .png, properties: [:])!
+    NSGraphicsContext.restoreGraphicsState()
+    return rep.representation(using: .png, properties: [:])!
 }
 
-// The sizes iconutil demands.
-for (px, name) in [(16,"16x16"),(32,"16x16@2x"),(32,"32x32"),(64,"32x32@2x"),
-                   (128,"128x128"),(256,"128x128@2x"),(256,"256x256"),
-                   (512,"256x256@2x"),(512,"512x512"),(1024,"512x512@2x")] {
-  try! draw(px).write(to: URL(fileURLToPath: "\(out)/icon_\(name).png"))
+// The sizes iconutil demands. The directory must end in .iconset.
+for (px, name) in [(16, "16x16"), (32, "16x16@2x"), (32, "32x32"), (64, "32x32@2x"),
+                   (128, "128x128"), (256, "128x128@2x"), (256, "256x256"),
+                   (512, "256x256@2x"), (512, "512x512"), (1024, "512x512@2x")] {
+    try! draw(px).write(to: URL(fileURLWithPath: "\(out)/icon_\(name).png"))
 }
 print("wrote \(out)")
-
-extension URL { init(fileURLToPath p: String) { self.init(fileURLWithPath: p) } }
