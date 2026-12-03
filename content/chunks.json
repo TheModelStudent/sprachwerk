@@ -1,0 +1,922 @@
+{
+ "version": "2026-07-26.1",
+ "description": "B2 discourse chunks (SPEC §3.7). These are learned as WHOLE UNITS, not assembled from grammar, because that is how fluent speakers actually deploy them — retrieving 'Es kommt darauf an, ob' as one item costs nothing, while building it from ankommen + auf + Akkusativ costs a whole clause of thinking time. They are the scaffolding a speaking exam is graded on.",
+ "groups": [
+  {
+   "id": "meinung",
+   "label": "Opinion",
+   "why": "Saying what you think without saying 'ich denke' six times."
+  },
+  {
+   "id": "abwaegen",
+   "label": "Weighing up",
+   "why": "The two-sided structures that separate a B2 answer from a B1 one."
+  },
+  {
+   "id": "begruenden",
+   "label": "Giving reasons",
+   "why": "Causal chains that do not repeat weil eleven times."
+  },
+  {
+   "id": "einschraenken",
+   "label": "Hedging and limiting",
+   "why": "How to be less than certain without sounding vague."
+  },
+  {
+   "id": "gliedern",
+   "label": "Structuring",
+   "why": "Signposts that make a spoken answer sound planned."
+  },
+  {
+   "id": "gespraech",
+   "label": "Conversation",
+   "why": "The phrases that keep a real conversation moving."
+  },
+  {
+   "id": "schriftlich",
+   "label": "Formal writing",
+   "why": "Letter and report register — the Schreiben task."
+  },
+  {
+   "id": "erzaehlen",
+   "label": "Narrating",
+   "why": "Time and sequence in a spoken story."
+  }
+ ],
+ "chunks": [
+  {
+   "id": "ch001",
+   "group": "meinung",
+   "phrase": "Meiner Meinung nach …",
+   "gloss": "In my opinion …",
+   "example": "Meiner Meinung nach sollte man mehr investieren.",
+   "note": "Takes no dass and no comma — the sentence continues with normal V2 order."
+  },
+  {
+   "id": "ch002",
+   "group": "meinung",
+   "phrase": "Ich bin der Ansicht, dass …",
+   "gloss": "I take the view that …",
+   "example": "Ich bin der Ansicht, dass sich das lohnt.",
+   "note": "Verb-final after dass."
+  },
+  {
+   "id": "ch003",
+   "group": "meinung",
+   "phrase": "Ich bin überzeugt, dass …",
+   "gloss": "I'm convinced that …",
+   "example": "Ich bin überzeugt, dass es funktioniert."
+  },
+  {
+   "id": "ch004",
+   "group": "meinung",
+   "phrase": "Aus meiner Sicht …",
+   "gloss": "From my point of view …",
+   "example": "Aus meiner Sicht ist das zu teuer.",
+   "note": "Fills the Vorfeld, so the verb comes next and the subject after it."
+  },
+  {
+   "id": "ch005",
+   "group": "meinung",
+   "phrase": "Ich halte das für …",
+   "gloss": "I consider that …",
+   "example": "Ich halte das für einen Fehler.",
+   "note": "halten für + Akkusativ. Never halten als."
+  },
+  {
+   "id": "ch006",
+   "group": "meinung",
+   "phrase": "Ich vertrete den Standpunkt, dass …",
+   "gloss": "I hold the position that …",
+   "example": "Ich vertrete den Standpunkt, dass Bildung kostenlos sein sollte."
+  },
+  {
+   "id": "ch007",
+   "group": "meinung",
+   "phrase": "Soweit ich weiß, …",
+   "gloss": "As far as I know …",
+   "example": "Soweit ich weiß, ist der Laden sonntags zu.",
+   "note": "Verb-final inside the soweit clause, then inversion."
+  },
+  {
+   "id": "ch008",
+   "group": "meinung",
+   "phrase": "Wenn ich ehrlich bin, …",
+   "gloss": "If I'm honest …",
+   "example": "Wenn ich ehrlich bin, überzeugt mich das nicht."
+  },
+  {
+   "id": "ch009",
+   "group": "meinung",
+   "phrase": "Ich würde sagen, dass …",
+   "gloss": "I'd say that …",
+   "example": "Ich würde sagen, dass beide recht haben.",
+   "note": "Konjunktiv II softens the claim."
+  },
+  {
+   "id": "ch010",
+   "group": "meinung",
+   "phrase": "Persönlich finde ich …",
+   "gloss": "Personally I find …",
+   "example": "Persönlich finde ich das übertrieben."
+  },
+  {
+   "id": "ch011",
+   "group": "meinung",
+   "phrase": "Es scheint mir, dass …",
+   "gloss": "It seems to me that …",
+   "example": "Es scheint mir, dass wir uns missverstehen."
+  },
+  {
+   "id": "ch012",
+   "group": "meinung",
+   "phrase": "Ich neige zu der Auffassung, dass …",
+   "gloss": "I incline to the view that …",
+   "example": "Ich neige zu der Auffassung, dass es keinen Königsweg gibt.",
+   "note": "Formal register — written argument, not conversation."
+  },
+  {
+   "id": "ch013",
+   "group": "abwaegen",
+   "phrase": "Einerseits … andererseits …",
+   "gloss": "On the one hand … on the other …",
+   "example": "Einerseits ist es teuer, andererseits spart man Zeit.",
+   "note": "Both halves trigger inversion."
+  },
+  {
+   "id": "ch014",
+   "group": "abwaegen",
+   "phrase": "Auf der einen Seite … auf der anderen Seite …",
+   "gloss": "On one side … on the other …",
+   "example": "Auf der einen Seite lockt das Geld, auf der anderen Seite fehlt die Zeit."
+  },
+  {
+   "id": "ch015",
+   "group": "abwaegen",
+   "phrase": "Zwar … aber …",
+   "gloss": "Admittedly … but …",
+   "example": "Das Zimmer ist zwar klein, aber sehr hell.",
+   "note": "Concede first, then object. Makes an opinion sound considered."
+  },
+  {
+   "id": "ch016",
+   "group": "abwaegen",
+   "phrase": "Es kommt darauf an, ob …",
+   "gloss": "It depends on whether …",
+   "example": "Es kommt darauf an, ob wir genug Zeit haben.",
+   "note": "ankommen auf + Akkusativ, with darauf pointing forward at the clause."
+  },
+  {
+   "id": "ch017",
+   "group": "abwaegen",
+   "phrase": "Das hängt davon ab, wie …",
+   "gloss": "That depends on how …",
+   "example": "Das hängt davon ab, wie viel es kostet.",
+   "note": "abhängen von + Dativ."
+  },
+  {
+   "id": "ch018",
+   "group": "abwaegen",
+   "phrase": "Im Vergleich dazu …",
+   "gloss": "In comparison …",
+   "example": "Im Vergleich dazu ist die Bahn günstig."
+  },
+  {
+   "id": "ch019",
+   "group": "abwaegen",
+   "phrase": "Im Gegensatz dazu …",
+   "gloss": "In contrast …",
+   "example": "Im Gegensatz dazu wirkt die zweite Lösung durchdacht."
+  },
+  {
+   "id": "ch020",
+   "group": "abwaegen",
+   "phrase": "Dagegen spricht, dass …",
+   "gloss": "The argument against is that …",
+   "example": "Dagegen spricht, dass niemand die Kosten trägt."
+  },
+  {
+   "id": "ch021",
+   "group": "abwaegen",
+   "phrase": "Dafür spricht, dass …",
+   "gloss": "The argument for is that …",
+   "example": "Dafür spricht, dass es sofort wirkt."
+  },
+  {
+   "id": "ch022",
+   "group": "abwaegen",
+   "phrase": "Ein Vorteil davon ist, dass …",
+   "gloss": "One advantage is that …",
+   "example": "Ein Vorteil davon ist, dass man flexibel bleibt."
+  },
+  {
+   "id": "ch023",
+   "group": "abwaegen",
+   "phrase": "Ein Nachteil dabei ist, dass …",
+   "gloss": "One drawback is that …",
+   "example": "Ein Nachteil dabei ist, dass die Qualität leidet."
+  },
+  {
+   "id": "ch024",
+   "group": "abwaegen",
+   "phrase": "Je … desto …",
+   "gloss": "The … the …",
+   "example": "Je mehr man übt, desto leichter fällt es.",
+   "note": "je-clause is verb-final; desto-clause puts the comparative first."
+  },
+  {
+   "id": "ch025",
+   "group": "abwaegen",
+   "phrase": "Sowohl … als auch …",
+   "gloss": "Both … and …",
+   "example": "Sie spricht sowohl Deutsch als auch Russisch."
+  },
+  {
+   "id": "ch026",
+   "group": "abwaegen",
+   "phrase": "Weder … noch …",
+   "gloss": "Neither … nor …",
+   "example": "Das ist weder billig noch schnell.",
+   "note": "Already negative — never add nicht."
+  },
+  {
+   "id": "ch027",
+   "group": "abwaegen",
+   "phrase": "Nicht nur …, sondern auch …",
+   "gloss": "Not only … but also …",
+   "example": "Das ist nicht nur billig, sondern auch schnell."
+  },
+  {
+   "id": "ch028",
+   "group": "abwaegen",
+   "phrase": "Trotz allem …",
+   "gloss": "In spite of everything …",
+   "example": "Trotz allem hat es funktioniert."
+  },
+  {
+   "id": "ch029",
+   "group": "begruenden",
+   "phrase": "Das liegt daran, dass …",
+   "gloss": "That's because …",
+   "example": "Das liegt daran, dass die Mieten steigen.",
+   "note": "liegen an + Dativ, with daran pointing forward."
+  },
+  {
+   "id": "ch030",
+   "group": "begruenden",
+   "phrase": "Der Grund dafür ist, dass …",
+   "gloss": "The reason for that is that …",
+   "example": "Der Grund dafür ist, dass niemand zuständig war."
+  },
+  {
+   "id": "ch031",
+   "group": "begruenden",
+   "phrase": "Das führt dazu, dass …",
+   "gloss": "That leads to …",
+   "example": "Das führt dazu, dass viele wegziehen.",
+   "note": "führen zu + Dativ."
+  },
+  {
+   "id": "ch032",
+   "group": "begruenden",
+   "phrase": "Daraus folgt, dass …",
+   "gloss": "It follows that …",
+   "example": "Daraus folgt, dass wir umplanen müssen."
+  },
+  {
+   "id": "ch033",
+   "group": "begruenden",
+   "phrase": "Aus diesem Grund …",
+   "gloss": "For this reason …",
+   "example": "Aus diesem Grund haben wir abgesagt.",
+   "note": "Fills the Vorfeld — the subject moves behind the verb."
+  },
+  {
+   "id": "ch034",
+   "group": "begruenden",
+   "phrase": "Infolgedessen …",
+   "gloss": "As a result …",
+   "example": "Infolgedessen mussten wir warten.",
+   "note": "Formal. Triggers inversion."
+  },
+  {
+   "id": "ch035",
+   "group": "begruenden",
+   "phrase": "Das hat zur Folge, dass …",
+   "gloss": "That has the consequence that …",
+   "example": "Das hat zur Folge, dass die Kosten steigen."
+  },
+  {
+   "id": "ch036",
+   "group": "begruenden",
+   "phrase": "Angesichts der Tatsache, dass …",
+   "gloss": "Given the fact that …",
+   "example": "Angesichts der Tatsache, dass niemand kam, sagten wir ab."
+  },
+  {
+   "id": "ch037",
+   "group": "begruenden",
+   "phrase": "Es liegt auf der Hand, dass …",
+   "gloss": "It's obvious that …",
+   "example": "Es liegt auf der Hand, dass das nicht reicht."
+  },
+  {
+   "id": "ch038",
+   "group": "begruenden",
+   "phrase": "Dadurch, dass …",
+   "gloss": "By the fact that …",
+   "example": "Dadurch, dass alle mithelfen, geht es schneller."
+  },
+  {
+   "id": "ch039",
+   "group": "begruenden",
+   "phrase": "Deshalb / Deswegen …",
+   "gloss": "That's why …",
+   "example": "Es regnete. Deshalb blieben wir zu Hause.",
+   "note": "Adverb, not conjunction — never deshalb ich gehe."
+  },
+  {
+   "id": "ch040",
+   "group": "begruenden",
+   "phrase": "Somit …",
+   "gloss": "Thus …",
+   "example": "Somit ist die Frage geklärt."
+  },
+  {
+   "id": "ch041",
+   "group": "einschraenken",
+   "phrase": "Es lässt sich sagen, dass …",
+   "gloss": "It can be said that …",
+   "example": "Es lässt sich sagen, dass sich die Lage gebessert hat.",
+   "note": "sich lassen + Infinitiv — a passive in meaning with no passive form."
+  },
+  {
+   "id": "ch042",
+   "group": "einschraenken",
+   "phrase": "Bis zu einem gewissen Grad …",
+   "gloss": "To a certain extent …",
+   "example": "Bis zu einem gewissen Grad stimmt das."
+  },
+  {
+   "id": "ch043",
+   "group": "einschraenken",
+   "phrase": "In der Regel …",
+   "gloss": "As a rule …",
+   "example": "In der Regel dauert es zwei Wochen."
+  },
+  {
+   "id": "ch044",
+   "group": "einschraenken",
+   "phrase": "Es hängt stark davon ab, …",
+   "gloss": "It depends heavily on …",
+   "example": "Es hängt stark davon ab, wer entscheidet."
+  },
+  {
+   "id": "ch045",
+   "group": "einschraenken",
+   "phrase": "Man könnte argumentieren, dass …",
+   "gloss": "One could argue that …",
+   "example": "Man könnte argumentieren, dass das übertrieben ist."
+  },
+  {
+   "id": "ch046",
+   "group": "einschraenken",
+   "phrase": "Zumindest teilweise …",
+   "gloss": "At least in part …",
+   "example": "Zumindest teilweise war das absehbar."
+  },
+  {
+   "id": "ch047",
+   "group": "einschraenken",
+   "phrase": "Soweit ich das beurteilen kann, …",
+   "gloss": "As far as I can judge …",
+   "example": "Soweit ich das beurteilen kann, läuft alles."
+  },
+  {
+   "id": "ch048",
+   "group": "einschraenken",
+   "phrase": "Es sei denn, …",
+   "gloss": "Unless …",
+   "example": "Wir fahren, es sei denn, es schneit."
+  },
+  {
+   "id": "ch049",
+   "group": "einschraenken",
+   "phrase": "Vorausgesetzt, dass …",
+   "gloss": "Provided that …",
+   "example": "Vorausgesetzt, dass alle zustimmen, beginnen wir Montag."
+  },
+  {
+   "id": "ch050",
+   "group": "einschraenken",
+   "phrase": "Grundsätzlich schon, aber …",
+   "gloss": "In principle yes, but …",
+   "example": "Grundsätzlich schon, aber es fehlt das Geld."
+  },
+  {
+   "id": "ch051",
+   "group": "einschraenken",
+   "phrase": "Das mag sein, allerdings …",
+   "gloss": "That may be, however …",
+   "example": "Das mag sein, allerdings löst es das Problem nicht."
+  },
+  {
+   "id": "ch052",
+   "group": "einschraenken",
+   "phrase": "Nicht unbedingt, denn …",
+   "gloss": "Not necessarily, because …",
+   "example": "Nicht unbedingt, denn es gibt Ausnahmen.",
+   "note": "denn keeps normal word order."
+  },
+  {
+   "id": "ch053",
+   "group": "gliedern",
+   "phrase": "Zunächst einmal …",
+   "gloss": "First of all …",
+   "example": "Zunächst einmal muss man die Kosten klären."
+  },
+  {
+   "id": "ch054",
+   "group": "gliedern",
+   "phrase": "Erstens … zweitens … schließlich …",
+   "gloss": "Firstly … secondly … finally …",
+   "example": "Erstens fehlt Geld, zweitens fehlt Zeit."
+  },
+  {
+   "id": "ch055",
+   "group": "gliedern",
+   "phrase": "Darüber hinaus …",
+   "gloss": "Beyond that …",
+   "example": "Darüber hinaus fehlt das Personal.",
+   "note": "Triggers inversion."
+  },
+  {
+   "id": "ch056",
+   "group": "gliedern",
+   "phrase": "Außerdem …",
+   "gloss": "Besides …",
+   "example": "Außerdem ist es billiger."
+  },
+  {
+   "id": "ch057",
+   "group": "gliedern",
+   "phrase": "Abschließend lässt sich sagen, dass …",
+   "gloss": "In conclusion it can be said that …",
+   "example": "Abschließend lässt sich sagen, dass sich der Aufwand lohnt.",
+   "note": "The standard closing line of a B2 written answer."
+  },
+  {
+   "id": "ch058",
+   "group": "gliedern",
+   "phrase": "Zusammenfassend …",
+   "gloss": "To summarise …",
+   "example": "Zusammenfassend war es ein Erfolg."
+  },
+  {
+   "id": "ch059",
+   "group": "gliedern",
+   "phrase": "Um auf … zurückzukommen",
+   "gloss": "To come back to …",
+   "example": "Um auf die Frage zurückzukommen: Ja."
+  },
+  {
+   "id": "ch060",
+   "group": "gliedern",
+   "phrase": "Was … betrifft, …",
+   "gloss": "As far as … is concerned …",
+   "example": "Was die Kosten betrifft, sind wir im Rahmen."
+  },
+  {
+   "id": "ch061",
+   "group": "gliedern",
+   "phrase": "Im Folgenden …",
+   "gloss": "In what follows …",
+   "example": "Im Folgenden gehe ich auf drei Punkte ein."
+  },
+  {
+   "id": "ch062",
+   "group": "gliedern",
+   "phrase": "Nicht zuletzt …",
+   "gloss": "Not least …",
+   "example": "Nicht zuletzt spielt der Preis eine Rolle."
+  },
+  {
+   "id": "ch063",
+   "group": "gliedern",
+   "phrase": "Kurz gesagt …",
+   "gloss": "In short …",
+   "example": "Kurz gesagt: Es funktioniert."
+  },
+  {
+   "id": "ch064",
+   "group": "gliedern",
+   "phrase": "Einleitend möchte ich sagen, dass …",
+   "gloss": "By way of introduction I'd like to say that …",
+   "example": "Einleitend möchte ich sagen, dass das Thema komplex ist."
+  },
+  {
+   "id": "ch065",
+   "group": "gespraech",
+   "phrase": "Wie meinst du das?",
+   "gloss": "How do you mean?",
+   "example": "Wie meinst du das genau?"
+  },
+  {
+   "id": "ch066",
+   "group": "gespraech",
+   "phrase": "Da bin ich ganz deiner Meinung.",
+   "gloss": "I completely agree.",
+   "example": "Da bin ich ganz deiner Meinung."
+  },
+  {
+   "id": "ch067",
+   "group": "gespraech",
+   "phrase": "Da muss ich widersprechen.",
+   "gloss": "I have to disagree.",
+   "example": "Da muss ich dir widersprechen.",
+   "note": "widersprechen + Dativ."
+  },
+  {
+   "id": "ch068",
+   "group": "gespraech",
+   "phrase": "Das sehe ich anders.",
+   "gloss": "I see that differently.",
+   "example": "Das sehe ich anders."
+  },
+  {
+   "id": "ch069",
+   "group": "gespraech",
+   "phrase": "Genau das meine ich.",
+   "gloss": "That's exactly what I mean.",
+   "example": "Genau das meine ich."
+  },
+  {
+   "id": "ch070",
+   "group": "gespraech",
+   "phrase": "Darf ich kurz etwas ergänzen?",
+   "gloss": "May I add something briefly?",
+   "example": "Darf ich kurz etwas ergänzen?"
+  },
+  {
+   "id": "ch071",
+   "group": "gespraech",
+   "phrase": "Lass mich das kurz erklären.",
+   "gloss": "Let me explain briefly.",
+   "example": "Lass mich das kurz erklären."
+  },
+  {
+   "id": "ch072",
+   "group": "gespraech",
+   "phrase": "Ich verstehe, was du meinst, aber …",
+   "gloss": "I see what you mean, but …",
+   "example": "Ich verstehe, was du meinst, aber so einfach ist es nicht."
+  },
+  {
+   "id": "ch073",
+   "group": "gespraech",
+   "phrase": "Könntest du das genauer erklären?",
+   "gloss": "Could you explain that in more detail?",
+   "example": "Könntest du das genauer erklären?"
+  },
+  {
+   "id": "ch074",
+   "group": "gespraech",
+   "phrase": "Wenn ich dich richtig verstehe, …",
+   "gloss": "If I understand you correctly …",
+   "example": "Wenn ich dich richtig verstehe, willst du absagen."
+  },
+  {
+   "id": "ch075",
+   "group": "gespraech",
+   "phrase": "Das kommt darauf an.",
+   "gloss": "That depends.",
+   "example": "Das kommt ganz darauf an."
+  },
+  {
+   "id": "ch076",
+   "group": "gespraech",
+   "phrase": "Ehrlich gesagt …",
+   "gloss": "To be honest …",
+   "example": "Ehrlich gesagt hatte ich mehr erwartet."
+  },
+  {
+   "id": "ch077",
+   "group": "gespraech",
+   "phrase": "Um ehrlich zu sein, …",
+   "gloss": "To be honest …",
+   "example": "Um ehrlich zu sein, habe ich das vergessen."
+  },
+  {
+   "id": "ch078",
+   "group": "gespraech",
+   "phrase": "Da hast du recht.",
+   "gloss": "You're right there.",
+   "example": "Da hast du völlig recht."
+  },
+  {
+   "id": "ch079",
+   "group": "gespraech",
+   "phrase": "Das ist ein guter Punkt.",
+   "gloss": "That's a good point.",
+   "example": "Das ist ein guter Punkt."
+  },
+  {
+   "id": "ch080",
+   "group": "gespraech",
+   "phrase": "Moment mal, das habe ich nicht verstanden.",
+   "gloss": "Hang on, I didn't understand that.",
+   "example": "Moment mal, das habe ich nicht verstanden.",
+   "note": "mal is what makes it an interruption rather than an order to stop."
+  },
+  {
+   "id": "ch081",
+   "group": "schriftlich",
+   "phrase": "Sehr geehrte Damen und Herren,",
+   "gloss": "Dear Sir or Madam,",
+   "example": "Sehr geehrte Damen und Herren, hiermit bewerbe ich mich …",
+   "note": "Comma, then the next line starts lower-case."
+  },
+  {
+   "id": "ch082",
+   "group": "schriftlich",
+   "phrase": "Hiermit möchte ich mich für … bewerben.",
+   "gloss": "I hereby wish to apply for …",
+   "example": "Hiermit möchte ich mich für die Stelle bewerben."
+  },
+  {
+   "id": "ch083",
+   "group": "schriftlich",
+   "phrase": "Ich beziehe mich auf …",
+   "gloss": "I refer to …",
+   "example": "Ich beziehe mich auf Ihr Schreiben vom 3. Mai.",
+   "note": "beziehen auf + Akkusativ."
+  },
+  {
+   "id": "ch084",
+   "group": "schriftlich",
+   "phrase": "Ich wäre Ihnen sehr dankbar, wenn …",
+   "gloss": "I would be very grateful if …",
+   "example": "Ich wäre Ihnen sehr dankbar, wenn Sie mir Bescheid geben könnten."
+  },
+  {
+   "id": "ch085",
+   "group": "schriftlich",
+   "phrase": "Über eine Rückmeldung würde ich mich freuen.",
+   "gloss": "I'd be glad of a reply.",
+   "example": "Über eine baldige Rückmeldung würde ich mich freuen."
+  },
+  {
+   "id": "ch086",
+   "group": "schriftlich",
+   "phrase": "Mit freundlichen Grüßen",
+   "gloss": "Yours sincerely",
+   "example": "Mit freundlichen Grüßen, Anna Weber",
+   "note": "No comma after it in modern German."
+  },
+  {
+   "id": "ch087",
+   "group": "schriftlich",
+   "phrase": "Im Anhang finden Sie …",
+   "gloss": "Please find attached …",
+   "example": "Im Anhang finden Sie meinen Lebenslauf."
+  },
+  {
+   "id": "ch088",
+   "group": "schriftlich",
+   "phrase": "Ich möchte mich für … entschuldigen.",
+   "gloss": "I'd like to apologise for …",
+   "example": "Ich möchte mich für die Verspätung entschuldigen."
+  },
+  {
+   "id": "ch089",
+   "group": "schriftlich",
+   "phrase": "Leider muss ich Ihnen mitteilen, dass …",
+   "gloss": "I regret to inform you that …",
+   "example": "Leider muss ich Ihnen mitteilen, dass der Termin entfällt."
+  },
+  {
+   "id": "ch090",
+   "group": "schriftlich",
+   "phrase": "Ich bitte um Verständnis.",
+   "gloss": "I ask for your understanding.",
+   "example": "Ich bitte um Ihr Verständnis.",
+   "note": "bitten um + Akkusativ."
+  },
+  {
+   "id": "ch091",
+   "group": "schriftlich",
+   "phrase": "Für Rückfragen stehe ich gern zur Verfügung.",
+   "gloss": "I'm happy to answer any questions.",
+   "example": "Für Rückfragen stehe ich Ihnen gern zur Verfügung."
+  },
+  {
+   "id": "ch092",
+   "group": "schriftlich",
+   "phrase": "Wie bereits erwähnt, …",
+   "gloss": "As already mentioned …",
+   "example": "Wie bereits erwähnt, fehlen die Unterlagen."
+  },
+  {
+   "id": "ch093",
+   "group": "erzaehlen",
+   "phrase": "Es fing damit an, dass …",
+   "gloss": "It started with …",
+   "example": "Es fing damit an, dass der Zug ausfiel."
+  },
+  {
+   "id": "ch094",
+   "group": "erzaehlen",
+   "phrase": "Kurz darauf …",
+   "gloss": "Shortly afterwards …",
+   "example": "Kurz darauf klingelte das Telefon."
+  },
+  {
+   "id": "ch095",
+   "group": "erzaehlen",
+   "phrase": "Auf einmal …",
+   "gloss": "All at once …",
+   "example": "Auf einmal war es still."
+  },
+  {
+   "id": "ch096",
+   "group": "erzaehlen",
+   "phrase": "Am Ende stellte sich heraus, dass …",
+   "gloss": "In the end it turned out that …",
+   "example": "Am Ende stellte sich heraus, dass niemand gefragt hatte."
+  },
+  {
+   "id": "ch097",
+   "group": "erzaehlen",
+   "phrase": "Inzwischen …",
+   "gloss": "Meanwhile / by now …",
+   "example": "Inzwischen hat sich das geändert."
+  },
+  {
+   "id": "ch098",
+   "group": "erzaehlen",
+   "phrase": "Nach und nach …",
+   "gloss": "Gradually …",
+   "example": "Nach und nach wurde es besser."
+  },
+  {
+   "id": "ch099",
+   "group": "erzaehlen",
+   "phrase": "Bis dahin …",
+   "gloss": "Until then …",
+   "example": "Bis dahin hatte ich nichts bemerkt."
+  },
+  {
+   "id": "ch100",
+   "group": "erzaehlen",
+   "phrase": "Seitdem …",
+   "gloss": "Since then …",
+   "example": "Seitdem fahre ich lieber Rad."
+  },
+  {
+   "id": "ch101",
+   "group": "erzaehlen",
+   "phrase": "Zu meiner Überraschung …",
+   "gloss": "To my surprise …",
+   "example": "Zu meiner Überraschung war alles fertig."
+  },
+  {
+   "id": "ch102",
+   "group": "erzaehlen",
+   "phrase": "Wie sich später zeigte, …",
+   "gloss": "As later became clear …",
+   "example": "Wie sich später zeigte, war es ein Missverständnis."
+  },
+  {
+   "id": "ch103",
+   "group": "erzaehlen",
+   "phrase": "Das Ganze endete damit, dass …",
+   "gloss": "The whole thing ended with …",
+   "example": "Das Ganze endete damit, dass wir zu Fuß gingen."
+  },
+  {
+   "id": "ch104",
+   "group": "erzaehlen",
+   "phrase": "Von da an …",
+   "gloss": "From then on …",
+   "example": "Von da an lief alles glatt."
+  },
+  {
+   "id": "ch105",
+   "group": "meinung",
+   "phrase": "Ich gehe davon aus, dass …",
+   "gloss": "I assume that …",
+   "example": "Ich gehe davon aus, dass alle kommen.",
+   "note": "ausgehen von + Dativ."
+  },
+  {
+   "id": "ch106",
+   "group": "meinung",
+   "phrase": "Es steht außer Frage, dass …",
+   "gloss": "There's no question that …",
+   "example": "Es steht außer Frage, dass es sich lohnt."
+  },
+  {
+   "id": "ch107",
+   "group": "abwaegen",
+   "phrase": "Das eine schließt das andere nicht aus.",
+   "gloss": "The two aren't mutually exclusive.",
+   "example": "Das eine schließt das andere nicht aus."
+  },
+  {
+   "id": "ch108",
+   "group": "abwaegen",
+   "phrase": "Verglichen mit … ist …",
+   "gloss": "Compared with … is …",
+   "example": "Verglichen mit dem Vorjahr ist das wenig.",
+   "note": "vergleichen mit + Dativ."
+  },
+  {
+   "id": "ch109",
+   "group": "begruenden",
+   "phrase": "Das erklärt, warum …",
+   "gloss": "That explains why …",
+   "example": "Das erklärt, warum niemand reagiert hat."
+  },
+  {
+   "id": "ch110",
+   "group": "begruenden",
+   "phrase": "Hinzu kommt, dass …",
+   "gloss": "On top of that …",
+   "example": "Hinzu kommt, dass die Frist abgelaufen ist.",
+   "note": "Triggers inversion."
+  },
+  {
+   "id": "ch111",
+   "group": "einschraenken",
+   "phrase": "In gewisser Hinsicht …",
+   "gloss": "In a certain respect …",
+   "example": "In gewisser Hinsicht hat er recht."
+  },
+  {
+   "id": "ch112",
+   "group": "einschraenken",
+   "phrase": "Das gilt allerdings nur, wenn …",
+   "gloss": "That only applies if …",
+   "example": "Das gilt allerdings nur, wenn man rechtzeitig bucht."
+  },
+  {
+   "id": "ch113",
+   "group": "gliedern",
+   "phrase": "Der Reihe nach: …",
+   "gloss": "One at a time: …",
+   "example": "Der Reihe nach: erst zahlen, dann abholen."
+  },
+  {
+   "id": "ch114",
+   "group": "gliedern",
+   "phrase": "An dieser Stelle möchte ich betonen, dass …",
+   "gloss": "At this point I'd like to stress that …",
+   "example": "An dieser Stelle möchte ich betonen, dass niemand gezwungen wird."
+  },
+  {
+   "id": "ch115",
+   "group": "gespraech",
+   "phrase": "Wie war das noch mal?",
+   "gloss": "What was that again?",
+   "example": "Wie war das noch mal mit dem Termin?",
+   "note": "noch mal softens a request to repeat."
+  },
+  {
+   "id": "ch116",
+   "group": "gespraech",
+   "phrase": "Da fällt mir ein …",
+   "gloss": "That reminds me …",
+   "example": "Da fällt mir ein, ich muss noch anrufen.",
+   "note": "einfallen + Dativ — the idea occurs TO you."
+  },
+  {
+   "id": "ch117",
+   "group": "schriftlich",
+   "phrase": "Ich schreibe Ihnen bezüglich …",
+   "gloss": "I'm writing to you regarding …",
+   "example": "Ich schreibe Ihnen bezüglich Ihrer Anfrage.",
+   "note": "bezüglich + Genitiv."
+  },
+  {
+   "id": "ch118",
+   "group": "schriftlich",
+   "phrase": "Vielen Dank im Voraus.",
+   "gloss": "Thank you in advance.",
+   "example": "Vielen Dank im Voraus für Ihre Mühe."
+  },
+  {
+   "id": "ch119",
+   "group": "erzaehlen",
+   "phrase": "Und dann kam es, wie es kommen musste:",
+   "gloss": "And then the inevitable happened:",
+   "example": "Und dann kam es, wie es kommen musste: der Zug fiel aus."
+  },
+  {
+   "id": "ch120",
+   "group": "erzaehlen",
+   "phrase": "Rückblickend betrachtet …",
+   "gloss": "Looking back …",
+   "example": "Rückblickend betrachtet war es die richtige Entscheidung."
+  }
+ ]
+}

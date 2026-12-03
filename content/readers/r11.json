@@ -1,0 +1,465 @@
+{
+ "id": "r11",
+ "title": "Warum Dialekte verschwinden",
+ "cefr": "B2",
+ "subtitle": "Über Sprache, Herkunft und die Frage, was dabei verloren geht",
+ "paragraphs": [
+  "Es gibt eine Beobachtung, die fast jeder in Deutschland schon gemacht hat: Die Großeltern sprechen anders als die Enkel. Nicht nur langsamer oder mit anderen Wörtern, sondern hörbar anders. Wo die eine Generation noch einen Dialekt spricht, spricht die nächste eine regional gefärbte Standardsprache, und die übernächste oft nur noch Standard mit einem leichten Akzent.",
+  "Sprachwissenschaftler beobachten diesen Prozess seit über hundert Jahren, aber er hat sich beschleunigt. Entscheidend war nicht ein einzelnes Ereignis, sondern eine Kombination: allgemeine Schulpflicht mit Unterricht in der Standardsprache, Radio und Fernsehen, Millionen von Menschen, die nach 1945 ihre Heimat verloren und sich neu mischten, und schließlich eine Arbeitswelt, in der man selten dort bleibt, wo man geboren wurde.",
+  "Auffällig ist, wie ungleich der Rückgang verläuft. Im Norden ist Plattdeutsch als Alltagssprache weitgehend verschwunden; wer es noch spricht, ist meist über siebzig. In Bayern, Baden-Württemberg und in der Schweiz dagegen halten sich die Dialekte deutlich besser, teilweise sogar mit steigendem Prestige. Ein bairischer Einschlag im Radio gilt vielen als sympathisch, ein sächsischer wird in Umfragen regelmäßig am schlechtesten bewertet. Diese Bewertungen haben mit den Dialekten selbst nichts zu tun und alles mit Geschichte und Klischees.",
+  "Dahinter steht ein Mechanismus, den man aus vielen Ländern kennt. Solange ein Dialekt mit Bildungsferne verbunden wird, geben ihn Eltern nicht weiter, weil sie ihren Kindern etwas ersparen wollen. Sobald er als Zeichen regionaler Zugehörigkeit gilt, kehrt er zurück, oft in abgeschwächter Form. Was verschwindet, verschwindet also selten, weil es niemand mehr kann, sondern weil es niemand mehr zeigen will.",
+  "Was geht dabei verloren? Zunächst Vokabular, das nirgends sonst existiert. Viele Dialekte haben präzise Wörter für Dinge, für die das Standarddeutsche eine Umschreibung braucht: bestimmte Wetterlagen, Werkzeuge, Zustände zwischen müde und krank. Verschwindet das Wort, verschwindet meist auch die Unterscheidung.",
+  "Verloren geht außerdem ein Stück Sprachgeschichte. Manche Dialekte haben Formen bewahrt, die das Standarddeutsche längst aufgegeben hat; an ihnen lässt sich ablesen, wie sich die Sprache entwickelt hat. Wenn der letzte Sprecher stirbt, verschwindet eine Quelle, die sich nicht rekonstruieren lässt.",
+  "Andererseits sollte man den Verlust nicht verklären. Dialekte waren nie neutral. Sie markierten auch, wer von wo kam und wem man zutraute, welchen Beruf auszuüben. Eine gemeinsame Standardsprache hat vielen Menschen Wege eröffnet, die ihnen vorher verschlossen waren. Wer heute den Rückgang bedauert, redet selten mit denen, die früher darunter gelitten haben, so zu sprechen, wie sie sprachen.",
+  "Interessant ist, dass etwas Neues entstanden ist, während das Alte zurückging. In den Städten haben sich Sprechweisen entwickelt, die Elemente aus mehreren Sprachen verbinden und vor allem unter Jugendlichen verbreitet sind. Ältere Sprecher halten das oft für Verfall. Sprachwissenschaftlich betrachtet ist es dasselbe Phänomen wie früher: Menschen, die eng zusammenleben, entwickeln eine eigene Varietät.",
+  "Sprachen sterben nicht an Nachlässigkeit, sondern an veränderten Verhältnissen. Und sie entstehen aus demselben Grund neu. Wer den Dialekt seiner Großmutter bedauert, kann das tun, sollte aber wissen, dass in derselben Stadt gerade jemand eine Sprechweise erfindet, die ihre Enkel wiederum bedauern werden."
+ ],
+ "questions": [
+  {
+   "question": "Welche Ursachen nennt der Text für den Rückgang der Dialekte?",
+   "answers": [
+    "Schule Medien Migration und Mobilität",
+    "Schulpflicht Fernsehen und Umzüge",
+    "Bildung Medien und veränderte Arbeitswelt"
+   ]
+  },
+  {
+   "question": "Wo halten sich Dialekte besonders gut?",
+   "answers": [
+    "in Bayern Baden-Württemberg und der Schweiz",
+    "im Süden",
+    "in Süddeutschland und der Schweiz"
+   ]
+  },
+  {
+   "question": "Warum geben manche Eltern den Dialekt nicht weiter?",
+   "answers": [
+    "weil er mit Bildungsferne verbunden wird",
+    "sie wollen ihren Kindern Nachteile ersparen",
+    "wegen des schlechten Ansehens"
+   ]
+  },
+  {
+   "question": "Was geht mit einem Dialekt verloren?",
+   "answers": [
+    "Wörter und ein Stück Sprachgeschichte",
+    "besondere Vokabeln und alte Formen",
+    "Vokabular und historische Formen"
+   ]
+  },
+  {
+   "question": "Was ist in den Städten neu entstanden?",
+   "answers": [
+    "neue Sprechweisen unter Jugendlichen",
+    "Varietäten die mehrere Sprachen mischen",
+    "eine neue Jugendsprache"
+   ]
+  }
+ ],
+ "summary": "Dialekte gehen in Deutschland seit Generationen zurück, vor allem durch Schule, Medien und Mobilität, im Norden stärker als im Süden. Mit ihnen verschwinden eigene Wörter und Formen, die Sprachgeschichte dokumentieren, doch die Standardsprache hat vielen Menschen auch Wege eröffnet. Gleichzeitig entstehen in den Städten neue Varietäten nach demselben Muster.",
+ "glossary": [
+  {
+   "lemma": "Standardsprache",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "standard language"
+  },
+  {
+   "lemma": "Standarddeutsch",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "standard German"
+  },
+  {
+   "lemma": "Beobachtung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "observation"
+  },
+  {
+   "lemma": "Wort",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "word"
+  },
+  {
+   "lemma": "färben",
+   "pos": "verb",
+   "gloss": "to colour, to dye"
+  },
+  {
+   "lemma": "übernächst",
+   "pos": "adj",
+   "gloss": "the one after next"
+  },
+  {
+   "lemma": "leicht",
+   "pos": "adj",
+   "gloss": "light, slight"
+  },
+  {
+   "lemma": "Sprachwissenschaftler",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "linguist"
+  },
+  {
+   "lemma": "entscheidend",
+   "pos": "adj",
+   "gloss": "decisive, crucial"
+  },
+  {
+   "lemma": "Schulpflicht",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "compulsory schooling"
+  },
+  {
+   "lemma": "gebären",
+   "pos": "verb",
+   "gloss": "to give birth to"
+  },
+  {
+   "lemma": "Plattdeutsch",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Low German"
+  },
+  {
+   "lemma": "Alltagssprache",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "everyday language"
+  },
+  {
+   "lemma": "siebzig",
+   "pos": "num",
+   "gloss": "seventy"
+  },
+  {
+   "lemma": "Bayern",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Bavaria"
+  },
+  {
+   "lemma": "Baden-Württemberg",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Baden-Württemberg (federal state)"
+  },
+  {
+   "lemma": "steigend",
+   "pos": "adj",
+   "gloss": "rising, increasing"
+  },
+  {
+   "lemma": "Prestige",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "prestige"
+  },
+  {
+   "lemma": "bairisch",
+   "pos": "adj",
+   "gloss": "Bavarian (dialect)"
+  },
+  {
+   "lemma": "Einschlag",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "touch, tinge, impact"
+  },
+  {
+   "lemma": "sympathisch",
+   "pos": "adj",
+   "gloss": "likeable, congenial"
+  },
+  {
+   "lemma": "sächsisch",
+   "pos": "adj",
+   "gloss": "Saxon"
+  },
+  {
+   "lemma": "schlecht",
+   "pos": "adj",
+   "gloss": "bad"
+  },
+  {
+   "lemma": "bewerten",
+   "pos": "verb",
+   "gloss": "to rate, to assess"
+  },
+  {
+   "lemma": "Bewertung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "rating, assessment"
+  },
+  {
+   "lemma": "selbst",
+   "pos": "adv",
+   "gloss": "even; oneself"
+  },
+  {
+   "lemma": "Geschichte",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "history, story"
+  },
+  {
+   "lemma": "Klischee",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "cliché, stereotype"
+  },
+  {
+   "lemma": "dahinter",
+   "pos": "adv",
+   "gloss": "behind it"
+  },
+  {
+   "lemma": "Mechanismus",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "mechanism"
+  },
+  {
+   "lemma": "Land",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "state, country"
+  },
+  {
+   "lemma": "bildungsfern",
+   "pos": "adj",
+   "gloss": "educationally disadvantaged"
+  },
+  {
+   "lemma": "verbinden",
+   "pos": "verb",
+   "gloss": "to connect, to associate"
+  },
+  {
+   "lemma": "Eltern",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "parents"
+  },
+  {
+   "lemma": "Kind",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "child"
+  },
+  {
+   "lemma": "ersparen",
+   "pos": "verb",
+   "gloss": "to spare, to save"
+  },
+  {
+   "lemma": "Zeichen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "sign, marker"
+  },
+  {
+   "lemma": "Zugehörigkeit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "belonging, affiliation"
+  },
+  {
+   "lemma": "kehren",
+   "pos": "verb",
+   "gloss": "to turn, to sweep"
+  },
+  {
+   "lemma": "abgeschwächt",
+   "pos": "adj",
+   "gloss": "weakened, toned down"
+  },
+  {
+   "lemma": "Vokabular",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "vocabulary"
+  },
+  {
+   "lemma": "präzise",
+   "pos": "adj",
+   "gloss": "precise"
+  },
+  {
+   "lemma": "Umschreibung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "paraphrase, circumlocution"
+  },
+  {
+   "lemma": "Wetterlage",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "weather situation"
+  },
+  {
+   "lemma": "Werkzeug",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "tool"
+  },
+  {
+   "lemma": "Unterscheidung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "distinction"
+  },
+  {
+   "lemma": "Sprachgeschichte",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "language history"
+  },
+  {
+   "lemma": "aufgeben",
+   "pos": "verb",
+   "gloss": "to give up"
+  },
+  {
+   "lemma": "Quelle",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "source, spring"
+  },
+  {
+   "lemma": "rekonstruieren",
+   "pos": "verb",
+   "gloss": "to reconstruct"
+  },
+  {
+   "lemma": "andererseits",
+   "pos": "adv",
+   "gloss": "on the other hand"
+  },
+  {
+   "lemma": "Verlust",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "loss"
+  },
+  {
+   "lemma": "verklären",
+   "pos": "verb",
+   "gloss": "to romanticise, to transfigure"
+  },
+  {
+   "lemma": "neutral",
+   "pos": "adj",
+   "gloss": "neutral"
+  },
+  {
+   "lemma": "wem",
+   "pos": "pron",
+   "gloss": "to whom"
+  },
+  {
+   "lemma": "zutrauen",
+   "pos": "verb",
+   "gloss": "to think someone capable of"
+  },
+  {
+   "lemma": "ausüben",
+   "pos": "verb",
+   "gloss": "to exercise, to practise"
+  },
+  {
+   "lemma": "verschließen",
+   "pos": "verb",
+   "gloss": "to close, to lock"
+  },
+  {
+   "lemma": "interessant",
+   "pos": "adj",
+   "gloss": "interesting"
+  },
+  {
+   "lemma": "zurückgehen",
+   "pos": "verb",
+   "gloss": "to go back, to decline"
+  },
+  {
+   "lemma": "Sprechweise",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "way of speaking"
+  },
+  {
+   "lemma": "Jugendliche",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "young person, adolescent"
+  },
+  {
+   "lemma": "verbreiten",
+   "pos": "verb",
+   "gloss": "to spread"
+  },
+  {
+   "lemma": "alt",
+   "pos": "adj",
+   "gloss": "old"
+  },
+  {
+   "lemma": "Verfall",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "decline, decay"
+  },
+  {
+   "lemma": "sprachwissenschaftlich",
+   "pos": "adj",
+   "gloss": "linguistic"
+  },
+  {
+   "lemma": "betrachten",
+   "pos": "verb",
+   "gloss": "to consider, to regard"
+  },
+  {
+   "lemma": "Phänomen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "phenomenon"
+  },
+  {
+   "lemma": "zusammenleben",
+   "pos": "verb",
+   "gloss": "to live together"
+  },
+  {
+   "lemma": "Varietät",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "variety (of a language)"
+  },
+  {
+   "lemma": "Nachlässigkeit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "carelessness, negligence"
+  },
+  {
+   "lemma": "Verhältnis",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "relationship, ratio"
+  },
+  {
+   "lemma": "Großmutter",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "grandmother"
+  }
+ ],
+ "wordCount": 486
+}

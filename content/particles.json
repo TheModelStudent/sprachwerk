@@ -1,0 +1,189 @@
+{
+ "version": "2026-07-26.1",
+ "description": "Modal particles (SPEC §3.4e) — the 'sound like a human' module. Each particle is taught as a SPEECH-ACT MODIFIER through minimal pairs of the same sentence with and without it, because the difference is never in the propositional content: 'Komm her' and 'Komm doch mal her' request the same action and mean something completely different socially. Translations are given as the English tone rather than as a word, since none of these has an English word.",
+
+ "particles": [
+  {
+   "id": "doch",
+   "particle": "doch",
+   "operator": "contradicts an expectation, or softens a command into an appeal",
+   "englishTone": "…, come on / but surely / do (as in 'do sit down')",
+   "why": "The most useful particle in the language. It says 'contrary to what you seem to think', which is why it can be encouraging, impatient or reassuring depending on the sentence.",
+   "register": "neutral, very frequent",
+   "pairs": [
+    { "without": "Setz dich.", "with": "Setz dich doch.", "withoutTone": "A plain instruction. Could be brusque.", "withTone": "A warm invitation — 'go on, sit down'.", "situation": "A friend hovers awkwardly in your kitchen doorway.", "distractors": ["You are giving orders to a class of recruits.", "You are reading a stage direction aloud."] },
+    { "without": "Das weißt du.", "with": "Das weißt du doch.", "withoutTone": "A flat statement of fact.", "withTone": "'You know that already' — mild reproach or reassurance.", "situation": "Your colleague asks you something you have already told them twice.", "distractors": ["You are teaching the fact for the first time.", "You are reading from a manual."] },
+    { "without": "Komm her.", "with": "Komm doch mal her.", "withoutTone": "A command.", "withTone": "A friendly beckon — 'come over here a sec'.", "situation": "You want to show a friend something on your screen.", "distractors": ["A police officer stopping someone.", "A drill sergeant."] },
+    { "without": "Ich habe es dir gesagt.", "with": "Ich habe es dir doch gesagt.", "withoutTone": "A neutral report.", "withTone": "'I DID tell you' — pushing back against a denial.", "situation": "Someone claims you never mentioned the deadline.", "distractors": ["You are summarising a meeting neutrally.", "You are introducing new information."] }
+   ]
+  },
+  {
+   "id": "mal",
+   "particle": "mal",
+   "operator": "makes a request small and casual — 'just', 'for a moment'",
+   "englishTone": "just / for a sec",
+   "why": "Shrinks the imposition. A request with mal costs the hearer nothing much; the same request without it can sound like a demand.",
+   "register": "informal, extremely frequent in speech",
+   "pairs": [
+    { "without": "Gib mir das Salz.", "with": "Gib mir mal das Salz.", "withoutTone": "An order.", "withTone": "'Pass us the salt' — casual, no imposition.", "situation": "Dinner with friends.", "distractors": ["A formal banquet with your employer.", "Writing a recipe."] },
+    { "without": "Hör zu.", "with": "Hör mal zu.", "withoutTone": "'Listen.' — stern.", "withTone": "'Listen a moment' — getting attention gently.", "situation": "You want to raise something with a friend.", "distractors": ["A judge addressing a courtroom.", "A narrator in a documentary."] },
+    { "without": "Warte.", "with": "Warte mal.", "withoutTone": "'Wait.' — abrupt.", "withTone": "'Hang on a sec' — you have just thought of something.", "situation": "You are halfway out of the door and remember something.", "distractors": ["Stopping a moving vehicle.", "A written instruction on a form."] },
+    { "without": "Zeig mir das.", "with": "Zeig mir das mal.", "withoutTone": "A demand.", "withTone": "'Let's have a look at that' — relaxed curiosity.", "situation": "A friend mentions a photo they took.", "distractors": ["Customs officials inspecting luggage.", "An exam instruction."] }
+   ]
+  },
+  {
+   "id": "ja",
+   "particle": "ja",
+   "operator": "marks the content as already shared and obvious to both of you",
+   "englishTone": "of course / as you know / after all",
+   "why": "Not the word for 'yes'. As a particle it appeals to common ground: 'we both know this'. Used with a stranger about something they do not know, it sounds condescending.",
+   "register": "neutral; unstressed",
+   "pairs": [
+    { "without": "Du kennst ihn.", "with": "Du kennst ihn ja.", "withoutTone": "New information or a question.", "withTone": "'You know him, after all' — building on shared knowledge.", "situation": "Explaining why you did not introduce two people.", "distractors": ["Telling someone about a person for the first time.", "Interrogating a witness."] },
+    { "without": "Das ist teuer.", "with": "Das ist ja teuer.", "withoutTone": "A neutral judgement.", "withTone": "Surprise — 'wow, that IS expensive'.", "situation": "You have just looked at the price tag.", "distractors": ["Reading out a price list.", "Negotiating a contract clause."] },
+    { "without": "Es regnet.", "with": "Es regnet ja.", "withoutTone": "A report on the weather.", "withTone": "'It's raining, as we can both see' — grounds for a change of plan.", "situation": "You both look out of the window at the picnic you had planned.", "distractors": ["A weather forecast.", "A radio traffic report."] },
+    { "without": "Sei vorsichtig.", "with": "Sei ja vorsichtig!", "withoutTone": "General advice.", "withTone": "A serious warning — stressed ja makes it a threat-level caution.", "situation": "Someone is about to do something genuinely dangerous.", "distractors": ["Handing over a fragile parcel.", "Wishing someone a good trip."], "note": "This is the one place ja is STRESSED, and stressing it flips the meaning from 'obviously' to 'I mean it'." }
+   ]
+  },
+  {
+   "id": "denn",
+   "particle": "denn",
+   "operator": "makes a question sound interested rather than interrogating",
+   "englishTone": "so / then / actually",
+   "why": "A bare German question can sound like an interrogation. denn signals friendly curiosity, and leaving it out of small talk is one of the most audible things a learner does.",
+   "register": "questions only",
+   "pairs": [
+    { "without": "Wo wohnst du?", "with": "Wo wohnst du denn?", "withoutTone": "Reads like a form being filled in.", "withTone": "Friendly curiosity — 'so whereabouts do you live?'", "situation": "Small talk at a party.", "distractors": ["A border control officer.", "A census interview."] },
+    { "without": "Was machst du?", "with": "Was machst du denn?", "withoutTone": "Neutral, or accusatory depending on tone.", "withTone": "'What are you up to then?' — interested.", "situation": "You walk in on a friend doing something odd.", "distractors": ["A supervisor checking on an employee.", "A police caution."] },
+    { "without": "Hast du Zeit?", "with": "Hast du denn Zeit?", "withoutTone": "A straight question.", "withTone": "'Do you actually have time?' — mild doubt about the premise.", "situation": "A friend has just proposed a plan you suspect they are too busy for.", "distractors": ["Booking an appointment.", "A scheduling poll."] },
+    { "without": "Warum nicht?", "with": "Warum denn nicht?", "withoutTone": "Can sound confrontational.", "withTone": "'Well, why not?' — open, encouraging.", "situation": "A friend hesitates over a suggestion you think is good.", "distractors": ["Challenging a rejected application.", "Cross-examining a defendant."] }
+   ]
+  },
+  {
+   "id": "halt",
+   "particle": "halt",
+   "operator": "resignation — that is simply how it is and nothing can be done",
+   "englishTone": "just / simply / that's how it is",
+   "why": "The verbal shrug. Signals that the speaker has stopped arguing with reality. Southern and central Germany use halt where the north uses eben.",
+   "register": "informal, southern/central",
+   "pairs": [
+    { "without": "Das ist so.", "with": "Das ist halt so.", "withoutTone": "An assertion, open to challenge.", "withTone": "'That's just how it is' — closing the topic.", "situation": "A friend complains about a rule neither of you can change.", "distractors": ["Explaining a rule you are about to change.", "Presenting research findings."] },
+    { "without": "Er ist so.", "with": "Er ist halt so.", "withoutTone": "A description.", "withTone": "Affectionate resignation about someone's character.", "situation": "Someone is annoyed by a mutual friend's usual behaviour.", "distractors": ["A psychological assessment.", "A job reference."] },
+    { "without": "Dann müssen wir warten.", "with": "Dann müssen wir halt warten.", "withoutTone": "A conclusion.", "withTone": "'Then I suppose we wait' — accepting the inevitable.", "situation": "The train is delayed and there is no alternative.", "distractors": ["Announcing a decision as a manager.", "Reading a timetable."] },
+    { "without": "Es regnet oft hier.", "with": "Es regnet hier halt oft.", "withoutTone": "A fact about the climate.", "withTone": "'It just rains a lot here' — no point complaining.", "situation": "A visitor grumbles about the weather.", "distractors": ["A climate report.", "A tourism advertisement."] }
+   ]
+  },
+  {
+   "id": "eben",
+   "particle": "eben",
+   "operator": "confirms a conclusion the other person has just reached — 'exactly'",
+   "englishTone": "exactly / precisely / that's just it",
+   "why": "Very close to halt, but eben more often confirms something just said, while halt more often introduces the resignation. Northern speakers use eben for both.",
+   "register": "neutral; northern equivalent of halt",
+   "pairs": [
+    { "without": "Das meine ich.", "with": "Das meine ich eben.", "withoutTone": "Stating your view.", "withTone": "'That's exactly my point' — agreeing emphatically.", "situation": "Someone has just articulated the thing you were trying to say.", "distractors": ["Introducing a new argument.", "Disagreeing politely."] },
+    { "without": "Er hat keine Zeit.", "with": "Er hat eben keine Zeit.", "withoutTone": "A fact.", "withTone": "'He simply hasn't got time' — end of discussion.", "situation": "Explaining for the third time why someone cannot join.", "distractors": ["Making an excuse you do not believe.", "Asking about someone's availability."] },
+    { "without": "So ist es.", "with": "So ist es eben.", "withoutTone": "Confirmation.", "withTone": "'That's just how it is' — accepting.", "situation": "Reaching the end of an argument nobody wins.", "distractors": ["Opening a debate.", "Delivering a verdict."] },
+    { "without": "Deshalb frage ich.", "with": "Eben deshalb frage ich.", "withoutTone": "Giving your reason.", "withTone": "'That's precisely why I'm asking' — your point, confirmed.", "situation": "Someone raises the exact objection that prompted your question.", "distractors": ["Changing the subject.", "Conceding a point."] }
+   ]
+  },
+  {
+   "id": "wohl",
+   "particle": "wohl",
+   "operator": "marks the statement as an inference rather than knowledge",
+   "englishTone": "probably / I suppose / must be",
+   "why": "Lets you commit to a guess without claiming to know. German uses this where English would add 'I think' or a rising intonation.",
+   "register": "neutral",
+   "pairs": [
+    { "without": "Er ist krank.", "with": "Er ist wohl krank.", "withoutTone": "You know he is ill.", "withTone": "'He must be ill' — you are inferring from his absence.", "situation": "A colleague has not appeared and has not called.", "distractors": ["Reading a sick note.", "Reporting a diagnosis."] },
+    { "without": "Das wird teuer.", "with": "Das wird wohl teuer.", "withoutTone": "A prediction you are sure of.", "withTone": "'That's probably going to be expensive' — hedged.", "situation": "Estimating a repair bill you have not seen yet.", "distractors": ["Quoting a fixed price.", "Signing a contract."] },
+    { "without": "Sie kommt nicht mehr.", "with": "Sie kommt wohl nicht mehr.", "withoutTone": "She told you she is not coming.", "withTone": "'I don't think she's coming' — you are giving up waiting.", "situation": "It is forty minutes past the meeting time.", "distractors": ["Relaying a cancellation.", "Announcing a schedule change."] },
+    { "without": "Du hast recht.", "with": "Du hast wohl recht.", "withoutTone": "Full agreement.", "withTone": "'I suppose you're right' — conceding reluctantly.", "situation": "You have lost an argument but are not thrilled about it.", "distractors": ["Enthusiastic agreement.", "Congratulating someone."] }
+   ]
+  },
+  {
+   "id": "schon",
+   "particle": "schon",
+   "operator": "concedes a point before objecting, or urges impatiently",
+   "englishTone": "sure, but… / come on, already",
+   "why": "Two distinct jobs. Unstressed before an objection it means 'granted'; in a command it means 'get on with it'. The sentence type tells you which.",
+   "register": "neutral",
+   "pairs": [
+    { "without": "Das stimmt, aber…", "with": "Das stimmt schon, aber…", "withoutTone": "Agreement then objection.", "withTone": "'That's true enough, but…' — conceding more warmly first.", "situation": "Disagreeing with a friend without wanting a fight.", "distractors": ["Rejecting an argument outright.", "Fully agreeing."] },
+    { "without": "Komm.", "with": "Komm schon!", "withoutTone": "'Come.'", "withTone": "'Come ON' — impatient or encouraging.", "situation": "Your friend is dithering and you are late.", "distractors": ["Calling a dog to heel formally.", "A written invitation."] },
+    { "without": "Ich mache das.", "with": "Ich mache das schon.", "withoutTone": "Stating your intention.", "withTone": "'I'll handle it, don't worry' — reassurance.", "situation": "Someone is fussing over a task you have under control.", "distractors": ["Volunteering for something new.", "Refusing a task."] },
+    { "without": "Es wird gut gehen.", "with": "Es wird schon gut gehen.", "withoutTone": "A prediction.", "withTone": "'It'll be fine' — comforting someone anxious.", "situation": "A friend is nervous before an exam.", "distractors": ["A risk assessment.", "A weather forecast."] }
+   ]
+  },
+  {
+   "id": "eigentlich",
+   "particle": "eigentlich",
+   "operator": "shifts to a side question, or admits a gap between intention and reality",
+   "englishTone": "actually / by the way / strictly speaking",
+   "why": "In a question it opens a new topic casually. In a statement it flags that reality differs from the plan — 'eigentlich wollte ich…' means you did not.",
+   "register": "neutral, very frequent",
+   "pairs": [
+    { "without": "Wie alt bist du?", "with": "Wie alt bist du eigentlich?", "withoutTone": "A direct question, slightly blunt.", "withTone": "'How old are you, actually?' — a passing curiosity.", "situation": "A thought that occurs to you mid-conversation.", "distractors": ["Filling in a medical form.", "Checking ID at a bar."] },
+    { "without": "Ich wollte anrufen.", "with": "Eigentlich wollte ich anrufen.", "withoutTone": "You intended to call, and may have.", "withTone": "'I meant to call' — and clearly did not.", "situation": "Apologising for going quiet for a week.", "distractors": ["Confirming you made the call.", "Planning tomorrow's calls."] },
+    { "without": "Das ist verboten.", "with": "Das ist eigentlich verboten.", "withoutTone": "A rule.", "withTone": "'That's technically forbidden' — but people do it.", "situation": "Explaining a rule nobody enforces.", "distractors": ["Issuing a fine.", "Drafting the regulation."] },
+    { "without": "Was machst du hier?", "with": "Was machst du eigentlich hier?", "withoutTone": "Can sound hostile.", "withTone": "'So what brings you here?' — curious, not accusing.", "situation": "You unexpectedly meet an acquaintance in another city.", "distractors": ["Security challenging an intruder.", "A teacher catching a truant."] }
+   ]
+  },
+  {
+   "id": "aber",
+   "particle": "aber",
+   "operator": "marks genuine surprise at a degree",
+   "englishTone": "well! / that IS…",
+   "why": "Not the conjunction 'but'. As a particle in an exclamation it expresses that something exceeds expectation.",
+   "register": "exclamations",
+   "pairs": [
+    { "without": "Das ist schön!", "with": "Das ist aber schön!", "withoutTone": "A compliment.", "withTone": "'Well, that IS lovely!' — genuine surprise.", "situation": "You are shown something better than you expected.", "distractors": ["Reading a product description.", "Politely acknowledging a gift you dislike."] },
+    { "without": "Du bist groß geworden!", "with": "Du bist aber groß geworden!", "withoutTone": "An observation.", "withTone": "'Haven't you grown!' — the standard thing to say to a child.", "situation": "Seeing a friend's child after a year.", "distractors": ["A medical growth chart.", "Measuring someone for clothes."] },
+    { "without": "Das ging schnell.", "with": "Das ging aber schnell!", "withoutTone": "A comment on timing.", "withTone": "'That was quick!' — impressed.", "situation": "Someone returns with the thing you asked for far sooner than expected.", "distractors": ["Timing a race.", "Complaining about a rushed job."] },
+    { "without": "Es ist kalt.", "with": "Es ist aber kalt!", "withoutTone": "A statement about the temperature.", "withTone": "'It's freezing!' — reacting to stepping outside.", "situation": "You have just walked out of a warm building.", "distractors": ["Reading a thermometer.", "Writing a climate report."] }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "particle": "ruhig",
+   "operator": "grants permission and removes worry — 'feel free'",
+   "englishTone": "feel free to / go ahead and",
+   "why": "Nothing to do with being quiet. It tells the hearer there is no objection, so it only works in permissions and encouragements.",
+   "register": "informal, encouraging",
+   "pairs": [
+    { "without": "Frag mich.", "with": "Frag mich ruhig.", "withoutTone": "An instruction.", "withTone": "'Feel free to ask me' — no imposition.", "situation": "Reassuring a new colleague who is hesitant to bother you.", "distractors": ["A demand for information.", "An exam rubric."] },
+    { "without": "Nimm dir noch etwas.", "with": "Nimm dir ruhig noch etwas.", "withoutTone": "An offer.", "withTone": "'Go on, have some more' — pressing gently.", "situation": "A guest is being too polite about second helpings.", "distractors": ["A buffet sign.", "A dietician's instruction."] },
+    { "without": "Du kannst später kommen.", "with": "Du kannst ruhig später kommen.", "withoutTone": "Stating a possibility.", "withTone": "'It's absolutely fine to come later' — removing worry.", "situation": "A friend is anxious about being late to your party.", "distractors": ["Setting a deadline.", "Rescheduling a meeting."] },
+    { "without": "Sag mir Bescheid.", "with": "Sag mir ruhig Bescheid.", "withoutTone": "A request.", "withTone": "'Do just let me know' — you would not be imposing.", "situation": "Offering help someone may be reluctant to accept.", "distractors": ["A formal notification requirement.", "An ultimatum."] }
+   ]
+  },
+  {
+   "id": "bloß",
+   "particle": "bloß",
+   "operator": "intensifies a warning, or marks a question as anxious",
+   "englishTone": "just / on earth / whatever you do",
+   "why": "Raises the stakes. In a command it is close to a threat; in a question it signals worry rather than curiosity. Interchangeable with nur in most of these.",
+   "register": "informal, emotionally loaded",
+   "pairs": [
+    { "without": "Sag nichts.", "with": "Sag bloß nichts!", "withoutTone": "An instruction.", "withTone": "'Don't you dare say anything' — urgent.", "situation": "You are about to walk into a surprise party the guest of honour must not learn about.", "distractors": ["A confidentiality clause.", "Advising someone to stay quiet in a library."] },
+    { "without": "Was machen wir jetzt?", "with": "Was machen wir bloß jetzt?", "withoutTone": "Asking for a plan.", "withTone": "'What on earth do we do now?' — near panic.", "situation": "The plan has just collapsed with no obvious fallback.", "distractors": ["Planning a weekend calmly.", "Chairing a meeting."] },
+    { "without": "Wo ist mein Schlüssel?", "with": "Wo ist bloß mein Schlüssel?", "withoutTone": "A question.", "withTone": "'Where on earth is my key?' — searching, frustrated.", "situation": "You are late and patting every pocket.", "distractors": ["Asking a receptionist for a room key.", "Taking inventory."] },
+    { "without": "Vergiss es nicht.", "with": "Vergiss es bloß nicht!", "withoutTone": "A reminder.", "withTone": "'Do NOT forget' — this matters a great deal.", "situation": "Handing over something genuinely important.", "distractors": ["A calendar notification.", "A casual reminder about milk."] }
+   ]
+  },
+  {
+   "id": "etwa",
+   "particle": "etwa",
+   "operator": "asks a question the speaker hopes the answer to is no",
+   "englishTone": "surely not…? / don't tell me…",
+   "why": "Loads the question with an expected answer. A question with etwa is not neutral: it signals dismay at the possibility.",
+   "register": "questions; can sound accusing",
+   "pairs": [
+    { "without": "Hast du das vergessen?", "with": "Hast du das etwa vergessen?", "withoutTone": "A neutral question.", "withTone": "'Don't tell me you forgot' — dismayed.", "situation": "The thing you asked for is nowhere to be seen.", "distractors": ["Politely checking a detail.", "An open-ended survey question."] },
+    { "without": "Bist du müde?", "with": "Bist du etwa müde?", "withoutTone": "Concern.", "withTone": "'You're not TIRED, are you?' — teasing or reproachful.", "situation": "Your friend suggests going home at half past nine.", "distractors": ["A doctor taking a history.", "Offering someone a bed for the night."] },
+    { "without": "Glaubst du das?", "with": "Glaubst du das etwa?", "withoutTone": "Asking someone's view.", "withTone": "'You don't actually believe that?' — incredulous.", "situation": "Someone repeats an obvious piece of misinformation.", "distractors": ["A neutral opinion poll.", "Asking about religious belief respectfully."] },
+    { "without": "Willst du schon gehen?", "with": "Willst du etwa schon gehen?", "withoutTone": "Checking their plans.", "withTone": "'You're not leaving already?' — disappointed.", "situation": "A guest reaches for their coat far earlier than you hoped.", "distractors": ["Calling a taxi for someone.", "Closing time at a museum."] }
+   ]
+  }
+ ]
+}

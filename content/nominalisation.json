@@ -1,0 +1,427 @@
+{
+ "version": "2026-07-26.1",
+ "description": "Nominalstil ↔ Verbalstil (SPEC §3.4d). The B2 written-exam skill and the clearest single marker separating B1 writing from B2 writing. Every pair is reversible and drilled in both directions: German officialese compresses whole clauses into prepositional phrases, and reading it requires being able to unpack them again.",
+ "why": "German administrative and academic prose nominalises heavily. 'Nach der Prüfung des Antrags' is one prepositional phrase doing the work of a full subordinate clause. If you cannot expand it you cannot read a contract; if you cannot compress it you cannot write a report.",
+ "pairs": [
+  {
+   "id": "nom001",
+   "nominal": "Nach der Prüfung des Antrags wurde er genehmigt.",
+   "verbal": "Nachdem der Antrag geprüft worden war, wurde er genehmigt.",
+   "hint": "nach + Genitiv → nachdem + Plusquamperfekt",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom002",
+   "nominal": "Vor dem Beginn der Sitzung gab es Kaffee.",
+   "verbal": "Bevor die Sitzung begann, gab es Kaffee.",
+   "hint": "vor + Dativ → bevor",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom003",
+   "nominal": "Während der Renovierung bleibt das Museum geschlossen.",
+   "verbal": "Während das Museum renoviert wird, bleibt es geschlossen.",
+   "hint": "während + Genitiv → während + Passiv",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom004",
+   "nominal": "Wegen des schlechten Wetters fiel das Spiel aus.",
+   "verbal": "Weil das Wetter schlecht war, fiel das Spiel aus.",
+   "hint": "wegen + Genitiv → weil",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom005",
+   "nominal": "Trotz der hohen Kosten wurde das Projekt begonnen.",
+   "verbal": "Obwohl die Kosten hoch waren, wurde das Projekt begonnen.",
+   "hint": "trotz + Genitiv → obwohl",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom006",
+   "nominal": "Bei Regen findet die Veranstaltung drinnen statt.",
+   "verbal": "Wenn es regnet, findet die Veranstaltung drinnen statt.",
+   "hint": "bei + Dativ → wenn",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom007",
+   "nominal": "Durch den Einsatz neuer Technik sanken die Kosten.",
+   "verbal": "Dadurch, dass neue Technik eingesetzt wurde, sanken die Kosten.",
+   "hint": "durch + Akkusativ → dadurch, dass",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom008",
+   "nominal": "Zur Verbesserung der Qualität wurden Tests eingeführt.",
+   "verbal": "Damit die Qualität verbessert wird, wurden Tests eingeführt.",
+   "hint": "zu + Dativ (Zweck) → damit",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom009",
+   "nominal": "Nach dem Lesen des Berichts stellte sie Fragen.",
+   "verbal": "Nachdem sie den Bericht gelesen hatte, stellte sie Fragen.",
+   "hint": "Nominalisierter Infinitiv → nachdem",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom010",
+   "nominal": "Seit der Einführung des Tickets fahren mehr Menschen Bahn.",
+   "verbal": "Seitdem das Ticket eingeführt wurde, fahren mehr Menschen Bahn.",
+   "hint": "seit + Dativ → seitdem",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom011",
+   "nominal": "Vor der Abfahrt des Zuges kontrolliert man die Karten.",
+   "verbal": "Bevor der Zug abfährt, kontrolliert man die Karten.",
+   "hint": "vor + Dativ → bevor",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom012",
+   "nominal": "Aufgrund der Verspätung verpassten wir den Anschluss.",
+   "verbal": "Weil der Zug Verspätung hatte, verpassten wir den Anschluss.",
+   "hint": "aufgrund + Genitiv → weil",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom013",
+   "nominal": "Bei der Ankunft im Hotel bekamen wir den Schlüssel.",
+   "verbal": "Als wir im Hotel ankamen, bekamen wir den Schlüssel.",
+   "hint": "bei + Dativ (einmalig) → als",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom014",
+   "nominal": "Nach Erhalt der Rechnung müssen Sie zahlen.",
+   "verbal": "Nachdem Sie die Rechnung erhalten haben, müssen Sie zahlen.",
+   "hint": "nach + Genitiv → nachdem",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom015",
+   "nominal": "Durch tägliches Üben verbesserte sich seine Aussprache.",
+   "verbal": "Dadurch, dass er täglich übte, verbesserte sich seine Aussprache.",
+   "hint": "durch + Akkusativ → dadurch, dass",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom016",
+   "nominal": "Zum Schutz der Umwelt gelten strenge Regeln.",
+   "verbal": "Damit die Umwelt geschützt wird, gelten strenge Regeln.",
+   "hint": "zu + Dativ → damit",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom017",
+   "nominal": "Trotz seiner Krankheit kam er zur Arbeit.",
+   "verbal": "Obwohl er krank war, kam er zur Arbeit.",
+   "hint": "trotz + Genitiv → obwohl",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom018",
+   "nominal": "Wegen der Bauarbeiten ist die Straße gesperrt.",
+   "verbal": "Weil gebaut wird, ist die Straße gesperrt.",
+   "hint": "wegen + Genitiv → weil + Passiv",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom019",
+   "nominal": "Nach dem Umzug fühlte sie sich wohler.",
+   "verbal": "Nachdem sie umgezogen war, fühlte sie sich wohler.",
+   "hint": "nach + Dativ → nachdem",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom020",
+   "nominal": "Bei genauerer Betrachtung erscheint das Problem kleiner.",
+   "verbal": "Wenn man es genauer betrachtet, erscheint das Problem kleiner.",
+   "hint": "bei + Dativ → wenn man",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom021",
+   "nominal": "Vor Beginn der Arbeiten wurde ein Gutachten erstellt.",
+   "verbal": "Bevor die Arbeiten begannen, wurde ein Gutachten erstellt.",
+   "hint": "vor + Genitiv → bevor",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom022",
+   "nominal": "Infolge des Sturms fiel der Strom aus.",
+   "verbal": "Weil ein Sturm tobte, fiel der Strom aus.",
+   "hint": "infolge + Genitiv → weil",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom023",
+   "nominal": "Zur Vermeidung von Fehlern lesen Sie die Anleitung.",
+   "verbal": "Damit Fehler vermieden werden, lesen Sie die Anleitung.",
+   "hint": "zu + Dativ → damit",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom024",
+   "nominal": "Während des Studiums arbeitete er nebenbei.",
+   "verbal": "Während er studierte, arbeitete er nebenbei.",
+   "hint": "während + Genitiv → während",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom025",
+   "nominal": "Nach ihrer Rückkehr suchte sie eine Wohnung.",
+   "verbal": "Nachdem sie zurückgekehrt war, suchte sie eine Wohnung.",
+   "hint": "nach + Dativ → nachdem",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom026",
+   "nominal": "Bei Nichtgefallen können Sie die Ware zurücksenden.",
+   "verbal": "Wenn Ihnen die Ware nicht gefällt, können Sie sie zurücksenden.",
+   "hint": "bei + Dativ → wenn",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom027",
+   "nominal": "Durch die Schließung der Filiale verloren viele ihre Arbeit.",
+   "verbal": "Dadurch, dass die Filiale geschlossen wurde, verloren viele ihre Arbeit.",
+   "hint": "durch + Akkusativ → dadurch, dass",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom028",
+   "nominal": "Trotz mehrfacher Versuche gelang es nicht.",
+   "verbal": "Obwohl man es mehrfach versuchte, gelang es nicht.",
+   "hint": "trotz + Genitiv → obwohl",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom029",
+   "nominal": "Vor der Unterschrift sollten Sie alles lesen.",
+   "verbal": "Bevor Sie unterschreiben, sollten Sie alles lesen.",
+   "hint": "vor + Dativ → bevor",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom030",
+   "nominal": "Zur Klärung der Frage wurde ein Experte befragt.",
+   "verbal": "Damit die Frage geklärt wurde, befragte man einen Experten.",
+   "hint": "zu + Dativ → damit",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom031",
+   "nominal": "Nach Abschluss des Projekts feierte das Team.",
+   "verbal": "Nachdem das Projekt abgeschlossen worden war, feierte das Team.",
+   "hint": "nach + Genitiv → nachdem + Passiv",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom032",
+   "nominal": "Bei starkem Wind bleibt die Fähre im Hafen.",
+   "verbal": "Wenn der Wind stark ist, bleibt die Fähre im Hafen.",
+   "hint": "bei + Dativ → wenn",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom033",
+   "nominal": "Wegen fehlender Unterlagen wurde der Antrag abgelehnt.",
+   "verbal": "Weil Unterlagen fehlten, wurde der Antrag abgelehnt.",
+   "hint": "wegen + Genitiv → weil",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom034",
+   "nominal": "Durch Wiederholung festigt sich das Wissen.",
+   "verbal": "Dadurch, dass man wiederholt, festigt sich das Wissen.",
+   "hint": "durch + Akkusativ → dadurch, dass",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom035",
+   "nominal": "Seit dem Verkauf der Firma ist alles anders.",
+   "verbal": "Seitdem die Firma verkauft wurde, ist alles anders.",
+   "hint": "seit + Dativ → seitdem",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom036",
+   "nominal": "Vor dem Einschlafen liest sie immer.",
+   "verbal": "Bevor sie einschläft, liest sie immer.",
+   "hint": "vor + Dativ → bevor",
+   "cefr": "A2"
+  },
+  {
+   "id": "nom037",
+   "nominal": "Nach dem Essen gehen wir spazieren.",
+   "verbal": "Nachdem wir gegessen haben, gehen wir spazieren.",
+   "hint": "nach + Dativ → nachdem",
+   "cefr": "A2"
+  },
+  {
+   "id": "nom038",
+   "nominal": "Trotz des Regens fuhren wir Rad.",
+   "verbal": "Obwohl es regnete, fuhren wir Rad.",
+   "hint": "trotz + Genitiv → obwohl",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom039",
+   "nominal": "Während der Fahrt schlief er ein.",
+   "verbal": "Während er fuhr, schlief er ein.",
+   "hint": "während + Genitiv → während",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom040",
+   "nominal": "Bei der Reparatur half mir mein Bruder.",
+   "verbal": "Als ich reparierte, half mir mein Bruder.",
+   "hint": "bei + Dativ → als",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom041",
+   "nominal": "Zur Sicherheit nehmen wir zwei Schlüssel mit.",
+   "verbal": "Damit wir sicher sind, nehmen wir zwei Schlüssel mit.",
+   "hint": "zu + Dativ → damit",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom042",
+   "nominal": "Nach der Ankunft riefen wir sofort an.",
+   "verbal": "Nachdem wir angekommen waren, riefen wir sofort an.",
+   "hint": "nach + Dativ → nachdem",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom043",
+   "nominal": "Wegen Krankheit bleibt das Geschäft geschlossen.",
+   "verbal": "Weil der Inhaber krank ist, bleibt das Geschäft geschlossen.",
+   "hint": "wegen + Genitiv → weil",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom044",
+   "nominal": "Durch den Umbau gewann die Wohnung an Licht.",
+   "verbal": "Dadurch, dass umgebaut wurde, gewann die Wohnung an Licht.",
+   "hint": "durch + Akkusativ → dadurch, dass",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom045",
+   "nominal": "Vor der Prüfung war sie sehr nervös.",
+   "verbal": "Bevor sie die Prüfung schrieb, war sie sehr nervös.",
+   "hint": "vor + Dativ → bevor",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom046",
+   "nominal": "Bei Bedarf rufen Sie uns an.",
+   "verbal": "Wenn Sie etwas brauchen, rufen Sie uns an.",
+   "hint": "bei + Dativ → wenn",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom047",
+   "nominal": "Nach langem Warten kam endlich der Bus.",
+   "verbal": "Nachdem wir lange gewartet hatten, kam endlich der Bus.",
+   "hint": "nach + Dativ → nachdem",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom048",
+   "nominal": "Trotz guter Vorbereitung fiel er durch.",
+   "verbal": "Obwohl er sich gut vorbereitet hatte, fiel er durch.",
+   "hint": "trotz + Genitiv → obwohl",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom049",
+   "nominal": "Zur Erinnerung an den Tag machten wir Fotos.",
+   "verbal": "Damit wir uns an den Tag erinnern, machten wir Fotos.",
+   "hint": "zu + Dativ → damit",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom050",
+   "nominal": "Während des Gesprächs machte sie sich Notizen.",
+   "verbal": "Während sie sprachen, machte sie sich Notizen.",
+   "hint": "während + Genitiv → während",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom051",
+   "nominal": "Seit seiner Pensionierung reist er viel.",
+   "verbal": "Seitdem er pensioniert ist, reist er viel.",
+   "hint": "seit + Dativ → seitdem",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom052",
+   "nominal": "Nach Rücksprache mit dem Chef entschied sie.",
+   "verbal": "Nachdem sie mit dem Chef gesprochen hatte, entschied sie.",
+   "hint": "nach + Dativ → nachdem",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom053",
+   "nominal": "Bei näherem Hinsehen erkannte ich den Fehler.",
+   "verbal": "Als ich näher hinsah, erkannte ich den Fehler.",
+   "hint": "bei + Dativ → als",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom054",
+   "nominal": "Durch das Training wurde er schneller.",
+   "verbal": "Dadurch, dass er trainierte, wurde er schneller.",
+   "hint": "durch + Akkusativ → dadurch, dass",
+   "cefr": "B1"
+  },
+  {
+   "id": "nom055",
+   "nominal": "Wegen des Streiks fielen viele Züge aus.",
+   "verbal": "Weil gestreikt wurde, fielen viele Züge aus.",
+   "hint": "wegen + Genitiv → weil + Passiv",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom056",
+   "nominal": "Vor der Reise buchten wir das Hotel.",
+   "verbal": "Bevor wir reisten, buchten wir das Hotel.",
+   "hint": "vor + Dativ → bevor",
+   "cefr": "A2"
+  },
+  {
+   "id": "nom057",
+   "nominal": "Zur Vorbereitung auf die Prüfung las sie viel.",
+   "verbal": "Um sich auf die Prüfung vorzubereiten, las sie viel.",
+   "hint": "zu + Dativ → um … zu",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom058",
+   "nominal": "Nach dem Aufstehen trinkt er Kaffee.",
+   "verbal": "Nachdem er aufgestanden ist, trinkt er Kaffee.",
+   "hint": "nach + Dativ → nachdem",
+   "cefr": "A2"
+  },
+  {
+   "id": "nom059",
+   "nominal": "Trotz der Warnung ging er weiter.",
+   "verbal": "Obwohl man ihn gewarnt hatte, ging er weiter.",
+   "hint": "trotz + Genitiv → obwohl",
+   "cefr": "B2"
+  },
+  {
+   "id": "nom060",
+   "nominal": "Bei der Ankunft des Zuges war der Bahnsteig voll.",
+   "verbal": "Als der Zug ankam, war der Bahnsteig voll.",
+   "hint": "bei + Genitiv → als",
+   "cefr": "B1"
+  }
+ ]
+}

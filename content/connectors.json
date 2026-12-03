@@ -1,0 +1,88 @@
+{
+ "version": "2026-07-26.1",
+ "description": "Connectors organised by CLAUSE EFFECT (SPEC §3.4f), never alphabetically. What matters about a connector is what it does to the word order of the clause that follows it, so that is the only sensible way to group them. Getting this right is the fastest way to sound B2 while the rest of the grammar catches up.",
+
+ "groups": [
+  {
+   "id": "verb-final",
+   "label": "Sends the verb to the end",
+   "effect": "The finite verb moves to the very end of its own clause.",
+   "why": "These are subordinating conjunctions: they make their clause a dependent one, and a dependent clause in German puts its verb last. This is the single biggest word-order tell of a German sentence.",
+   "orderTag": "order.verb-final",
+   "connectors": [
+    { "connector": "weil", "gloss": "because", "example": "Ich bleibe zu Hause, weil ich krank bin.", "exampleEnglish": "I'm staying home because I'm ill." },
+    { "connector": "obwohl", "gloss": "although", "example": "Er geht arbeiten, obwohl er krank ist.", "exampleEnglish": "He goes to work although he's ill." },
+    { "connector": "dass", "gloss": "that", "example": "Ich weiß, dass du recht hast.", "exampleEnglish": "I know that you're right." },
+    { "connector": "damit", "gloss": "so that (purpose)", "example": "Ich spare, damit ich reisen kann.", "exampleEnglish": "I'm saving so that I can travel.", "note": "Use damit when the two clauses have different subjects; use um…zu when they share one." },
+    { "connector": "während", "gloss": "while, whereas", "example": "Während er kocht, decke ich den Tisch.", "exampleEnglish": "While he cooks, I set the table." },
+    { "connector": "bevor", "gloss": "before", "example": "Bevor du gehst, ruf mich an.", "exampleEnglish": "Before you go, call me." },
+    { "connector": "nachdem", "gloss": "after", "example": "Nachdem wir gegessen hatten, gingen wir spazieren.", "exampleEnglish": "After we had eaten, we went for a walk.", "note": "nachdem forces a tense step back: Plusquamperfekt with Präteritum, or Perfekt with Präsens." },
+    { "connector": "sodass", "gloss": "so that (result)", "example": "Es regnete stark, sodass wir zu Hause blieben.", "exampleEnglish": "It rained hard, so we stayed home." },
+    { "connector": "indem", "gloss": "by (doing)", "example": "Man lernt Sprachen, indem man sie benutzt.", "exampleEnglish": "You learn languages by using them.", "note": "The B2 workhorse for describing method. No English one-word equivalent." },
+    { "connector": "falls", "gloss": "in case, if", "example": "Falls es regnet, nehmen wir den Bus.", "exampleEnglish": "If it rains, we'll take the bus." },
+    { "connector": "seitdem", "gloss": "since (time)", "example": "Seitdem ich hier wohne, fahre ich Rad.", "exampleEnglish": "Since I've lived here, I cycle." },
+    { "connector": "wenn", "gloss": "if, whenever", "example": "Wenn ich Zeit habe, lese ich.", "exampleEnglish": "When I have time, I read." },
+    { "connector": "als", "gloss": "when (single past event)", "example": "Als ich klein war, wohnten wir in Bonn.", "exampleEnglish": "When I was small, we lived in Bonn.", "note": "als for one completed past occasion, wenn for repeated or present ones. This distinction is tested constantly." },
+    { "connector": "ob", "gloss": "whether", "example": "Ich weiß nicht, ob er kommt.", "exampleEnglish": "I don't know whether he's coming." },
+    { "connector": "sobald", "gloss": "as soon as", "example": "Sobald ich fertig bin, melde ich mich.", "exampleEnglish": "As soon as I'm done, I'll get in touch." },
+    { "connector": "solange", "gloss": "as long as", "example": "Solange es regnet, bleiben wir hier.", "exampleEnglish": "As long as it's raining, we'll stay here." },
+    { "connector": "wobei", "gloss": "whereby, although", "example": "Es funktioniert, wobei es langsam ist.", "exampleEnglish": "It works, though it's slow." },
+    { "connector": "zumal", "gloss": "especially since", "example": "Wir sollten gehen, zumal es spät ist.", "exampleEnglish": "We should go, especially since it's late." }
+   ]
+  },
+  {
+   "id": "position-0",
+   "label": "Sits outside the clause",
+   "effect": "Occupies position zero and changes nothing. The clause after it keeps normal main-clause order.",
+   "why": "These five are coordinating conjunctions. They join two equal clauses and do not count as a constituent, so the finite verb is still second — counting from AFTER the conjunction.",
+   "orderTag": "order.v2",
+   "connectors": [
+    { "connector": "und", "gloss": "and", "example": "Ich koche, und du deckst den Tisch.", "exampleEnglish": "I'll cook and you set the table." },
+    { "connector": "aber", "gloss": "but", "example": "Ich wollte kommen, aber ich hatte keine Zeit.", "exampleEnglish": "I wanted to come but I had no time." },
+    { "connector": "oder", "gloss": "or", "example": "Wir gehen ins Kino, oder wir bleiben hier.", "exampleEnglish": "We'll go to the cinema or stay here." },
+    { "connector": "denn", "gloss": "because, for", "example": "Ich bleibe zu Hause, denn ich bin krank.", "exampleEnglish": "I'm staying home, for I'm ill.", "note": "Same meaning as weil, opposite word order. Swapping the two is the cheapest way to practise the contrast." },
+    { "connector": "sondern", "gloss": "but rather", "example": "Er kommt nicht heute, sondern morgen.", "exampleEnglish": "He's coming not today but tomorrow.", "note": "Only after a negative. 'not X but Y' is nicht X, sondern Y — never aber." }
+   ]
+  },
+  {
+   "id": "position-1",
+   "label": "Takes the first slot and triggers inversion",
+   "effect": "Fills the Vorfeld itself, so the subject has to move behind the finite verb.",
+   "why": "These are adverbs, not conjunctions. An adverb in the first position IS the one constituent before the verb, so the verb stays second and the subject gets pushed to third. Writing 'deshalb ich gehe' is the classic error.",
+   "orderTag": "order.v2",
+   "connectors": [
+    { "connector": "deshalb", "gloss": "therefore", "example": "Es regnet. Deshalb bleiben wir zu Hause.", "exampleEnglish": "It's raining. So we're staying home." },
+    { "connector": "deswegen", "gloss": "for that reason", "example": "Deswegen habe ich abgesagt.", "exampleEnglish": "That's why I cancelled." },
+    { "connector": "trotzdem", "gloss": "nevertheless", "example": "Es regnete. Trotzdem gingen wir spazieren.", "exampleEnglish": "It rained. We went for a walk anyway." },
+    { "connector": "dennoch", "gloss": "nonetheless", "example": "Der Preis ist hoch. Dennoch lohnt es sich.", "exampleEnglish": "The price is high. It's still worth it." },
+    { "connector": "außerdem", "gloss": "besides, moreover", "example": "Außerdem ist es billiger.", "exampleEnglish": "Besides, it's cheaper." },
+    { "connector": "allerdings", "gloss": "admittedly, however", "example": "Allerdings war das Wetter schlecht.", "exampleEnglish": "The weather was bad, though." },
+    { "connector": "jedoch", "gloss": "however", "example": "Jedoch blieb das Ergebnis gleich.", "exampleEnglish": "The result stayed the same, however." },
+    { "connector": "stattdessen", "gloss": "instead", "example": "Stattdessen nahmen wir den Zug.", "exampleEnglish": "Instead we took the train." },
+    { "connector": "folglich", "gloss": "consequently", "example": "Folglich mussten wir umplanen.", "exampleEnglish": "Consequently we had to replan." },
+    { "connector": "andererseits", "gloss": "on the other hand", "example": "Andererseits ist es weit.", "exampleEnglish": "On the other hand, it's far." },
+    { "connector": "zudem", "gloss": "in addition", "example": "Zudem fehlt uns das Geld.", "exampleEnglish": "In addition we lack the money." },
+    { "connector": "somit", "gloss": "thus", "example": "Somit ist die Frage geklärt.", "exampleEnglish": "The question is thus settled." },
+    { "connector": "immerhin", "gloss": "at least, after all", "example": "Immerhin hat es nicht geregnet.", "exampleEnglish": "At least it didn't rain." },
+    { "connector": "schließlich", "gloss": "after all, finally", "example": "Schließlich haben wir es geschafft.", "exampleEnglish": "In the end we managed it." }
+   ]
+  },
+  {
+   "id": "two-part",
+   "label": "Two-part connectors",
+   "effect": "Both halves have to appear, and each half sits in a specific place.",
+   "why": "These are the ones that lift a speaking exam. je…desto in particular is worth more marks per second of study than anything else in this file — and it is the only structure in German with a comparative in BOTH clauses and verb-final in the first.",
+   "orderTag": "order.v2",
+   "connectors": [
+    { "connector": "entweder … oder", "gloss": "either … or", "example": "Entweder fahren wir, oder wir bleiben.", "exampleEnglish": "Either we go or we stay." },
+    { "connector": "weder … noch", "gloss": "neither … nor", "example": "Er spricht weder Französisch noch Spanisch.", "exampleEnglish": "He speaks neither French nor Spanish.", "note": "Already negative — never add nicht." },
+    { "connector": "sowohl … als auch", "gloss": "both … and", "example": "Sie spricht sowohl Deutsch als auch Russisch.", "exampleEnglish": "She speaks both German and Russian." },
+    { "connector": "nicht nur … sondern auch", "gloss": "not only … but also", "example": "Das ist nicht nur billig, sondern auch schnell.", "exampleEnglish": "That's not only cheap but also fast." },
+    { "connector": "je … desto", "gloss": "the … the", "example": "Je mehr ich lerne, desto besser verstehe ich.", "exampleEnglish": "The more I learn, the better I understand.", "note": "je-clause is VERB-FINAL; desto-clause puts the comparative first and then the verb. Two different orders in one sentence." },
+    { "connector": "je … umso", "gloss": "the … the", "example": "Je früher, umso besser.", "exampleEnglish": "The earlier the better.", "note": "umso is interchangeable with desto." },
+    { "connector": "zwar … aber", "gloss": "admittedly … but", "example": "Das Zimmer ist zwar klein, aber sehr hell.", "exampleEnglish": "The room is small, but very bright.", "note": "Concede then object. Makes an opinion sound considered rather than blunt." },
+    { "connector": "einerseits … andererseits", "gloss": "on the one hand … on the other", "example": "Einerseits ist es teuer, andererseits spart man Zeit.", "exampleEnglish": "On the one hand it's expensive, on the other you save time." }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1410 @@
+{
+ "version": "2026-07-26.1",
+ "description": "Phase 0 seed. 60 sentences, natural spoken/written modern German, covering every non-audio skill tag in SPEC §2. Bump `version` after editing so the app knows to re-seed. Run `npm run validate:content` before trusting an edit.",
+ "sentences": [
+  {
+   "id": "s001",
+   "de": "Ich helfe meinem Bruder bei den Hausaufgaben.",
+   "en": "I'm helping my brother with his homework.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.dat.after-verb",
+    "gender.assignment"
+   ],
+   "clozeTargets": [
+    {
+     "text": "meinem",
+     "tests": [
+      "case.dat.after-verb"
+     ],
+     "why": "helfen takes the dative and never has an accusative object, and der Bruder is masculine, so mein- takes -em"
+    }
+   ]
+  },
+  {
+   "id": "s002",
+   "de": "Kannst du mir mal kurz helfen?",
+   "en": "Could you give me a hand for a second?",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.dat.after-verb",
+    "particle.modal"
+   ],
+   "clozeTargets": [
+    {
+     "text": "mir",
+     "tests": [
+      "case.dat.after-verb"
+     ],
+     "why": "helfen asks for the dative, so it is mir and never mich"
+    },
+    {
+     "text": "mal",
+     "tests": [
+      "particle.modal"
+     ],
+     "why": "mal shrinks the request to something trivial; without it the question sounds like a real imposition"
+    }
+   ]
+  },
+  {
+   "id": "s003",
+   "de": "Wir warten schon seit einer halben Stunde auf den Bus.",
+   "en": "We've been waiting for the bus for half an hour already.",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.valency-prep",
+    "adj.mixed"
+   ],
+   "clozeTargets": [
+    {
+     "text": "auf den",
+     "tests": [
+      "verb.valency-prep"
+     ],
+     "why": "warten auf is one unit and the preposition fixes the accusative, so der Bus becomes den Bus"
+    },
+    {
+     "text": "halben",
+     "tests": [
+      "adj.mixed"
+     ],
+     "why": "einer already signals feminine dative, so the adjective goes lazy and takes -en"
+    }
+   ]
+  },
+  {
+   "id": "s004",
+   "de": "Sie interessiert sich sehr für alte Filme.",
+   "en": "She's really into old films.",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.valency-prep",
+    "verb.reflexive",
+    "adj.strong"
+   ],
+   "clozeTargets": [
+    {
+     "text": "sich",
+     "tests": [
+      "verb.reflexive"
+     ],
+     "why": "sich interessieren is reflexive, the pronoun is not optional, and it is accusative here"
+    },
+    {
+     "text": "für",
+     "tests": [
+      "verb.valency-prep"
+     ],
+     "why": "sich interessieren für + accusative is fixed; no other preposition works and none of it is derivable"
+    },
+    {
+     "text": "alte",
+     "tests": [
+      "adj.strong"
+     ],
+     "why": "there is no article before the plural noun, so the adjective has to carry the die-signal itself: -e"
+    }
+   ]
+  },
+  {
+   "id": "s005",
+   "de": "Ich denke oft an meine Zeit in Berlin.",
+   "en": "I often think about my time in Berlin.",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.valency-prep"
+   ],
+   "clozeTargets": [
+    {
+     "text": "an",
+     "tests": [
+      "verb.valency-prep"
+     ],
+     "why": "denken always goes with an + accusative; the preposition is part of the verb, so learn them as one word"
+    }
+   ]
+  },
+  {
+   "id": "s006",
+   "de": "Das Buch liegt auf dem Tisch.",
+   "en": "The book is lying on the table.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.wechselprep.wo"
+   ],
+   "clozeTargets": [
+    {
+     "text": "auf dem",
+     "tests": [
+      "case.wechselprep.wo"
+     ],
+     "why": "wo? the book is already lying there and nothing moves, so auf takes the dative"
+    }
+   ]
+  },
+  {
+   "id": "s007",
+   "de": "Leg das Buch bitte auf den Tisch.",
+   "en": "Put the book on the table, please.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.wechselprep.wohin"
+   ],
+   "clozeTargets": [
+    {
+     "text": "auf den",
+     "tests": [
+      "case.wechselprep.wohin"
+     ],
+     "why": "wohin? the book moves onto the table, so auf takes the accusative — legen is the motion half of the legen/liegen pair"
+    }
+   ]
+  },
+  {
+   "id": "s008",
+   "de": "Ich hänge das Bild über das Sofa.",
+   "en": "I'm hanging the picture above the sofa.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.wechselprep.wohin"
+   ],
+   "clozeTargets": [
+    {
+     "text": "über das",
+     "tests": [
+      "case.wechselprep.wohin"
+     ],
+     "why": "hängen with a direct object means putting something somewhere, so there is motion and über takes the accusative"
+    }
+   ]
+  },
+  {
+   "id": "s009",
+   "de": "Das Bild hängt schon über dem Sofa.",
+   "en": "The picture is already hanging above the sofa.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.wechselprep.wo"
+   ],
+   "clozeTargets": [
+    {
+     "text": "über dem",
+     "tests": [
+      "case.wechselprep.wo"
+     ],
+     "why": "hängen without an object describes a state, nothing moves, so über takes the dative"
+    }
+   ]
+  },
+  {
+   "id": "s010",
+   "de": "Stell die Flasche bitte in den Kühlschrank.",
+   "en": "Put the bottle in the fridge, please.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.wechselprep.wohin"
+   ],
+   "clozeTargets": [
+    {
+     "text": "in den",
+     "tests": [
+      "case.wechselprep.wohin"
+     ],
+     "why": "stellen puts something somewhere, the bottle ends up inside, so accusative"
+    }
+   ]
+  },
+  {
+   "id": "s011",
+   "de": "Die Milch steht schon im Kühlschrank.",
+   "en": "The milk is already in the fridge.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.wechselprep.wo"
+   ],
+   "clozeTargets": [
+    {
+     "text": "im",
+     "tests": [
+      "case.wechselprep.wo"
+     ],
+     "why": "stehen describes where something already is, so dative — and in dem always contracts to im"
+    }
+   ]
+  },
+  {
+   "id": "s012",
+   "de": "Wegen des schlechten Wetters bleiben wir heute zu Hause.",
+   "en": "We're staying home today because of the bad weather.",
+   "cefr": "B1",
+   "grammarTags": [
+    "case.gen",
+    "adj.weak",
+    "order.v2"
+   ],
+   "clozeTargets": [
+    {
+     "text": "des",
+     "tests": [
+      "case.gen"
+     ],
+     "why": "wegen takes the genitive, and das Wetter is neuter, so des Wetters with an -s on the noun too"
+    },
+    {
+     "text": "schlechten",
+     "tests": [
+      "adj.weak"
+     ],
+     "why": "des already signals the genitive, so the adjective takes the lazy -en"
+    },
+    {
+     "text": "bleiben",
+     "tests": [
+      "order.v2"
+     ],
+     "why": "the wegen-phrase fills position 1, so the finite verb still has to be the second element and the subject moves behind it"
+    }
+   ]
+  },
+  {
+   "id": "s013",
+   "de": "Trotz des Regens sind wir spazieren gegangen.",
+   "en": "We went for a walk despite the rain.",
+   "cefr": "B1",
+   "grammarTags": [
+    "case.gen",
+    "verb.perfekt-aux"
+   ],
+   "clozeTargets": [
+    {
+     "text": "des",
+     "tests": [
+      "case.gen"
+     ],
+     "why": "trotz takes the genitive, and der Regen is masculine, so des Regens"
+    },
+    {
+     "text": "sind",
+     "tests": [
+      "verb.perfekt-aux"
+     ],
+     "why": "gehen is motion, so the Perfekt is built with sein and not haben"
+    }
+   ]
+  },
+  {
+   "id": "s014",
+   "de": "Er ist gestern viel zu spät nach Hause gekommen.",
+   "en": "He got home far too late yesterday.",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.perfekt-aux",
+    "order.v2"
+   ],
+   "clozeTargets": [
+    {
+     "text": "ist",
+     "tests": [
+      "verb.perfekt-aux"
+     ],
+     "why": "kommen is a motion verb, so its Perfekt takes sein"
+    }
+   ]
+  },
+  {
+   "id": "s015",
+   "de": "Ich habe den ganzen Tag noch nichts gegessen.",
+   "en": "I haven't eaten anything all day.",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.perfekt-aux",
+    "adj.weak",
+    "verb.strong-ablaut"
+   ],
+   "clozeTargets": [
+    {
+     "text": "habe",
+     "tests": [
+      "verb.perfekt-aux"
+     ],
+     "why": "essen is neither motion nor a change of state, so haben"
+    },
+    {
+     "text": "gegessen",
+     "tests": [
+      "verb.strong-ablaut"
+     ],
+     "why": "essen belongs to the e-a-e class (essen, aß, gegessen) alongside geben, sehen, lesen and vergessen"
+    },
+    {
+     "text": "den ganzen",
+     "tests": [
+      "adj.weak"
+     ],
+     "why": "den already signals masculine accusative, so the adjective goes lazy with -en"
+    }
+   ]
+  },
+  {
+   "id": "s016",
+   "de": "Wir sind mit dem Zug nach München gefahren.",
+   "en": "We took the train to Munich.",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.perfekt-aux",
+    "verb.strong-ablaut"
+   ],
+   "clozeTargets": [
+    {
+     "text": "sind",
+     "tests": [
+      "verb.perfekt-aux"
+     ],
+     "why": "fahren is motion, so sein"
+    },
+    {
+     "text": "gefahren",
+     "tests": [
+      "verb.strong-ablaut"
+     ],
+     "why": "fahren is a-u-a (fahren, fuhr, gefahren), the same pattern as tragen, schlagen and waschen"
+    }
+   ]
+  },
+  {
+   "id": "s017",
+   "de": "Hast du den Film schon gesehen?",
+   "en": "Have you seen the film yet?",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.acc.after-verb",
+    "verb.perfekt-aux"
+   ],
+   "clozeTargets": [
+    {
+     "text": "den",
+     "tests": [
+      "case.acc.after-verb"
+     ],
+     "why": "sehen takes a direct object and der Film is masculine, so the accusative den"
+    }
+   ]
+  },
+  {
+   "id": "s018",
+   "de": "Sie hat mir gestern eine lange E-Mail geschrieben.",
+   "en": "She wrote me a long email yesterday.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.dat.after-verb",
+    "adj.mixed"
+   ],
+   "clozeTargets": [
+    {
+     "text": "mir",
+     "tests": [
+      "case.dat.after-verb"
+     ],
+     "why": "schreiben puts the person in the dative and the thing written in the accusative"
+    },
+    {
+     "text": "lange",
+     "tests": [
+      "adj.mixed"
+     ],
+     "why": "eine already signals feminine accusative, so the adjective is lazy: -e"
+    }
+   ]
+  },
+  {
+   "id": "s019",
+   "de": "Ein guter Kaffee kostet hier fast vier Euro.",
+   "en": "A decent coffee costs almost four euros here.",
+   "cefr": "A2",
+   "grammarTags": [
+    "adj.mixed",
+    "gender.assignment"
+   ],
+   "clozeTargets": [
+    {
+     "text": "guter",
+     "tests": [
+      "adj.mixed"
+     ],
+     "why": "ein is one of the three blind slots where the article cannot show gender, so the adjective takes over the der-ending: -er"
+    }
+   ]
+  },
+  {
+   "id": "s020",
+   "de": "Ich trinke gern kaltes Wasser mit Zitrone.",
+   "en": "I like drinking cold water with lemon.",
+   "cefr": "A2",
+   "grammarTags": [
+    "adj.strong",
+    "gender.assignment"
+   ],
+   "clozeTargets": [
+    {
+     "text": "kaltes",
+     "tests": [
+      "adj.strong"
+     ],
+     "why": "there is no article at all, so the adjective must carry the das-ending itself: -es"
+    }
+   ]
+  },
+  {
+   "id": "s021",
+   "de": "Der neue Kollege ist wirklich nett.",
+   "en": "The new colleague is really nice.",
+   "cefr": "A2",
+   "grammarTags": [
+    "adj.weak"
+   ],
+   "clozeTargets": [
+    {
+     "text": "neue",
+     "tests": [
+      "adj.weak"
+     ],
+     "why": "der already signals masculine nominative, so the adjective takes the lazy -e"
+    }
+   ]
+  },
+  {
+   "id": "s022",
+   "de": "Wir haben gestern einen alten Freund getroffen.",
+   "en": "We ran into an old friend yesterday.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.acc.after-verb",
+    "adj.mixed",
+    "verb.strong-ablaut"
+   ],
+   "clozeTargets": [
+    {
+     "text": "einen",
+     "tests": [
+      "case.acc.after-verb"
+     ],
+     "why": "treffen takes a direct object and der Freund is masculine, so einen"
+    },
+    {
+     "text": "alten",
+     "tests": [
+      "adj.mixed"
+     ],
+     "why": "einen already signals masculine accusative, so the adjective is lazy: -en"
+    },
+    {
+     "text": "getroffen",
+     "tests": [
+      "verb.strong-ablaut"
+     ],
+     "why": "treffen is e-a-o (treffen, traf, getroffen), like sprechen, helfen, werfen and brechen"
+    }
+   ]
+  },
+  {
+   "id": "s023",
+   "de": "Am Morgen trinke ich am liebsten frischen Kaffee.",
+   "en": "In the morning I most like drinking fresh coffee.",
+   "cefr": "A2",
+   "grammarTags": [
+    "adj.strong",
+    "order.v2"
+   ],
+   "clozeTargets": [
+    {
+     "text": "frischen",
+     "tests": [
+      "adj.strong"
+     ],
+     "why": "no article before the noun, so the adjective carries the der-signal itself, and masculine accusative is -en"
+    },
+    {
+     "text": "trinke",
+     "tests": [
+      "order.v2"
+     ],
+     "why": "Am Morgen occupies position 1, so the finite verb is second and ich follows it"
+    }
+   ]
+  },
+  {
+   "id": "s024",
+   "de": "Ich weiß nicht, ob er heute noch kommt.",
+   "en": "I don't know whether he's still coming today.",
+   "cefr": "A2",
+   "grammarTags": [
+    "order.verb-final",
+    "connector.subordinating"
+   ],
+   "clozeTargets": [
+    {
+     "text": "kommt",
+     "tests": [
+      "order.verb-final"
+     ],
+     "why": "ob is subordinating, so the finite verb drops to the very end of its clause"
+    },
+    {
+     "text": "ob",
+     "tests": [
+      "connector.subordinating"
+     ],
+     "why": "ob is whether, not if-as-condition — that would be wenn — and like every subordinating connector it throws the verb to the end"
+    }
+   ]
+  },
+  {
+   "id": "s025",
+   "de": "Sie sagt, dass sie morgen keine Zeit hat.",
+   "en": "She says she doesn't have time tomorrow.",
+   "cefr": "A2",
+   "grammarTags": [
+    "order.verb-final",
+    "connector.subordinating"
+   ],
+   "clozeTargets": [
+    {
+     "text": "hat",
+     "tests": [
+      "order.verb-final"
+     ],
+     "why": "dass sends the finite verb to the end; everything else in the clause comes before it"
+    }
+   ]
+  },
+  {
+   "id": "s026",
+   "de": "Ich bleibe heute zu Hause, weil ich mich nicht gut fühle.",
+   "en": "I'm staying home today because I'm not feeling well.",
+   "cefr": "A2",
+   "grammarTags": [
+    "order.verb-final",
+    "connector.subordinating",
+    "verb.reflexive"
+   ],
+   "clozeTargets": [
+    {
+     "text": "fühle",
+     "tests": [
+      "order.verb-final"
+     ],
+     "why": "weil is subordinating, so the finite verb goes last"
+    },
+    {
+     "text": "mich",
+     "tests": [
+      "verb.reflexive"
+     ],
+     "why": "sich fühlen is reflexive and there is no other object, so the reflexive pronoun is accusative"
+    }
+   ]
+  },
+  {
+   "id": "s027",
+   "de": "Obwohl es den ganzen Tag geregnet hat, sind wir joggen gegangen.",
+   "en": "Even though it rained all day, we went running.",
+   "cefr": "B1",
+   "grammarTags": [
+    "connector.subordinating",
+    "order.verb-final",
+    "order.v2",
+    "verb.perfekt-aux"
+   ],
+   "clozeTargets": [
+    {
+     "text": "hat",
+     "tests": [
+      "order.verb-final"
+     ],
+     "why": "obwohl is subordinating, so even the auxiliary lands at the very end, behind its own participle"
+    },
+    {
+     "text": "sind",
+     "tests": [
+      "order.v2"
+     ],
+     "why": "the whole obwohl-clause counts as position 1, so the main clause's finite verb comes immediately after the comma"
+    }
+   ]
+  },
+  {
+   "id": "s028",
+   "de": "Es hat den ganzen Tag geregnet, deshalb sind wir zu Hause geblieben.",
+   "en": "It rained all day, so we stayed home.",
+   "cefr": "A2",
+   "grammarTags": [
+    "connector.adverbial",
+    "order.v2",
+    "verb.perfekt-aux"
+   ],
+   "clozeTargets": [
+    {
+     "text": "sind",
+     "tests": [
+      "connector.adverbial"
+     ],
+     "why": "deshalb is an adverb, not a conjunction; it occupies position 1, so the finite verb comes second and the subject follows it"
+    }
+   ]
+  },
+  {
+   "id": "s029",
+   "de": "Der Zug hatte Verspätung, trotzdem war ich pünktlich im Büro.",
+   "en": "The train was delayed, but I still got to the office on time.",
+   "cefr": "B1",
+   "grammarTags": [
+    "connector.adverbial",
+    "order.v2"
+   ],
+   "clozeTargets": [
+    {
+     "text": "war ich",
+     "tests": [
+      "connector.adverbial"
+     ],
+     "why": "trotzdem fills position 1, so the verb comes second and the subject is pushed behind it"
+    }
+   ]
+  },
+  {
+   "id": "s030",
+   "de": "Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin.",
+   "en": "I'm taking the train to Berlin tomorrow for work.",
+   "cefr": "B1",
+   "grammarTags": [
+    "order.tekamolo"
+   ],
+   "clozeTargets": [
+    {
+     "text": "morgen wegen der Arbeit mit dem Zug",
+     "tests": [
+      "order.tekamolo"
+     ],
+     "why": "the middle field runs Temporal, Kausal, Modal, Lokal: morgen, then wegen der Arbeit, then mit dem Zug, and nach Berlin last"
+    }
+   ]
+  },
+  {
+   "id": "s031",
+   "de": "Wir treffen uns nachher wegen des Projekts kurz im Büro.",
+   "en": "We're meeting up briefly at the office later about the project.",
+   "cefr": "B1",
+   "grammarTags": [
+    "order.tekamolo",
+    "verb.reflexive",
+    "case.gen"
+   ],
+   "clozeTargets": [
+    {
+     "text": "nachher wegen des Projekts kurz",
+     "tests": [
+      "order.tekamolo"
+     ],
+     "why": "Temporal before Kausal before Modal: nachher, wegen des Projekts, kurz — and the Lokal im Büro closes the middle field"
+    },
+    {
+     "text": "uns",
+     "tests": [
+      "verb.reflexive"
+     ],
+     "why": "sich treffen is reflexive in its reciprocal sense: wir treffen uns means we meet each other"
+    }
+   ]
+  },
+  {
+   "id": "s032",
+   "de": "Der Bus fährt jeden Morgen pünktlich vom Bahnhof ab.",
+   "en": "The bus leaves the station on time every morning.",
+   "cefr": "A2",
+   "grammarTags": [
+    "order.separable-prefix",
+    "order.tekamolo"
+   ],
+   "clozeTargets": [
+    {
+     "text": "ab",
+     "tests": [
+      "order.separable-prefix"
+     ],
+     "why": "abfahren splits in a main clause and the prefix waits at the very end, so you do not know it is abfahren until the sentence stops"
+    }
+   ]
+  },
+  {
+   "id": "s033",
+   "de": "Ich rufe dich heute Abend nach dem Essen an.",
+   "en": "I'll call you tonight after dinner.",
+   "cefr": "A2",
+   "grammarTags": [
+    "order.separable-prefix",
+    "order.tekamolo"
+   ],
+   "clozeTargets": [
+    {
+     "text": "an",
+     "tests": [
+      "order.separable-prefix"
+     ],
+     "why": "anrufen is separable, so an lands at the end of the main clause"
+    }
+   ]
+  },
+  {
+   "id": "s034",
+   "de": "Wann fängt der Film eigentlich an?",
+   "en": "When does the film actually start?",
+   "cefr": "A2",
+   "grammarTags": [
+    "order.separable-prefix",
+    "particle.modal"
+   ],
+   "clozeTargets": [
+    {
+     "text": "an",
+     "tests": [
+      "order.separable-prefix"
+     ],
+     "why": "anfangen separates and the prefix goes last, even in a question"
+    },
+    {
+     "text": "eigentlich",
+     "tests": [
+      "particle.modal"
+     ],
+     "why": "eigentlich marks the question as a passing thought rather than a demand for information"
+    }
+   ]
+  },
+  {
+   "id": "s035",
+   "de": "Komm doch mal vorbei, wenn du Zeit hast!",
+   "en": "Come round some time when you've got a minute!",
+   "cefr": "A2",
+   "grammarTags": [
+    "particle.modal",
+    "order.verb-final",
+    "connector.subordinating"
+   ],
+   "clozeTargets": [
+    {
+     "text": "doch mal",
+     "tests": [
+      "particle.modal"
+     ],
+     "why": "doch mal turns a command into an open invitation; Komm vorbei on its own sounds like an order"
+    },
+    {
+     "text": "hast",
+     "tests": [
+      "order.verb-final"
+     ],
+     "why": "wenn is subordinating, so the verb goes to the end"
+    },
+    {
+     "text": "wenn",
+     "tests": [
+      "connector.subordinating"
+     ],
+     "why": "wenn covers both if and whenever, and it is subordinating, so the verb lands at the end of its clause"
+    }
+   ]
+  },
+  {
+   "id": "s036",
+   "de": "Das ist ja gar nicht so teuer.",
+   "en": "Oh, that's not expensive at all.",
+   "cefr": "A2",
+   "grammarTags": [
+    "particle.modal"
+   ],
+   "clozeTargets": [
+    {
+     "text": "ja",
+     "tests": [
+      "particle.modal"
+     ],
+     "why": "ja marks mild surprise at something both speakers can now see; it is not the word for yes here"
+    }
+   ]
+  },
+  {
+   "id": "s037",
+   "de": "Warum bist du denn so früh aufgestanden?",
+   "en": "How come you got up so early?",
+   "cefr": "A2",
+   "grammarTags": [
+    "particle.modal",
+    "verb.perfekt-aux",
+    "order.separable-prefix"
+   ],
+   "clozeTargets": [
+    {
+     "text": "denn",
+     "tests": [
+      "particle.modal"
+     ],
+     "why": "denn softens a question into friendly curiosity; without it the question can sound like an accusation"
+    },
+    {
+     "text": "bist",
+     "tests": [
+      "verb.perfekt-aux"
+     ],
+     "why": "aufstehen is a change of state, so its Perfekt takes sein"
+    }
+   ]
+  },
+  {
+   "id": "s038",
+   "de": "Ich hätte gern einen Kaffee mit Milch.",
+   "en": "I'd like a coffee with milk.",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.konjunktiv2",
+    "case.acc.after-verb"
+   ],
+   "clozeTargets": [
+    {
+     "text": "hätte",
+     "tests": [
+      "verb.konjunktiv2"
+     ],
+     "why": "Konjunktiv II is what makes an order polite; Ich habe gern einen Kaffee means something else entirely"
+    },
+    {
+     "text": "einen",
+     "tests": [
+      "case.acc.after-verb"
+     ],
+     "why": "the coffee is the direct object and der Kaffee is masculine, so einen"
+    }
+   ]
+  },
+  {
+   "id": "s039",
+   "de": "Könntest du mir kurz die Tür aufhalten?",
+   "en": "Could you hold the door for me a second?",
+   "cefr": "B1",
+   "grammarTags": [
+    "verb.konjunktiv2",
+    "case.dat.after-verb"
+   ],
+   "clozeTargets": [
+    {
+     "text": "mir",
+     "tests": [
+      "case.dat.after-verb"
+     ],
+     "why": "the person you do something for goes in the dative while die Tür stays the accusative object"
+    }
+   ]
+  },
+  {
+   "id": "s040",
+   "de": "Wenn ich mehr Zeit hätte, würde ich mehr lesen.",
+   "en": "If I had more time, I'd read more.",
+   "cefr": "B1",
+   "grammarTags": [
+    "verb.konjunktiv2",
+    "order.verb-final",
+    "connector.subordinating"
+   ],
+   "clozeTargets": [
+    {
+     "text": "hätte",
+     "tests": [
+      "verb.konjunktiv2"
+     ],
+     "why": "an unreal condition needs Konjunktiv II in both halves, and haben has a real form of its own: hätte"
+    },
+    {
+     "text": "würde",
+     "tests": [
+      "verb.konjunktiv2"
+     ],
+     "why": "lesen has no usable Konjunktiv II form in everyday German, so würde plus the infinitive does the job"
+    }
+   ]
+  },
+  {
+   "id": "s041",
+   "de": "Das Formular wird bis Freitag bearbeitet.",
+   "en": "The form will be processed by Friday.",
+   "cefr": "B1",
+   "grammarTags": [
+    "verb.passive"
+   ],
+   "clozeTargets": [
+    {
+     "text": "wird",
+     "tests": [
+      "verb.passive"
+     ],
+     "why": "the passive is werden plus Partizip II; ist bearbeitet would describe a finished state instead of the process"
+    }
+   ]
+  },
+  {
+   "id": "s042",
+   "de": "Die Fenster werden jeden Monat geputzt.",
+   "en": "The windows get cleaned every month.",
+   "cefr": "B1",
+   "grammarTags": [
+    "verb.passive",
+    "plural.formation"
+   ],
+   "clozeTargets": [
+    {
+     "text": "werden",
+     "tests": [
+      "verb.passive"
+     ],
+     "why": "werden agrees with the plural subject while the participle never changes at all"
+    }
+   ]
+  },
+  {
+   "id": "s043",
+   "de": "Hier wird nicht geraucht.",
+   "en": "There's no smoking here.",
+   "cefr": "B1",
+   "grammarTags": [
+    "verb.passive"
+   ],
+   "clozeTargets": [
+    {
+     "text": "wird",
+     "tests": [
+      "verb.passive"
+     ],
+     "why": "an impersonal passive states a rule with no agent at all, so there is nobody for the verb to agree with and it stays singular"
+    }
+   ]
+  },
+  {
+   "id": "s044",
+   "de": "Ich muss mich noch schnell umziehen.",
+   "en": "I just need to get changed quickly.",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.reflexive",
+    "order.separable-prefix"
+   ],
+   "clozeTargets": [
+    {
+     "text": "mich",
+     "tests": [
+      "verb.reflexive"
+     ],
+     "why": "sich umziehen is reflexive and accusative, because what you are changing is yourself"
+    }
+   ]
+  },
+  {
+   "id": "s045",
+   "de": "Setz dich doch bitte!",
+   "en": "Do have a seat!",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.reflexive",
+    "particle.modal"
+   ],
+   "clozeTargets": [
+    {
+     "text": "dich",
+     "tests": [
+      "verb.reflexive"
+     ],
+     "why": "sich setzen takes an accusative reflexive; dir would mean you were sitting something else down"
+    }
+   ]
+  },
+  {
+   "id": "s046",
+   "de": "Ich kann mir das gar nicht vorstellen.",
+   "en": "I can't picture that at all.",
+   "cefr": "B1",
+   "grammarTags": [
+    "verb.reflexive",
+    "order.separable-prefix"
+   ],
+   "clozeTargets": [
+    {
+     "text": "mir",
+     "tests": [
+      "verb.reflexive"
+     ],
+     "why": "das is already the accusative object, so the reflexive is pushed into the dative: mir"
+    }
+   ]
+  },
+  {
+   "id": "s047",
+   "de": "Die Kinder haben den ganzen Nachmittag draußen gespielt.",
+   "en": "The kids played outside all afternoon.",
+   "cefr": "A2",
+   "grammarTags": [
+    "plural.formation",
+    "verb.perfekt-aux"
+   ],
+   "clozeTargets": [
+    {
+     "text": "Kinder",
+     "tests": [
+      "plural.formation"
+     ],
+     "why": "das Kind takes -er in the plural, and every plural noun takes die regardless of its singular gender"
+    }
+   ]
+  },
+  {
+   "id": "s048",
+   "de": "Die meisten Häuser hier sind über hundert Jahre alt.",
+   "en": "Most of the houses here are over a hundred years old.",
+   "cefr": "B1",
+   "grammarTags": [
+    "plural.formation"
+   ],
+   "clozeTargets": [
+    {
+     "text": "Häuser",
+     "tests": [
+      "plural.formation"
+     ],
+     "why": "das Haus makes its plural with -er plus an umlaut on the stem; the umlaut is part of the plural, not decoration"
+    }
+   ]
+  },
+  {
+   "id": "s049",
+   "de": "Wie viele Bücher hast du dieses Jahr gelesen?",
+   "en": "How many books have you read this year?",
+   "cefr": "A2",
+   "grammarTags": [
+    "plural.formation",
+    "verb.strong-ablaut"
+   ],
+   "clozeTargets": [
+    {
+     "text": "Bücher",
+     "tests": [
+      "plural.formation"
+     ],
+     "why": "das Buch takes -er with an umlaut, exactly like Haus and Häuser"
+    },
+    {
+     "text": "gelesen",
+     "tests": [
+      "verb.strong-ablaut"
+     ],
+     "why": "lesen is e-a-e (lesen, las, gelesen), so the participle comes back to the infinitive vowel"
+    }
+   ]
+  },
+  {
+   "id": "s050",
+   "de": "Er hat mir gestern ein Foto von seiner Wohnung geschickt.",
+   "en": "He sent me a photo of his flat yesterday.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.dat.after-verb",
+    "gender.assignment"
+   ],
+   "clozeTargets": [
+    {
+     "text": "mir",
+     "tests": [
+      "case.dat.after-verb"
+     ],
+     "why": "schicken puts the recipient in the dative and the thing sent in the accusative"
+    },
+    {
+     "text": "seiner",
+     "tests": [
+      "gender.assignment"
+     ],
+     "why": "every -ung noun is feminine, so die Wohnung, and von always takes the dative, which makes it seiner"
+    }
+   ]
+  },
+  {
+   "id": "s051",
+   "de": "Ich habe meinen Schlüssel im Auto vergessen.",
+   "en": "I left my keys in the car.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.acc.after-verb",
+    "case.wechselprep.wo"
+   ],
+   "clozeTargets": [
+    {
+     "text": "meinen",
+     "tests": [
+      "case.acc.after-verb"
+     ],
+     "why": "vergessen takes a direct object and der Schlüssel is masculine, so meinen"
+    },
+    {
+     "text": "im",
+     "tests": [
+      "case.wechselprep.wo"
+     ],
+     "why": "wo? the key is sitting in the car and nothing moves into it, so dative"
+    }
+   ]
+  },
+  {
+   "id": "s052",
+   "de": "Ich gebe es ihm morgen zurück.",
+   "en": "I'll give it back to him tomorrow.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.dat.after-verb",
+    "order.separable-prefix"
+   ],
+   "clozeTargets": [
+    {
+     "text": "es ihm",
+     "tests": [
+      "case.dat.after-verb"
+     ],
+     "why": "when both objects are pronouns the accusative comes first, the exact opposite of the noun order in ich gebe dem Mann das Buch"
+    },
+    {
+     "text": "zurück",
+     "tests": [
+      "order.separable-prefix"
+     ],
+     "why": "zurückgeben separates and the prefix waits at the end of the clause"
+    }
+   ]
+  },
+  {
+   "id": "s053",
+   "de": "Beim Lesen schlafe ich meistens ein.",
+   "en": "I usually fall asleep while reading.",
+   "cefr": "B1",
+   "grammarTags": [
+    "nominalization",
+    "order.separable-prefix",
+    "order.v2"
+   ],
+   "clozeTargets": [
+    {
+     "text": "Lesen",
+     "tests": [
+      "nominalization"
+     ],
+     "why": "an infinitive used as a noun is capitalised and always neuter, and bei dem Lesen contracts to beim"
+    },
+    {
+     "text": "ein",
+     "tests": [
+      "order.separable-prefix"
+     ],
+     "why": "einschlafen separates and the prefix goes to the end of the main clause"
+    }
+   ]
+  },
+  {
+   "id": "s054",
+   "de": "Das Rauchen ist hier überall verboten.",
+   "en": "Smoking is banned everywhere here.",
+   "cefr": "B1",
+   "grammarTags": [
+    "nominalization"
+   ],
+   "clozeTargets": [
+    {
+     "text": "Rauchen",
+     "tests": [
+      "nominalization"
+     ],
+     "why": "rauchen used as a noun becomes das Rauchen; every nominalised infinitive is neuter, without exception"
+    }
+   ]
+  },
+  {
+   "id": "s055",
+   "de": "Ich brauche unbedingt einen neuen Laptop.",
+   "en": "I really need a new laptop.",
+   "cefr": "A2",
+   "grammarTags": [
+    "case.acc.after-verb",
+    "adj.mixed"
+   ],
+   "clozeTargets": [
+    {
+     "text": "einen neuen",
+     "tests": [
+      "case.acc.after-verb"
+     ],
+     "why": "brauchen takes a direct object and der Laptop is masculine, so einen, and the adjective goes lazy after it with -en"
+    }
+   ]
+  },
+  {
+   "id": "s056",
+   "de": "Sie hat sich sehr über dein Geschenk gefreut.",
+   "en": "She was really pleased with your present.",
+   "cefr": "B1",
+   "grammarTags": [
+    "verb.valency-prep",
+    "verb.reflexive"
+   ],
+   "clozeTargets": [
+    {
+     "text": "über",
+     "tests": [
+      "verb.valency-prep"
+     ],
+     "why": "sich freuen über + accusative looks back at something that already happened, while sich freuen auf looks forward"
+    },
+    {
+     "text": "sich",
+     "tests": [
+      "verb.reflexive"
+     ],
+     "why": "sich freuen is always reflexive and the pronoun is accusative"
+    }
+   ]
+  },
+  {
+   "id": "s057",
+   "de": "Ich freue mich schon auf das Wochenende.",
+   "en": "I'm already looking forward to the weekend.",
+   "cefr": "A2",
+   "grammarTags": [
+    "verb.valency-prep",
+    "verb.reflexive"
+   ],
+   "clozeTargets": [
+    {
+     "text": "auf das",
+     "tests": [
+      "verb.valency-prep"
+     ],
+     "why": "sich freuen auf + accusative is the forward-looking one, and auf is what forces das rather than dem"
+    }
+   ]
+  },
+  {
+   "id": "s058",
+   "de": "Nach der Prüfung gehen wir alle noch etwas trinken.",
+   "en": "After the exam we're all going for a drink.",
+   "cefr": "A2",
+   "grammarTags": [
+    "gender.assignment",
+    "order.v2"
+   ],
+   "clozeTargets": [
+    {
+     "text": "der",
+     "tests": [
+      "gender.assignment"
+     ],
+     "why": "every -ung noun is feminine, so die Prüfung, and nach always takes the dative, which turns die into der"
+    },
+    {
+     "text": "gehen",
+     "tests": [
+      "order.v2"
+     ],
+     "why": "Nach der Prüfung is position 1, so the finite verb comes second and wir follows it"
+    }
+   ]
+  },
+  {
+   "id": "s059",
+   "de": "Ich habe dem Mädchen kurz geholfen.",
+   "en": "I helped the girl for a moment.",
+   "cefr": "A2",
+   "grammarTags": [
+    "gender.assignment",
+    "case.dat.after-verb"
+   ],
+   "clozeTargets": [
+    {
+     "text": "dem",
+     "tests": [
+      "gender.assignment"
+     ],
+     "why": "-chen makes a noun neuter no matter what it means, so das Mädchen, and helfen takes the dative, giving dem"
+    }
+   ]
+  },
+  {
+   "id": "s060",
+   "de": "Von dieser Möglichkeit hat mir niemand etwas erzählt.",
+   "en": "Nobody told me anything about this option.",
+   "cefr": "B1",
+   "grammarTags": [
+    "gender.assignment",
+    "case.dat.after-verb",
+    "order.v2"
+   ],
+   "clozeTargets": [
+    {
+     "text": "dieser",
+     "tests": [
+      "gender.assignment"
+     ],
+     "why": "-keit nouns are always feminine, so die Möglichkeit, and von takes the dative, which makes dies- into dieser"
+    },
+    {
+     "text": "mir",
+     "tests": [
+      "case.dat.after-verb"
+     ],
+     "why": "erzählen puts the listener in the dative and what is told in the accusative"
+    }
+   ]
+  },
+  {
+   "id": "s061",
+   "de": "Ich habe es ihm gestern erklärt.",
+   "en": "I explained it to him yesterday.",
+   "cefr": "B1",
+   "grammarTags": [
+    "order.pronoun",
+    "order.v2",
+    "case.dat.after-verb"
+   ],
+   "clozeTargets": [
+    {
+     "text": "es ihm",
+     "tests": [
+      "order.pronoun"
+     ],
+     "why": "two pronouns run accusative before dative — the reverse of the noun order dem Mann das Buch, and the reversal is what catches everyone"
+    }
+   ]
+  },
+  {
+   "id": "s062",
+   "de": "Der Kellner hat dem Gast die Rechnung gebracht.",
+   "en": "The waiter brought the guest the bill.",
+   "cefr": "A2",
+   "grammarTags": [
+    "order.pronoun",
+    "case.dat.after-verb",
+    "gender.assignment"
+   ],
+   "clozeTargets": [
+    {
+     "text": "dem Gast die Rechnung",
+     "tests": [
+      "order.pronoun"
+     ],
+     "why": "two full noun objects run dative before accusative — the person receiving comes first"
+    }
+   ]
+  }
+ ]
+}

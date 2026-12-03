@@ -1,0 +1,5851 @@
+{
+ "version": "2026-07-25.1",
+ "description": "The shared core dictionary. Frequency-ordered; `freqRank` is the position in this file, which is ordered by how often the lemma occurs across content/readers. The A1 band seeds the learner's initial known-set — see content/SCHEMA.md.",
+ "lexemes": [
+  {
+   "lemma": "der",
+   "pos": "det",
+   "gloss": "the",
+   "cefr": "A1",
+   "freqRank": 1
+  },
+  {
+   "lemma": "ein",
+   "pos": "det",
+   "gloss": "a, an",
+   "cefr": "A1",
+   "freqRank": 2
+  },
+  {
+   "lemma": "kein",
+   "pos": "det",
+   "gloss": "no, not a",
+   "cefr": "A1",
+   "freqRank": 3
+  },
+  {
+   "lemma": "dies",
+   "pos": "det",
+   "gloss": "this",
+   "cefr": "A1",
+   "freqRank": 4
+  },
+  {
+   "lemma": "jeder",
+   "pos": "det",
+   "gloss": "each, every",
+   "cefr": "A1",
+   "freqRank": 5
+  },
+  {
+   "lemma": "alle",
+   "pos": "det",
+   "gloss": "all",
+   "cefr": "A1",
+   "freqRank": 6
+  },
+  {
+   "lemma": "viel",
+   "pos": "det",
+   "gloss": "much, many",
+   "cefr": "A1",
+   "freqRank": 7
+  },
+  {
+   "lemma": "wenig",
+   "pos": "det",
+   "gloss": "little, few",
+   "cefr": "A1",
+   "freqRank": 8
+  },
+  {
+   "lemma": "manche",
+   "pos": "det",
+   "gloss": "some",
+   "cefr": "A2",
+   "freqRank": 9
+  },
+  {
+   "lemma": "andere",
+   "pos": "det",
+   "gloss": "other",
+   "cefr": "A1",
+   "freqRank": 10
+  },
+  {
+   "lemma": "solche",
+   "pos": "det",
+   "gloss": "such",
+   "cefr": "B1",
+   "freqRank": 11
+  },
+  {
+   "lemma": "mein",
+   "pos": "det",
+   "gloss": "my",
+   "cefr": "A1",
+   "freqRank": 12
+  },
+  {
+   "lemma": "dein",
+   "pos": "det",
+   "gloss": "your",
+   "cefr": "A1",
+   "freqRank": 13
+  },
+  {
+   "lemma": "sein-poss",
+   "pos": "det",
+   "gloss": "his, its",
+   "cefr": "A1",
+   "freqRank": 14
+  },
+  {
+   "lemma": "ihre",
+   "pos": "det",
+   "gloss": "her, their",
+   "cefr": "A1",
+   "freqRank": 15
+  },
+  {
+   "lemma": "unser",
+   "pos": "det",
+   "gloss": "our",
+   "cefr": "A1",
+   "freqRank": 16
+  },
+  {
+   "lemma": "euer",
+   "pos": "det",
+   "gloss": "your (pl)",
+   "cefr": "A1",
+   "freqRank": 17
+  },
+  {
+   "lemma": "welche",
+   "pos": "det",
+   "gloss": "which",
+   "cefr": "A1",
+   "freqRank": 18
+  },
+  {
+   "lemma": "ich",
+   "pos": "pron",
+   "gloss": "I",
+   "cefr": "A1",
+   "freqRank": 19
+  },
+  {
+   "lemma": "du",
+   "pos": "pron",
+   "gloss": "you",
+   "cefr": "A1",
+   "freqRank": 20
+  },
+  {
+   "lemma": "er",
+   "pos": "pron",
+   "gloss": "he",
+   "cefr": "A1",
+   "freqRank": 21
+  },
+  {
+   "lemma": "sie",
+   "pos": "pron",
+   "gloss": "she, they",
+   "cefr": "A1",
+   "freqRank": 22
+  },
+  {
+   "lemma": "es",
+   "pos": "pron",
+   "gloss": "it",
+   "cefr": "A1",
+   "freqRank": 23
+  },
+  {
+   "lemma": "wir",
+   "pos": "pron",
+   "gloss": "we",
+   "cefr": "A1",
+   "freqRank": 24
+  },
+  {
+   "lemma": "ihr",
+   "pos": "pron",
+   "gloss": "you (pl), her",
+   "cefr": "A1",
+   "freqRank": 25
+  },
+  {
+   "lemma": "man",
+   "pos": "pron",
+   "gloss": "one, you (impersonal)",
+   "cefr": "A1",
+   "freqRank": 26
+  },
+  {
+   "lemma": "sich",
+   "pos": "pron",
+   "gloss": "oneself",
+   "cefr": "A1",
+   "freqRank": 27
+  },
+  {
+   "lemma": "wer",
+   "pos": "pron",
+   "gloss": "who",
+   "cefr": "A1",
+   "freqRank": 28
+  },
+  {
+   "lemma": "was",
+   "pos": "pron",
+   "gloss": "what",
+   "cefr": "A1",
+   "freqRank": 29
+  },
+  {
+   "lemma": "etwas",
+   "pos": "pron",
+   "gloss": "something",
+   "cefr": "A1",
+   "freqRank": 30
+  },
+  {
+   "lemma": "nichts",
+   "pos": "pron",
+   "gloss": "nothing",
+   "cefr": "A1",
+   "freqRank": 31
+  },
+  {
+   "lemma": "jemand",
+   "pos": "pron",
+   "gloss": "somebody",
+   "cefr": "A2",
+   "freqRank": 32
+  },
+  {
+   "lemma": "niemand",
+   "pos": "pron",
+   "gloss": "nobody",
+   "cefr": "A2",
+   "freqRank": 33
+  },
+  {
+   "lemma": "alles",
+   "pos": "pron",
+   "gloss": "everything",
+   "cefr": "A1",
+   "freqRank": 34
+  },
+  {
+   "lemma": "dasselbe",
+   "pos": "pron",
+   "gloss": "the same thing",
+   "cefr": "B1",
+   "freqRank": 35
+  },
+  {
+   "lemma": "derselbe",
+   "pos": "pron",
+   "gloss": "the same",
+   "cefr": "B1",
+   "freqRank": 36
+  },
+  {
+   "lemma": "sein",
+   "pos": "verb",
+   "gloss": "to be",
+   "cefr": "A1",
+   "freqRank": 37
+  },
+  {
+   "lemma": "haben",
+   "pos": "verb",
+   "gloss": "to have",
+   "cefr": "A1",
+   "freqRank": 38
+  },
+  {
+   "lemma": "werden",
+   "pos": "verb",
+   "gloss": "to become, will",
+   "cefr": "A1",
+   "freqRank": 39
+  },
+  {
+   "lemma": "können",
+   "pos": "verb",
+   "gloss": "to be able to, can",
+   "cefr": "A1",
+   "freqRank": 40
+  },
+  {
+   "lemma": "müssen",
+   "pos": "verb",
+   "gloss": "to have to, must",
+   "cefr": "A1",
+   "freqRank": 41
+  },
+  {
+   "lemma": "sollen",
+   "pos": "verb",
+   "gloss": "should, to be supposed to",
+   "cefr": "A1",
+   "freqRank": 42
+  },
+  {
+   "lemma": "wollen",
+   "pos": "verb",
+   "gloss": "to want",
+   "cefr": "A1",
+   "freqRank": 43
+  },
+  {
+   "lemma": "dürfen",
+   "pos": "verb",
+   "gloss": "to be allowed to",
+   "cefr": "A1",
+   "freqRank": 44
+  },
+  {
+   "lemma": "mögen",
+   "pos": "verb",
+   "gloss": "to like",
+   "cefr": "A1",
+   "freqRank": 45
+  },
+  {
+   "lemma": "wissen",
+   "pos": "verb",
+   "gloss": "to know (a fact)",
+   "cefr": "A1",
+   "freqRank": 46
+  },
+  {
+   "lemma": "kennen",
+   "pos": "verb",
+   "gloss": "to know (be familiar with)",
+   "cefr": "A1",
+   "freqRank": 47
+  },
+  {
+   "lemma": "gehen",
+   "pos": "verb",
+   "gloss": "to go",
+   "cefr": "A1",
+   "freqRank": 48
+  },
+  {
+   "lemma": "kommen",
+   "pos": "verb",
+   "gloss": "to come",
+   "cefr": "A1",
+   "freqRank": 49
+  },
+  {
+   "lemma": "stehen",
+   "pos": "verb",
+   "gloss": "to stand",
+   "cefr": "A1",
+   "freqRank": 50
+  },
+  {
+   "lemma": "liegen",
+   "pos": "verb",
+   "gloss": "to lie, to be situated",
+   "cefr": "A1",
+   "freqRank": 51
+  },
+  {
+   "lemma": "sitzen",
+   "pos": "verb",
+   "gloss": "to sit",
+   "cefr": "A1",
+   "freqRank": 52
+  },
+  {
+   "lemma": "geben",
+   "pos": "verb",
+   "gloss": "to give",
+   "cefr": "A1",
+   "freqRank": 53
+  },
+  {
+   "lemma": "nehmen",
+   "pos": "verb",
+   "gloss": "to take",
+   "cefr": "A1",
+   "freqRank": 54
+  },
+  {
+   "lemma": "sehen",
+   "pos": "verb",
+   "gloss": "to see",
+   "cefr": "A1",
+   "freqRank": 55
+  },
+  {
+   "lemma": "sagen",
+   "pos": "verb",
+   "gloss": "to say",
+   "cefr": "A1",
+   "freqRank": 56
+  },
+  {
+   "lemma": "sprechen",
+   "pos": "verb",
+   "gloss": "to speak",
+   "cefr": "A1",
+   "freqRank": 57
+  },
+  {
+   "lemma": "reden",
+   "pos": "verb",
+   "gloss": "to talk",
+   "cefr": "A2",
+   "freqRank": 58
+  },
+  {
+   "lemma": "fragen",
+   "pos": "verb",
+   "gloss": "to ask",
+   "cefr": "A1",
+   "freqRank": 59
+  },
+  {
+   "lemma": "antworten",
+   "pos": "verb",
+   "gloss": "to answer",
+   "cefr": "A1",
+   "freqRank": 60
+  },
+  {
+   "lemma": "machen",
+   "pos": "verb",
+   "gloss": "to make, to do",
+   "cefr": "A1",
+   "freqRank": 61
+  },
+  {
+   "lemma": "tun",
+   "pos": "verb",
+   "gloss": "to do",
+   "cefr": "A1",
+   "freqRank": 62
+  },
+  {
+   "lemma": "arbeiten",
+   "pos": "verb",
+   "gloss": "to work",
+   "cefr": "A1",
+   "freqRank": 63
+  },
+  {
+   "lemma": "lernen",
+   "pos": "verb",
+   "gloss": "to learn",
+   "cefr": "A1",
+   "freqRank": 64
+  },
+  {
+   "lemma": "lesen",
+   "pos": "verb",
+   "gloss": "to read",
+   "cefr": "A1",
+   "freqRank": 65
+  },
+  {
+   "lemma": "schreiben",
+   "pos": "verb",
+   "gloss": "to write",
+   "cefr": "A1",
+   "freqRank": 66
+  },
+  {
+   "lemma": "denken",
+   "pos": "verb",
+   "gloss": "to think",
+   "cefr": "A1",
+   "freqRank": 67
+  },
+  {
+   "lemma": "finden",
+   "pos": "verb",
+   "gloss": "to find",
+   "cefr": "A1",
+   "freqRank": 68
+  },
+  {
+   "lemma": "suchen",
+   "pos": "verb",
+   "gloss": "to look for",
+   "cefr": "A1",
+   "freqRank": 69
+  },
+  {
+   "lemma": "bleiben",
+   "pos": "verb",
+   "gloss": "to stay",
+   "cefr": "A1",
+   "freqRank": 70
+  },
+  {
+   "lemma": "fahren",
+   "pos": "verb",
+   "gloss": "to drive, to travel",
+   "cefr": "A1",
+   "freqRank": 71
+  },
+  {
+   "lemma": "laufen",
+   "pos": "verb",
+   "gloss": "to run, to walk",
+   "cefr": "A1",
+   "freqRank": 72
+  },
+  {
+   "lemma": "bringen",
+   "pos": "verb",
+   "gloss": "to bring",
+   "cefr": "A1",
+   "freqRank": 73
+  },
+  {
+   "lemma": "halten",
+   "pos": "verb",
+   "gloss": "to hold, to stop",
+   "cefr": "A1",
+   "freqRank": 74
+  },
+  {
+   "lemma": "tragen",
+   "pos": "verb",
+   "gloss": "to carry, to wear",
+   "cefr": "A2",
+   "freqRank": 75
+  },
+  {
+   "lemma": "heißen",
+   "pos": "verb",
+   "gloss": "to be called",
+   "cefr": "A1",
+   "freqRank": 76
+  },
+  {
+   "lemma": "brauchen",
+   "pos": "verb",
+   "gloss": "to need",
+   "cefr": "A1",
+   "freqRank": 77
+  },
+  {
+   "lemma": "kaufen",
+   "pos": "verb",
+   "gloss": "to buy",
+   "cefr": "A1",
+   "freqRank": 78
+  },
+  {
+   "lemma": "kosten",
+   "pos": "verb",
+   "gloss": "to cost",
+   "cefr": "A1",
+   "freqRank": 79
+  },
+  {
+   "lemma": "zahlen",
+   "pos": "verb",
+   "gloss": "to pay",
+   "cefr": "A1",
+   "freqRank": 80
+  },
+  {
+   "lemma": "bezahlen",
+   "pos": "verb",
+   "gloss": "to pay for",
+   "cefr": "A1",
+   "freqRank": 81
+  },
+  {
+   "lemma": "wohnen",
+   "pos": "verb",
+   "gloss": "to live, to reside",
+   "cefr": "A1",
+   "freqRank": 82
+  },
+  {
+   "lemma": "leben",
+   "pos": "verb",
+   "gloss": "to live",
+   "cefr": "A1",
+   "freqRank": 83
+  },
+  {
+   "lemma": "essen",
+   "pos": "verb",
+   "gloss": "to eat",
+   "cefr": "A1",
+   "freqRank": 84
+  },
+  {
+   "lemma": "trinken",
+   "pos": "verb",
+   "gloss": "to drink",
+   "cefr": "A1",
+   "freqRank": 85
+  },
+  {
+   "lemma": "schlafen",
+   "pos": "verb",
+   "gloss": "to sleep",
+   "cefr": "A1",
+   "freqRank": 86
+  },
+  {
+   "lemma": "hören",
+   "pos": "verb",
+   "gloss": "to hear",
+   "cefr": "A1",
+   "freqRank": 87
+  },
+  {
+   "lemma": "zeigen",
+   "pos": "verb",
+   "gloss": "to show",
+   "cefr": "A1",
+   "freqRank": 88
+  },
+  {
+   "lemma": "öffnen",
+   "pos": "verb",
+   "gloss": "to open",
+   "cefr": "A1",
+   "freqRank": 89
+  },
+  {
+   "lemma": "schließen",
+   "pos": "verb",
+   "gloss": "to close",
+   "cefr": "A2",
+   "freqRank": 90
+  },
+  {
+   "lemma": "bauen",
+   "pos": "verb",
+   "gloss": "to build",
+   "cefr": "A2",
+   "freqRank": 91
+  },
+  {
+   "lemma": "helfen",
+   "pos": "verb",
+   "gloss": "to help",
+   "cefr": "A1",
+   "freqRank": 92
+  },
+  {
+   "lemma": "warten",
+   "pos": "verb",
+   "gloss": "to wait",
+   "cefr": "A1",
+   "freqRank": 93
+  },
+  {
+   "lemma": "bedeuten",
+   "pos": "verb",
+   "gloss": "to mean",
+   "cefr": "A2",
+   "freqRank": 94
+  },
+  {
+   "lemma": "gehören",
+   "pos": "verb",
+   "gloss": "to belong to",
+   "cefr": "A2",
+   "freqRank": 95
+  },
+  {
+   "lemma": "gelten",
+   "pos": "verb",
+   "gloss": "to be valid, to count as",
+   "cefr": "B1",
+   "freqRank": 96
+  },
+  {
+   "lemma": "scheinen",
+   "pos": "verb",
+   "gloss": "to seem, to shine",
+   "cefr": "B1",
+   "freqRank": 97
+  },
+  {
+   "lemma": "merken",
+   "pos": "verb",
+   "gloss": "to notice",
+   "cefr": "A2",
+   "freqRank": 98
+  },
+  {
+   "lemma": "erzählen",
+   "pos": "verb",
+   "gloss": "to tell",
+   "cefr": "A1",
+   "freqRank": 99
+  },
+  {
+   "lemma": "erklären",
+   "pos": "verb",
+   "gloss": "to explain",
+   "cefr": "A2",
+   "freqRank": 100
+  },
+  {
+   "lemma": "verstehen",
+   "pos": "verb",
+   "gloss": "to understand",
+   "cefr": "A1",
+   "freqRank": 101
+  },
+  {
+   "lemma": "vergessen",
+   "pos": "verb",
+   "gloss": "to forget",
+   "cefr": "A2",
+   "freqRank": 102
+  },
+  {
+   "lemma": "verlieren",
+   "pos": "verb",
+   "gloss": "to lose",
+   "cefr": "A2",
+   "freqRank": 103
+  },
+  {
+   "lemma": "verschwinden",
+   "pos": "verb",
+   "gloss": "to disappear",
+   "cefr": "B1",
+   "freqRank": 104
+  },
+  {
+   "lemma": "entstehen",
+   "pos": "verb",
+   "gloss": "to arise, to come into being",
+   "cefr": "B1",
+   "freqRank": 105
+  },
+  {
+   "lemma": "bestehen",
+   "pos": "verb",
+   "gloss": "to consist of, to pass",
+   "cefr": "B1",
+   "freqRank": 106
+  },
+  {
+   "lemma": "bestimmen",
+   "pos": "verb",
+   "gloss": "to determine",
+   "cefr": "B1",
+   "freqRank": 107
+  },
+  {
+   "lemma": "verbinden",
+   "pos": "verb",
+   "gloss": "to connect",
+   "cefr": "B1",
+   "freqRank": 108
+  },
+  {
+   "lemma": "verändern",
+   "pos": "verb",
+   "gloss": "to change",
+   "cefr": "B1",
+   "freqRank": 109
+  },
+  {
+   "lemma": "entscheiden",
+   "pos": "verb",
+   "gloss": "to decide",
+   "cefr": "B1",
+   "freqRank": 110
+  },
+  {
+   "lemma": "funktionieren",
+   "pos": "verb",
+   "gloss": "to work, to function",
+   "cefr": "A2",
+   "freqRank": 111
+  },
+  {
+   "lemma": "probieren",
+   "pos": "verb",
+   "gloss": "to try",
+   "cefr": "A2",
+   "freqRank": 112
+  },
+  {
+   "lemma": "versuchen",
+   "pos": "verb",
+   "gloss": "to try",
+   "cefr": "A2",
+   "freqRank": 113
+  },
+  {
+   "lemma": "benutzen",
+   "pos": "verb",
+   "gloss": "to use",
+   "cefr": "A2",
+   "freqRank": 114
+  },
+  {
+   "lemma": "nutzen",
+   "pos": "verb",
+   "gloss": "to use",
+   "cefr": "B1",
+   "freqRank": 115
+  },
+  {
+   "lemma": "setzen",
+   "pos": "verb",
+   "gloss": "to set, to put",
+   "cefr": "A2",
+   "freqRank": 116
+  },
+  {
+   "lemma": "stellen",
+   "pos": "verb",
+   "gloss": "to place",
+   "cefr": "A2",
+   "freqRank": 117
+  },
+  {
+   "lemma": "legen",
+   "pos": "verb",
+   "gloss": "to lay",
+   "cefr": "A2",
+   "freqRank": 118
+  },
+  {
+   "lemma": "drehen",
+   "pos": "verb",
+   "gloss": "to turn",
+   "cefr": "B1",
+   "freqRank": 119
+  },
+  {
+   "lemma": "lachen",
+   "pos": "verb",
+   "gloss": "to laugh",
+   "cefr": "A1",
+   "freqRank": 120
+  },
+  {
+   "lemma": "weinen",
+   "pos": "verb",
+   "gloss": "to cry",
+   "cefr": "A2",
+   "freqRank": 121
+  },
+  {
+   "lemma": "überlegen",
+   "pos": "verb",
+   "gloss": "to think over",
+   "cefr": "A2",
+   "freqRank": 122
+  },
+  {
+   "lemma": "erwarten",
+   "pos": "verb",
+   "gloss": "to expect",
+   "cefr": "B1",
+   "freqRank": 123
+  },
+  {
+   "lemma": "erhalten",
+   "pos": "verb",
+   "gloss": "to receive",
+   "cefr": "B1",
+   "freqRank": 124
+  },
+  {
+   "lemma": "bekommen",
+   "pos": "verb",
+   "gloss": "to receive, to get",
+   "cefr": "A1",
+   "freqRank": 125
+  },
+  {
+   "lemma": "schicken",
+   "pos": "verb",
+   "gloss": "to send",
+   "cefr": "A1",
+   "freqRank": 126
+  },
+  {
+   "lemma": "schützen",
+   "pos": "verb",
+   "gloss": "to protect",
+   "cefr": "B1",
+   "freqRank": 127
+  },
+  {
+   "lemma": "sammeln",
+   "pos": "verb",
+   "gloss": "to collect",
+   "cefr": "B1",
+   "freqRank": 128
+  },
+  {
+   "lemma": "werfen",
+   "pos": "verb",
+   "gloss": "to throw",
+   "cefr": "B1",
+   "freqRank": 129
+  },
+  {
+   "lemma": "grüßen",
+   "pos": "verb",
+   "gloss": "to greet",
+   "cefr": "A2",
+   "freqRank": 130
+  },
+  {
+   "lemma": "danken",
+   "pos": "verb",
+   "gloss": "to thank",
+   "cefr": "A1",
+   "freqRank": 131
+  },
+  {
+   "lemma": "glauben",
+   "pos": "verb",
+   "gloss": "to believe",
+   "cefr": "A1",
+   "freqRank": 132
+  },
+  {
+   "lemma": "hoffen",
+   "pos": "verb",
+   "gloss": "to hope",
+   "cefr": "A2",
+   "freqRank": 133
+  },
+  {
+   "lemma": "fühlen",
+   "pos": "verb",
+   "gloss": "to feel",
+   "cefr": "A2",
+   "freqRank": 134
+  },
+  {
+   "lemma": "führen",
+   "pos": "verb",
+   "gloss": "to lead",
+   "cefr": "B1",
+   "freqRank": 135
+  },
+  {
+   "lemma": "folgen",
+   "pos": "verb",
+   "gloss": "to follow",
+   "cefr": "B1",
+   "freqRank": 136
+  },
+  {
+   "lemma": "beginnen",
+   "pos": "verb",
+   "gloss": "to begin",
+   "cefr": "A2",
+   "freqRank": 137
+  },
+  {
+   "lemma": "anfangen",
+   "pos": "verb",
+   "gloss": "to begin",
+   "cefr": "A1",
+   "freqRank": 138
+  },
+  {
+   "lemma": "aufhören",
+   "pos": "verb",
+   "gloss": "to stop",
+   "cefr": "A1",
+   "freqRank": 139
+  },
+  {
+   "lemma": "verpassen",
+   "pos": "verb",
+   "gloss": "to miss",
+   "cefr": "B1",
+   "freqRank": 140
+  },
+  {
+   "lemma": "erreichen",
+   "pos": "verb",
+   "gloss": "to reach",
+   "cefr": "B1",
+   "freqRank": 141
+  },
+  {
+   "lemma": "verlassen",
+   "pos": "verb",
+   "gloss": "to leave",
+   "cefr": "B1",
+   "freqRank": 142
+  },
+  {
+   "lemma": "betreten",
+   "pos": "verb",
+   "gloss": "to enter",
+   "cefr": "B2",
+   "freqRank": 143
+  },
+  {
+   "lemma": "verbieten",
+   "pos": "verb",
+   "gloss": "to forbid",
+   "cefr": "B1",
+   "freqRank": 144
+  },
+  {
+   "lemma": "erlauben",
+   "pos": "verb",
+   "gloss": "to allow",
+   "cefr": "B1",
+   "freqRank": 145
+  },
+  {
+   "lemma": "beschließen",
+   "pos": "verb",
+   "gloss": "to decide, to resolve",
+   "cefr": "B2",
+   "freqRank": 146
+  },
+  {
+   "lemma": "argumentieren",
+   "pos": "verb",
+   "gloss": "to argue",
+   "cefr": "B2",
+   "freqRank": 147
+  },
+  {
+   "lemma": "diskutieren",
+   "pos": "verb",
+   "gloss": "to discuss",
+   "cefr": "B1",
+   "freqRank": 148
+  },
+  {
+   "lemma": "behaupten",
+   "pos": "verb",
+   "gloss": "to claim",
+   "cefr": "B2",
+   "freqRank": 149
+  },
+  {
+   "lemma": "bedauern",
+   "pos": "verb",
+   "gloss": "to regret",
+   "cefr": "B2",
+   "freqRank": 150
+  },
+  {
+   "lemma": "verteidigen",
+   "pos": "verb",
+   "gloss": "to defend",
+   "cefr": "B2",
+   "freqRank": 151
+  },
+  {
+   "lemma": "verweisen",
+   "pos": "verb",
+   "gloss": "to refer to",
+   "cefr": "B2",
+   "freqRank": 152
+  },
+  {
+   "lemma": "ableiten",
+   "pos": "verb",
+   "gloss": "to derive",
+   "cefr": "B2",
+   "freqRank": 153
+  },
+  {
+   "lemma": "abspielen",
+   "pos": "verb",
+   "gloss": "to play back",
+   "cefr": "B2",
+   "freqRank": 154
+  },
+  {
+   "lemma": "übertragen",
+   "pos": "verb",
+   "gloss": "to transfer, to broadcast",
+   "cefr": "B2",
+   "freqRank": 155
+  },
+  {
+   "lemma": "speichern",
+   "pos": "verb",
+   "gloss": "to store",
+   "cefr": "B2",
+   "freqRank": 156
+  },
+  {
+   "lemma": "messen",
+   "pos": "verb",
+   "gloss": "to measure",
+   "cefr": "B1",
+   "freqRank": 157
+  },
+  {
+   "lemma": "festigen",
+   "pos": "verb",
+   "gloss": "to consolidate",
+   "cefr": "B2",
+   "freqRank": 158
+  },
+  {
+   "lemma": "verbessern",
+   "pos": "verb",
+   "gloss": "to improve",
+   "cefr": "B1",
+   "freqRank": 159
+  },
+  {
+   "lemma": "wecken",
+   "pos": "verb",
+   "gloss": "to wake",
+   "cefr": "B1",
+   "freqRank": 160
+  },
+  {
+   "lemma": "üben",
+   "pos": "verb",
+   "gloss": "to practise",
+   "cefr": "A2",
+   "freqRank": 161
+  },
+  {
+   "lemma": "wiederholen",
+   "pos": "verb",
+   "gloss": "to repeat",
+   "cefr": "A2",
+   "freqRank": 162
+  },
+  {
+   "lemma": "optimieren",
+   "pos": "verb",
+   "gloss": "to optimise",
+   "cefr": "B2",
+   "freqRank": 163
+  },
+  {
+   "lemma": "abschalten",
+   "pos": "verb",
+   "gloss": "to switch off",
+   "cefr": "B2",
+   "freqRank": 164
+  },
+  {
+   "lemma": "verlaufen",
+   "pos": "verb",
+   "gloss": "to proceed, to run",
+   "cefr": "B2",
+   "freqRank": 165
+  },
+  {
+   "lemma": "gestalten",
+   "pos": "verb",
+   "gloss": "to shape",
+   "cefr": "B2",
+   "freqRank": 166
+  },
+  {
+   "lemma": "schrumpfen",
+   "pos": "verb",
+   "gloss": "to shrink",
+   "cefr": "B2",
+   "freqRank": 167
+  },
+  {
+   "lemma": "scheitern",
+   "pos": "verb",
+   "gloss": "to fail",
+   "cefr": "B2",
+   "freqRank": 168
+  },
+  {
+   "lemma": "ansiedeln",
+   "pos": "verb",
+   "gloss": "to settle, to establish",
+   "cefr": "B2",
+   "freqRank": 169
+  },
+  {
+   "lemma": "sanieren",
+   "pos": "verb",
+   "gloss": "to renovate",
+   "cefr": "B2",
+   "freqRank": 170
+  },
+  {
+   "lemma": "beobachten",
+   "pos": "verb",
+   "gloss": "to observe",
+   "cefr": "B1",
+   "freqRank": 171
+  },
+  {
+   "lemma": "beschleunigen",
+   "pos": "verb",
+   "gloss": "to accelerate",
+   "cefr": "B2",
+   "freqRank": 172
+  },
+  {
+   "lemma": "markieren",
+   "pos": "verb",
+   "gloss": "to mark",
+   "cefr": "B1",
+   "freqRank": 173
+  },
+  {
+   "lemma": "bewahren",
+   "pos": "verb",
+   "gloss": "to preserve",
+   "cefr": "B2",
+   "freqRank": 174
+  },
+  {
+   "lemma": "entwickeln",
+   "pos": "verb",
+   "gloss": "to develop",
+   "cefr": "B1",
+   "freqRank": 175
+  },
+  {
+   "lemma": "eröffnen",
+   "pos": "verb",
+   "gloss": "to open up",
+   "cefr": "B2",
+   "freqRank": 176
+  },
+  {
+   "lemma": "leiden",
+   "pos": "verb",
+   "gloss": "to suffer",
+   "cefr": "B1",
+   "freqRank": 177
+  },
+  {
+   "lemma": "erfinden",
+   "pos": "verb",
+   "gloss": "to invent",
+   "cefr": "B1",
+   "freqRank": 178
+  },
+  {
+   "lemma": "drucken",
+   "pos": "verb",
+   "gloss": "to print",
+   "cefr": "B1",
+   "freqRank": 179
+  },
+  {
+   "lemma": "abschaffen",
+   "pos": "verb",
+   "gloss": "to abolish",
+   "cefr": "B2",
+   "freqRank": 180
+  },
+  {
+   "lemma": "wirken",
+   "pos": "verb",
+   "gloss": "to seem, to have an effect",
+   "cefr": "B1",
+   "freqRank": 181
+  },
+  {
+   "lemma": "Tag",
+   "pos": "noun",
+   "gloss": "day",
+   "cefr": "A1",
+   "freqRank": 182,
+   "gender": "m"
+  },
+  {
+   "lemma": "Nacht",
+   "pos": "noun",
+   "gloss": "night",
+   "cefr": "A1",
+   "freqRank": 183,
+   "gender": "f"
+  },
+  {
+   "lemma": "Abend",
+   "pos": "noun",
+   "gloss": "evening",
+   "cefr": "A1",
+   "freqRank": 184,
+   "gender": "m"
+  },
+  {
+   "lemma": "Morgen",
+   "pos": "noun",
+   "gloss": "morning",
+   "cefr": "A1",
+   "freqRank": 185,
+   "gender": "m"
+  },
+  {
+   "lemma": "Jahr",
+   "pos": "noun",
+   "gloss": "year",
+   "cefr": "A1",
+   "freqRank": 186,
+   "gender": "n"
+  },
+  {
+   "lemma": "Monat",
+   "pos": "noun",
+   "gloss": "month",
+   "cefr": "A1",
+   "freqRank": 187,
+   "gender": "m"
+  },
+  {
+   "lemma": "Woche",
+   "pos": "noun",
+   "gloss": "week",
+   "cefr": "A1",
+   "freqRank": 188,
+   "gender": "f"
+  },
+  {
+   "lemma": "Stunde",
+   "pos": "noun",
+   "gloss": "hour",
+   "cefr": "A1",
+   "freqRank": 189,
+   "gender": "f"
+  },
+  {
+   "lemma": "Minute",
+   "pos": "noun",
+   "gloss": "minute",
+   "cefr": "A1",
+   "freqRank": 190,
+   "gender": "f"
+  },
+  {
+   "lemma": "Zeit",
+   "pos": "noun",
+   "gloss": "time",
+   "cefr": "A1",
+   "freqRank": 191,
+   "gender": "f"
+  },
+  {
+   "lemma": "Uhr",
+   "pos": "noun",
+   "gloss": "clock, o'clock",
+   "cefr": "A1",
+   "freqRank": 192,
+   "gender": "f"
+  },
+  {
+   "lemma": "Sonntag",
+   "pos": "noun",
+   "gloss": "Sunday",
+   "cefr": "A1",
+   "freqRank": 193,
+   "gender": "m"
+  },
+  {
+   "lemma": "Jahrhundert",
+   "pos": "noun",
+   "gloss": "century",
+   "cefr": "B1",
+   "freqRank": 194,
+   "gender": "n"
+  },
+  {
+   "lemma": "Jahrzehnt",
+   "pos": "noun",
+   "gloss": "decade",
+   "cefr": "B2",
+   "freqRank": 195,
+   "gender": "n"
+  },
+  {
+   "lemma": "Mensch",
+   "pos": "noun",
+   "gloss": "human being, person",
+   "cefr": "A1",
+   "freqRank": 196,
+   "gender": "m"
+  },
+  {
+   "lemma": "Leute",
+   "pos": "noun",
+   "gloss": "people",
+   "cefr": "A1",
+   "freqRank": 197,
+   "gender": "f"
+  },
+  {
+   "lemma": "Mann",
+   "pos": "noun",
+   "gloss": "man",
+   "cefr": "A1",
+   "freqRank": 198,
+   "gender": "m"
+  },
+  {
+   "lemma": "Frau",
+   "pos": "noun",
+   "gloss": "woman",
+   "cefr": "A1",
+   "freqRank": 199,
+   "gender": "f"
+  },
+  {
+   "lemma": "Kind",
+   "pos": "noun",
+   "gloss": "child",
+   "cefr": "A1",
+   "freqRank": 200,
+   "gender": "n"
+  },
+  {
+   "lemma": "Familie",
+   "pos": "noun",
+   "gloss": "family",
+   "cefr": "A1",
+   "freqRank": 201,
+   "gender": "f"
+  },
+  {
+   "lemma": "Freund",
+   "pos": "noun",
+   "gloss": "friend",
+   "cefr": "A1",
+   "freqRank": 202,
+   "gender": "m"
+  },
+  {
+   "lemma": "Kollege",
+   "pos": "noun",
+   "gloss": "colleague",
+   "cefr": "A2",
+   "freqRank": 203,
+   "gender": "m"
+  },
+  {
+   "lemma": "Name",
+   "pos": "noun",
+   "gloss": "name",
+   "cefr": "A1",
+   "freqRank": 204,
+   "gender": "m"
+  },
+  {
+   "lemma": "Stadt",
+   "pos": "noun",
+   "gloss": "city",
+   "cefr": "A1",
+   "freqRank": 205,
+   "gender": "f"
+  },
+  {
+   "lemma": "Land",
+   "pos": "noun",
+   "gloss": "country, countryside",
+   "cefr": "A1",
+   "freqRank": 206,
+   "gender": "n"
+  },
+  {
+   "lemma": "Region",
+   "pos": "noun",
+   "gloss": "region",
+   "cefr": "A2",
+   "freqRank": 207,
+   "gender": "f"
+  },
+  {
+   "lemma": "Ort",
+   "pos": "noun",
+   "gloss": "place",
+   "cefr": "A2",
+   "freqRank": 208,
+   "gender": "m"
+  },
+  {
+   "lemma": "Haus",
+   "pos": "noun",
+   "gloss": "house",
+   "cefr": "A1",
+   "freqRank": 209,
+   "gender": "n"
+  },
+  {
+   "lemma": "Wohnung",
+   "pos": "noun",
+   "gloss": "flat",
+   "cefr": "A1",
+   "freqRank": 210,
+   "gender": "f"
+  },
+  {
+   "lemma": "Garten",
+   "pos": "noun",
+   "gloss": "garden",
+   "cefr": "A1",
+   "freqRank": 211,
+   "gender": "m"
+  },
+  {
+   "lemma": "Laden",
+   "pos": "noun",
+   "gloss": "shop",
+   "cefr": "A2",
+   "freqRank": 212,
+   "gender": "m"
+  },
+  {
+   "lemma": "Geschäft",
+   "pos": "noun",
+   "gloss": "shop, business",
+   "cefr": "A2",
+   "freqRank": 213,
+   "gender": "n"
+  },
+  {
+   "lemma": "Supermarkt",
+   "pos": "noun",
+   "gloss": "supermarket",
+   "cefr": "A1",
+   "freqRank": 214,
+   "gender": "m"
+  },
+  {
+   "lemma": "Bahnhof",
+   "pos": "noun",
+   "gloss": "railway station",
+   "cefr": "A1",
+   "freqRank": 215,
+   "gender": "m"
+  },
+  {
+   "lemma": "Zug",
+   "pos": "noun",
+   "gloss": "train",
+   "cefr": "A1",
+   "freqRank": 216,
+   "gender": "m"
+  },
+  {
+   "lemma": "Bus",
+   "pos": "noun",
+   "gloss": "bus",
+   "cefr": "A1",
+   "freqRank": 217,
+   "gender": "m"
+  },
+  {
+   "lemma": "Auto",
+   "pos": "noun",
+   "gloss": "car",
+   "cefr": "A1",
+   "freqRank": 218,
+   "gender": "n"
+  },
+  {
+   "lemma": "Bahn",
+   "pos": "noun",
+   "gloss": "railway, tram",
+   "cefr": "A1",
+   "freqRank": 219,
+   "gender": "f"
+  },
+  {
+   "lemma": "Fahrkarte",
+   "pos": "noun",
+   "gloss": "ticket",
+   "cefr": "A1",
+   "freqRank": 220,
+   "gender": "f"
+  },
+  {
+   "lemma": "Ticket",
+   "pos": "noun",
+   "gloss": "ticket",
+   "cefr": "A1",
+   "freqRank": 221,
+   "gender": "n"
+  },
+  {
+   "lemma": "Preis",
+   "pos": "noun",
+   "gloss": "price",
+   "cefr": "A1",
+   "freqRank": 222,
+   "gender": "m"
+  },
+  {
+   "lemma": "Geld",
+   "pos": "noun",
+   "gloss": "money",
+   "cefr": "A1",
+   "freqRank": 223,
+   "gender": "n"
+  },
+  {
+   "lemma": "Euro",
+   "pos": "noun",
+   "gloss": "euro",
+   "cefr": "A1",
+   "freqRank": 224,
+   "gender": "m"
+  },
+  {
+   "lemma": "Cent",
+   "pos": "noun",
+   "gloss": "cent",
+   "cefr": "A1",
+   "freqRank": 225,
+   "gender": "m"
+  },
+  {
+   "lemma": "Arbeit",
+   "pos": "noun",
+   "gloss": "work",
+   "cefr": "A1",
+   "freqRank": 226,
+   "gender": "f"
+  },
+  {
+   "lemma": "Arbeitsplatz",
+   "pos": "noun",
+   "gloss": "workplace, job",
+   "cefr": "A2",
+   "freqRank": 227,
+   "gender": "m"
+  },
+  {
+   "lemma": "Beruf",
+   "pos": "noun",
+   "gloss": "profession",
+   "cefr": "A2",
+   "freqRank": 228,
+   "gender": "m"
+  },
+  {
+   "lemma": "Firma",
+   "pos": "noun",
+   "gloss": "company",
+   "cefr": "A2",
+   "freqRank": 229,
+   "gender": "f"
+  },
+  {
+   "lemma": "Stelle",
+   "pos": "noun",
+   "gloss": "position, place",
+   "cefr": "B1",
+   "freqRank": 230,
+   "gender": "f"
+  },
+  {
+   "lemma": "Gesetz",
+   "pos": "noun",
+   "gloss": "law",
+   "cefr": "B1",
+   "freqRank": 231,
+   "gender": "n"
+  },
+  {
+   "lemma": "Regel",
+   "pos": "noun",
+   "gloss": "rule",
+   "cefr": "A2",
+   "freqRank": 232,
+   "gender": "f"
+  },
+  {
+   "lemma": "Recht",
+   "pos": "noun",
+   "gloss": "right, law",
+   "cefr": "B1",
+   "freqRank": 233,
+   "gender": "n"
+  },
+  {
+   "lemma": "Staat",
+   "pos": "noun",
+   "gloss": "state",
+   "cefr": "B1",
+   "freqRank": 234,
+   "gender": "m"
+  },
+  {
+   "lemma": "Stadtbild",
+   "pos": "noun",
+   "gloss": "townscape",
+   "cefr": "B2",
+   "freqRank": 235,
+   "gender": "n"
+  },
+  {
+   "lemma": "Problem",
+   "pos": "noun",
+   "gloss": "problem",
+   "cefr": "A1",
+   "freqRank": 236,
+   "gender": "n"
+  },
+  {
+   "lemma": "Frage",
+   "pos": "noun",
+   "gloss": "question",
+   "cefr": "A1",
+   "freqRank": 237,
+   "gender": "f"
+  },
+  {
+   "lemma": "Antwort",
+   "pos": "noun",
+   "gloss": "answer",
+   "cefr": "A1",
+   "freqRank": 238,
+   "gender": "f"
+  },
+  {
+   "lemma": "Grund",
+   "pos": "noun",
+   "gloss": "reason",
+   "cefr": "A2",
+   "freqRank": 239,
+   "gender": "m"
+  },
+  {
+   "lemma": "Beispiel",
+   "pos": "noun",
+   "gloss": "example",
+   "cefr": "A1",
+   "freqRank": 240,
+   "gender": "n"
+  },
+  {
+   "lemma": "Teil",
+   "pos": "noun",
+   "gloss": "part",
+   "cefr": "A1",
+   "freqRank": 241,
+   "gender": "m"
+  },
+  {
+   "lemma": "Stück",
+   "pos": "noun",
+   "gloss": "piece",
+   "cefr": "A1",
+   "freqRank": 242,
+   "gender": "n"
+  },
+  {
+   "lemma": "Zahl",
+   "pos": "noun",
+   "gloss": "number",
+   "cefr": "A1",
+   "freqRank": 243,
+   "gender": "f"
+  },
+  {
+   "lemma": "Prozent",
+   "pos": "noun",
+   "gloss": "percent",
+   "cefr": "A2",
+   "freqRank": 244,
+   "gender": "n"
+  },
+  {
+   "lemma": "Million",
+   "pos": "noun",
+   "gloss": "million",
+   "cefr": "A1",
+   "freqRank": 245,
+   "gender": "f"
+  },
+  {
+   "lemma": "Kilometer",
+   "pos": "noun",
+   "gloss": "kilometre",
+   "cefr": "A1",
+   "freqRank": 246,
+   "gender": "m"
+  },
+  {
+   "lemma": "Wort",
+   "pos": "noun",
+   "gloss": "word",
+   "cefr": "A1",
+   "freqRank": 247,
+   "gender": "n"
+  },
+  {
+   "lemma": "Sprache",
+   "pos": "noun",
+   "gloss": "language",
+   "cefr": "A1",
+   "freqRank": 248,
+   "gender": "f"
+  },
+  {
+   "lemma": "Satz",
+   "pos": "noun",
+   "gloss": "sentence",
+   "cefr": "A2",
+   "freqRank": 249,
+   "gender": "m"
+  },
+  {
+   "lemma": "Buchstabe",
+   "pos": "noun",
+   "gloss": "letter (of the alphabet)",
+   "cefr": "A2",
+   "freqRank": 250,
+   "gender": "m"
+  },
+  {
+   "lemma": "Artikel",
+   "pos": "noun",
+   "gloss": "article",
+   "cefr": "A2",
+   "freqRank": 251,
+   "gender": "m"
+  },
+  {
+   "lemma": "Geschlecht",
+   "pos": "noun",
+   "gloss": "gender",
+   "cefr": "B1",
+   "freqRank": 252,
+   "gender": "n"
+  },
+  {
+   "lemma": "Bedeutung",
+   "pos": "noun",
+   "gloss": "meaning",
+   "cefr": "B1",
+   "freqRank": 253,
+   "gender": "f"
+  },
+  {
+   "lemma": "Dialekt",
+   "pos": "noun",
+   "gloss": "dialect",
+   "cefr": "B2",
+   "freqRank": 254,
+   "gender": "m"
+  },
+  {
+   "lemma": "Sprecher",
+   "pos": "noun",
+   "gloss": "speaker",
+   "cefr": "B2",
+   "freqRank": 255,
+   "gender": "m"
+  },
+  {
+   "lemma": "Form",
+   "pos": "noun",
+   "gloss": "form",
+   "cefr": "A2",
+   "freqRank": 256,
+   "gender": "f"
+  },
+  {
+   "lemma": "Wald",
+   "pos": "noun",
+   "gloss": "forest",
+   "cefr": "A1",
+   "freqRank": 257,
+   "gender": "m"
+  },
+  {
+   "lemma": "Baum",
+   "pos": "noun",
+   "gloss": "tree",
+   "cefr": "A1",
+   "freqRank": 258,
+   "gender": "m"
+  },
+  {
+   "lemma": "Weg",
+   "pos": "noun",
+   "gloss": "way, path",
+   "cefr": "A1",
+   "freqRank": 259,
+   "gender": "m"
+  },
+  {
+   "lemma": "Straße",
+   "pos": "noun",
+   "gloss": "street",
+   "cefr": "A1",
+   "freqRank": 260,
+   "gender": "f"
+  },
+  {
+   "lemma": "Fuß",
+   "pos": "noun",
+   "gloss": "foot",
+   "cefr": "A1",
+   "freqRank": 261,
+   "gender": "m"
+  },
+  {
+   "lemma": "Schuh",
+   "pos": "noun",
+   "gloss": "shoe",
+   "cefr": "A1",
+   "freqRank": 262,
+   "gender": "m"
+  },
+  {
+   "lemma": "Wasser",
+   "pos": "noun",
+   "gloss": "water",
+   "cefr": "A1",
+   "freqRank": 263,
+   "gender": "n"
+  },
+  {
+   "lemma": "Flasche",
+   "pos": "noun",
+   "gloss": "bottle",
+   "cefr": "A1",
+   "freqRank": 264,
+   "gender": "f"
+  },
+  {
+   "lemma": "Plastik",
+   "pos": "noun",
+   "gloss": "plastic",
+   "cefr": "A2",
+   "freqRank": 265,
+   "gender": "n"
+  },
+  {
+   "lemma": "Glas",
+   "pos": "noun",
+   "gloss": "glass",
+   "cefr": "A1",
+   "freqRank": 266,
+   "gender": "n"
+  },
+  {
+   "lemma": "Bier",
+   "pos": "noun",
+   "gloss": "beer",
+   "cefr": "A1",
+   "freqRank": 267,
+   "gender": "n"
+  },
+  {
+   "lemma": "Getränk",
+   "pos": "noun",
+   "gloss": "drink",
+   "cefr": "A2",
+   "freqRank": 268,
+   "gender": "n"
+  },
+  {
+   "lemma": "Licht",
+   "pos": "noun",
+   "gloss": "light",
+   "cefr": "A1",
+   "freqRank": 269,
+   "gender": "n"
+  },
+  {
+   "lemma": "Tür",
+   "pos": "noun",
+   "gloss": "door",
+   "cefr": "A1",
+   "freqRank": 270,
+   "gender": "f"
+  },
+  {
+   "lemma": "Fenster",
+   "pos": "noun",
+   "gloss": "window",
+   "cefr": "A1",
+   "freqRank": 271,
+   "gender": "n"
+  },
+  {
+   "lemma": "Tisch",
+   "pos": "noun",
+   "gloss": "table",
+   "cefr": "A1",
+   "freqRank": 272,
+   "gender": "m"
+  },
+  {
+   "lemma": "Zimmer",
+   "pos": "noun",
+   "gloss": "room",
+   "cefr": "A1",
+   "freqRank": 273,
+   "gender": "n"
+  },
+  {
+   "lemma": "Hotel",
+   "pos": "noun",
+   "gloss": "hotel",
+   "cefr": "A1",
+   "freqRank": 274,
+   "gender": "n"
+  },
+  {
+   "lemma": "Miete",
+   "pos": "noun",
+   "gloss": "rent",
+   "cefr": "A2",
+   "freqRank": 275,
+   "gender": "f"
+  },
+  {
+   "lemma": "Kosten",
+   "pos": "noun",
+   "gloss": "costs",
+   "cefr": "B1",
+   "freqRank": 276,
+   "gender": "f"
+  },
+  {
+   "lemma": "Zukunft",
+   "pos": "noun",
+   "gloss": "future",
+   "cefr": "A2",
+   "freqRank": 277,
+   "gender": "f"
+  },
+  {
+   "lemma": "Vergangenheit",
+   "pos": "noun",
+   "gloss": "past",
+   "cefr": "B1",
+   "freqRank": 278,
+   "gender": "f"
+  },
+  {
+   "lemma": "Anfang",
+   "pos": "noun",
+   "gloss": "beginning",
+   "cefr": "A1",
+   "freqRank": 279,
+   "gender": "m"
+  },
+  {
+   "lemma": "Ende",
+   "pos": "noun",
+   "gloss": "end",
+   "cefr": "A1",
+   "freqRank": 280,
+   "gender": "n"
+  },
+  {
+   "lemma": "Art",
+   "pos": "noun",
+   "gloss": "kind, manner",
+   "cefr": "A2",
+   "freqRank": 281,
+   "gender": "f"
+  },
+  {
+   "lemma": "Sache",
+   "pos": "noun",
+   "gloss": "thing, matter",
+   "cefr": "A2",
+   "freqRank": 282,
+   "gender": "f"
+  },
+  {
+   "lemma": "Ding",
+   "pos": "noun",
+   "gloss": "thing",
+   "cefr": "A1",
+   "freqRank": 283,
+   "gender": "n"
+  },
+  {
+   "lemma": "Alltag",
+   "pos": "noun",
+   "gloss": "everyday life",
+   "cefr": "B1",
+   "freqRank": 284,
+   "gender": "m"
+  },
+  {
+   "lemma": "Leben",
+   "pos": "noun",
+   "gloss": "life",
+   "cefr": "A1",
+   "freqRank": 285,
+   "gender": "n"
+  },
+  {
+   "lemma": "Welt",
+   "pos": "noun",
+   "gloss": "world",
+   "cefr": "A1",
+   "freqRank": 286,
+   "gender": "f"
+  },
+  {
+   "lemma": "Natur",
+   "pos": "noun",
+   "gloss": "nature",
+   "cefr": "A2",
+   "freqRank": 287,
+   "gender": "f"
+  },
+  {
+   "lemma": "Klima",
+   "pos": "noun",
+   "gloss": "climate",
+   "cefr": "B1",
+   "freqRank": 288,
+   "gender": "n"
+  },
+  {
+   "lemma": "Umwelt",
+   "pos": "noun",
+   "gloss": "environment",
+   "cefr": "B1",
+   "freqRank": 289,
+   "gender": "f"
+  },
+  {
+   "lemma": "Energie",
+   "pos": "noun",
+   "gloss": "energy",
+   "cefr": "B1",
+   "freqRank": 290,
+   "gender": "f"
+  },
+  {
+   "lemma": "Kohle",
+   "pos": "noun",
+   "gloss": "coal",
+   "cefr": "B2",
+   "freqRank": 291,
+   "gender": "f"
+  },
+  {
+   "lemma": "Strom",
+   "pos": "noun",
+   "gloss": "electricity",
+   "cefr": "B1",
+   "freqRank": 292,
+   "gender": "m"
+  },
+  {
+   "lemma": "Gehirn",
+   "pos": "noun",
+   "gloss": "brain",
+   "cefr": "B2",
+   "freqRank": 293,
+   "gender": "n"
+  },
+  {
+   "lemma": "Gedächtnis",
+   "pos": "noun",
+   "gloss": "memory",
+   "cefr": "B2",
+   "freqRank": 294,
+   "gender": "n"
+  },
+  {
+   "lemma": "Erinnerung",
+   "pos": "noun",
+   "gloss": "memory, recollection",
+   "cefr": "B1",
+   "freqRank": 295,
+   "gender": "f"
+  },
+  {
+   "lemma": "Schlaf",
+   "pos": "noun",
+   "gloss": "sleep",
+   "cefr": "A2",
+   "freqRank": 296,
+   "gender": "m"
+  },
+  {
+   "lemma": "Traum",
+   "pos": "noun",
+   "gloss": "dream",
+   "cefr": "A2",
+   "freqRank": 297,
+   "gender": "m"
+  },
+  {
+   "lemma": "Phase",
+   "pos": "noun",
+   "gloss": "phase",
+   "cefr": "B1",
+   "freqRank": 298,
+   "gender": "f"
+  },
+  {
+   "lemma": "Wissen",
+   "pos": "noun",
+   "gloss": "knowledge",
+   "cefr": "B1",
+   "freqRank": 299,
+   "gender": "n"
+  },
+  {
+   "lemma": "Forscher",
+   "pos": "noun",
+   "gloss": "researcher",
+   "cefr": "B1",
+   "freqRank": 300,
+   "gender": "m"
+  },
+  {
+   "lemma": "Experiment",
+   "pos": "noun",
+   "gloss": "experiment",
+   "cefr": "B2",
+   "freqRank": 301,
+   "gender": "n"
+  },
+  {
+   "lemma": "Gruppe",
+   "pos": "noun",
+   "gloss": "group",
+   "cefr": "A2",
+   "freqRank": 302,
+   "gender": "f"
+  },
+  {
+   "lemma": "Studie",
+   "pos": "noun",
+   "gloss": "study",
+   "cefr": "B2",
+   "freqRank": 303,
+   "gender": "f"
+  },
+  {
+   "lemma": "Zahlen",
+   "pos": "noun",
+   "gloss": "figures, numbers",
+   "cefr": "A2",
+   "freqRank": 304,
+   "gender": "f"
+  },
+  {
+   "lemma": "Effekt",
+   "pos": "noun",
+   "gloss": "effect",
+   "cefr": "B1",
+   "freqRank": 305,
+   "gender": "m"
+  },
+  {
+   "lemma": "Prozess",
+   "pos": "noun",
+   "gloss": "process",
+   "cefr": "B2",
+   "freqRank": 306,
+   "gender": "m"
+  },
+  {
+   "lemma": "Struktur",
+   "pos": "noun",
+   "gloss": "structure",
+   "cefr": "B2",
+   "freqRank": 307,
+   "gender": "f"
+  },
+  {
+   "lemma": "System",
+   "pos": "noun",
+   "gloss": "system",
+   "cefr": "B1",
+   "freqRank": 308,
+   "gender": "n"
+  },
+  {
+   "lemma": "Debatte",
+   "pos": "noun",
+   "gloss": "debate",
+   "cefr": "B2",
+   "freqRank": 309,
+   "gender": "f"
+  },
+  {
+   "lemma": "Meinung",
+   "pos": "noun",
+   "gloss": "opinion",
+   "cefr": "A2",
+   "freqRank": 310,
+   "gender": "f"
+  },
+  {
+   "lemma": "Entscheidung",
+   "pos": "noun",
+   "gloss": "decision",
+   "cefr": "B1",
+   "freqRank": 311,
+   "gender": "f"
+  },
+  {
+   "lemma": "Erfahrung",
+   "pos": "noun",
+   "gloss": "experience",
+   "cefr": "B1",
+   "freqRank": 312,
+   "gender": "f"
+  },
+  {
+   "lemma": "Bedingung",
+   "pos": "noun",
+   "gloss": "condition",
+   "cefr": "B2",
+   "freqRank": 313,
+   "gender": "f"
+  },
+  {
+   "lemma": "Möglichkeit",
+   "pos": "noun",
+   "gloss": "possibility",
+   "cefr": "A2",
+   "freqRank": 314,
+   "gender": "f"
+  },
+  {
+   "lemma": "Aufgabe",
+   "pos": "noun",
+   "gloss": "task",
+   "cefr": "A2",
+   "freqRank": 315,
+   "gender": "f"
+  },
+  {
+   "lemma": "Ergebnis",
+   "pos": "noun",
+   "gloss": "result",
+   "cefr": "B1",
+   "freqRank": 316,
+   "gender": "n"
+  },
+  {
+   "lemma": "Folge",
+   "pos": "noun",
+   "gloss": "consequence",
+   "cefr": "B1",
+   "freqRank": 317,
+   "gender": "f"
+  },
+  {
+   "lemma": "Streit",
+   "pos": "noun",
+   "gloss": "argument",
+   "cefr": "B1",
+   "freqRank": 318,
+   "gender": "m"
+  },
+  {
+   "lemma": "Konflikt",
+   "pos": "noun",
+   "gloss": "conflict",
+   "cefr": "B2",
+   "freqRank": 319,
+   "gender": "m"
+  },
+  {
+   "lemma": "Druck",
+   "pos": "noun",
+   "gloss": "pressure",
+   "cefr": "B1",
+   "freqRank": 320,
+   "gender": "m"
+  },
+  {
+   "lemma": "Verbindung",
+   "pos": "noun",
+   "gloss": "connection",
+   "cefr": "B1",
+   "freqRank": 321,
+   "gender": "f"
+  },
+  {
+   "lemma": "Verkehr",
+   "pos": "noun",
+   "gloss": "traffic",
+   "cefr": "B1",
+   "freqRank": 322,
+   "gender": "m"
+  },
+  {
+   "lemma": "Pendler",
+   "pos": "noun",
+   "gloss": "commuter",
+   "cefr": "B2",
+   "freqRank": 323,
+   "gender": "m"
+  },
+  {
+   "lemma": "Strecke",
+   "pos": "noun",
+   "gloss": "route, stretch",
+   "cefr": "B1",
+   "freqRank": 324,
+   "gender": "f"
+  },
+  {
+   "lemma": "Fläche",
+   "pos": "noun",
+   "gloss": "area",
+   "cefr": "B2",
+   "freqRank": 325,
+   "gender": "f"
+  },
+  {
+   "lemma": "Boden",
+   "pos": "noun",
+   "gloss": "ground, floor",
+   "cefr": "B1",
+   "freqRank": 326,
+   "gender": "m"
+  },
+  {
+   "lemma": "Rand",
+   "pos": "noun",
+   "gloss": "edge",
+   "cefr": "B1",
+   "freqRank": 327,
+   "gender": "m"
+  },
+  {
+   "lemma": "Mitte",
+   "pos": "noun",
+   "gloss": "middle",
+   "cefr": "A2",
+   "freqRank": 328,
+   "gender": "f"
+  },
+  {
+   "lemma": "Seite",
+   "pos": "noun",
+   "gloss": "side, page",
+   "cefr": "A1",
+   "freqRank": 329,
+   "gender": "f"
+  },
+  {
+   "lemma": "Reihenfolge",
+   "pos": "noun",
+   "gloss": "order, sequence",
+   "cefr": "B2",
+   "freqRank": 330,
+   "gender": "f"
+  },
+  {
+   "lemma": "Vorschrift",
+   "pos": "noun",
+   "gloss": "regulation",
+   "cefr": "B2",
+   "freqRank": 331,
+   "gender": "f"
+  },
+  {
+   "lemma": "Verein",
+   "pos": "noun",
+   "gloss": "club, association",
+   "cefr": "B1",
+   "freqRank": 332,
+   "gender": "m"
+  },
+  {
+   "lemma": "Mitglied",
+   "pos": "noun",
+   "gloss": "member",
+   "cefr": "B1",
+   "freqRank": 333,
+   "gender": "n"
+  },
+  {
+   "lemma": "Bewohner",
+   "pos": "noun",
+   "gloss": "inhabitant",
+   "cefr": "B2",
+   "freqRank": 334,
+   "gender": "m"
+  },
+  {
+   "lemma": "Besucher",
+   "pos": "noun",
+   "gloss": "visitor",
+   "cefr": "B1",
+   "freqRank": 335,
+   "gender": "m"
+  },
+  {
+   "lemma": "Bevölkerung",
+   "pos": "noun",
+   "gloss": "population",
+   "cefr": "B2",
+   "freqRank": 336,
+   "gender": "f"
+  },
+  {
+   "lemma": "Umfrage",
+   "pos": "noun",
+   "gloss": "survey",
+   "cefr": "B2",
+   "freqRank": 337,
+   "gender": "f"
+  },
+  {
+   "lemma": "Mehrheit",
+   "pos": "noun",
+   "gloss": "majority",
+   "cefr": "B2",
+   "freqRank": 338,
+   "gender": "f"
+  },
+  {
+   "lemma": "Gewerkschaft",
+   "pos": "noun",
+   "gloss": "trade union",
+   "cefr": "B2",
+   "freqRank": 339,
+   "gender": "f"
+  },
+  {
+   "lemma": "Handel",
+   "pos": "noun",
+   "gloss": "trade, retail",
+   "cefr": "B2",
+   "freqRank": 340,
+   "gender": "m"
+  },
+  {
+   "lemma": "Kirche",
+   "pos": "noun",
+   "gloss": "church",
+   "cefr": "A2",
+   "freqRank": 341,
+   "gender": "f"
+  },
+  {
+   "lemma": "Schule",
+   "pos": "noun",
+   "gloss": "school",
+   "cefr": "A1",
+   "freqRank": 342,
+   "gender": "f"
+  },
+  {
+   "lemma": "Universität",
+   "pos": "noun",
+   "gloss": "university",
+   "cefr": "A2",
+   "freqRank": 343,
+   "gender": "f"
+  },
+  {
+   "lemma": "Bildung",
+   "pos": "noun",
+   "gloss": "education",
+   "cefr": "B2",
+   "freqRank": 344,
+   "gender": "f"
+  },
+  {
+   "lemma": "Prüfung",
+   "pos": "noun",
+   "gloss": "exam",
+   "cefr": "A2",
+   "freqRank": 345,
+   "gender": "f"
+  },
+  {
+   "lemma": "Herkunft",
+   "pos": "noun",
+   "gloss": "origin",
+   "cefr": "B2",
+   "freqRank": 346,
+   "gender": "f"
+  },
+  {
+   "lemma": "Heimat",
+   "pos": "noun",
+   "gloss": "home region",
+   "cefr": "B1",
+   "freqRank": 347,
+   "gender": "f"
+  },
+  {
+   "lemma": "Gegend",
+   "pos": "noun",
+   "gloss": "area",
+   "cefr": "B1",
+   "freqRank": 348,
+   "gender": "f"
+  },
+  {
+   "lemma": "Dorf",
+   "pos": "noun",
+   "gloss": "village",
+   "cefr": "A2",
+   "freqRank": 349,
+   "gender": "n"
+  },
+  {
+   "lemma": "Berg",
+   "pos": "noun",
+   "gloss": "mountain",
+   "cefr": "A1",
+   "freqRank": 350,
+   "gender": "m"
+  },
+  {
+   "lemma": "See",
+   "pos": "noun",
+   "gloss": "lake",
+   "cefr": "A2",
+   "freqRank": 351,
+   "gender": "m"
+  },
+  {
+   "lemma": "Regen",
+   "pos": "noun",
+   "gloss": "rain",
+   "cefr": "A1",
+   "freqRank": 352,
+   "gender": "m"
+  },
+  {
+   "lemma": "Sommer",
+   "pos": "noun",
+   "gloss": "summer",
+   "cefr": "A1",
+   "freqRank": 353,
+   "gender": "m"
+  },
+  {
+   "lemma": "Herbst",
+   "pos": "noun",
+   "gloss": "autumn",
+   "cefr": "A1",
+   "freqRank": 354,
+   "gender": "m"
+  },
+  {
+   "lemma": "Winter",
+   "pos": "noun",
+   "gloss": "winter",
+   "cefr": "A1",
+   "freqRank": 355,
+   "gender": "m"
+  },
+  {
+   "lemma": "Wetter",
+   "pos": "noun",
+   "gloss": "weather",
+   "cefr": "A1",
+   "freqRank": 356,
+   "gender": "n"
+  },
+  {
+   "lemma": "Luft",
+   "pos": "noun",
+   "gloss": "air",
+   "cefr": "A2",
+   "freqRank": 357,
+   "gender": "f"
+  },
+  {
+   "lemma": "Hand",
+   "pos": "noun",
+   "gloss": "hand",
+   "cefr": "A1",
+   "freqRank": 358,
+   "gender": "f"
+  },
+  {
+   "lemma": "Auge",
+   "pos": "noun",
+   "gloss": "eye",
+   "cefr": "A1",
+   "freqRank": 359,
+   "gender": "n"
+  },
+  {
+   "lemma": "Kopf",
+   "pos": "noun",
+   "gloss": "head",
+   "cefr": "A1",
+   "freqRank": 360,
+   "gender": "m"
+  },
+  {
+   "lemma": "Schritt",
+   "pos": "noun",
+   "gloss": "step",
+   "cefr": "B1",
+   "freqRank": 361,
+   "gender": "m"
+  },
+  {
+   "lemma": "Gedanke",
+   "pos": "noun",
+   "gloss": "thought",
+   "cefr": "B1",
+   "freqRank": 362,
+   "gender": "m"
+  },
+  {
+   "lemma": "Gefühl",
+   "pos": "noun",
+   "gloss": "feeling",
+   "cefr": "A2",
+   "freqRank": 363,
+   "gender": "n"
+  },
+  {
+   "lemma": "Angst",
+   "pos": "noun",
+   "gloss": "fear",
+   "cefr": "A2",
+   "freqRank": 364,
+   "gender": "f"
+  },
+  {
+   "lemma": "Ruhe",
+   "pos": "noun",
+   "gloss": "calm, quiet",
+   "cefr": "B1",
+   "freqRank": 365,
+   "gender": "f"
+  },
+  {
+   "lemma": "Lösung",
+   "pos": "noun",
+   "gloss": "solution",
+   "cefr": "B1",
+   "freqRank": 366,
+   "gender": "f"
+  },
+  {
+   "lemma": "Vorteil",
+   "pos": "noun",
+   "gloss": "advantage",
+   "cefr": "B1",
+   "freqRank": 367,
+   "gender": "m"
+  },
+  {
+   "lemma": "Nachteil",
+   "pos": "noun",
+   "gloss": "disadvantage",
+   "cefr": "B1",
+   "freqRank": 368,
+   "gender": "m"
+  },
+  {
+   "lemma": "Zeitung",
+   "pos": "noun",
+   "gloss": "newspaper",
+   "cefr": "A1",
+   "freqRank": 369,
+   "gender": "f"
+  },
+  {
+   "lemma": "Radio",
+   "pos": "noun",
+   "gloss": "radio",
+   "cefr": "A1",
+   "freqRank": 370,
+   "gender": "n"
+  },
+  {
+   "lemma": "Fernsehen",
+   "pos": "noun",
+   "gloss": "television",
+   "cefr": "A1",
+   "freqRank": 371,
+   "gender": "n"
+  },
+  {
+   "lemma": "Automat",
+   "pos": "noun",
+   "gloss": "machine",
+   "cefr": "B1",
+   "freqRank": 372,
+   "gender": "m"
+  },
+  {
+   "lemma": "Gebäude",
+   "pos": "noun",
+   "gloss": "building",
+   "cefr": "B1",
+   "freqRank": 373,
+   "gender": "n"
+  },
+  {
+   "lemma": "Raum",
+   "pos": "noun",
+   "gloss": "room, space",
+   "cefr": "A2",
+   "freqRank": 374,
+   "gender": "m"
+  },
+  {
+   "lemma": "Platz",
+   "pos": "noun",
+   "gloss": "place, square",
+   "cefr": "A1",
+   "freqRank": 375,
+   "gender": "m"
+  },
+  {
+   "lemma": "Parkplatz",
+   "pos": "noun",
+   "gloss": "car park",
+   "cefr": "A2",
+   "freqRank": 376,
+   "gender": "m"
+  },
+  {
+   "lemma": "Mülleimer",
+   "pos": "noun",
+   "gloss": "rubbish bin",
+   "cefr": "A2",
+   "freqRank": 377,
+   "gender": "m"
+  },
+  {
+   "lemma": "Müll",
+   "pos": "noun",
+   "gloss": "rubbish",
+   "cefr": "A2",
+   "freqRank": 378,
+   "gender": "m"
+  },
+  {
+   "lemma": "Zaun",
+   "pos": "noun",
+   "gloss": "fence",
+   "cefr": "B1",
+   "freqRank": 379,
+   "gender": "m"
+  },
+  {
+   "lemma": "Hütte",
+   "pos": "noun",
+   "gloss": "hut",
+   "cefr": "B1",
+   "freqRank": 380,
+   "gender": "f"
+  },
+  {
+   "lemma": "Gemüse",
+   "pos": "noun",
+   "gloss": "vegetables",
+   "cefr": "A1",
+   "freqRank": 381,
+   "gender": "n"
+  },
+  {
+   "lemma": "Obst",
+   "pos": "noun",
+   "gloss": "fruit",
+   "cefr": "A1",
+   "freqRank": 382,
+   "gender": "n"
+  },
+  {
+   "lemma": "Kartoffel",
+   "pos": "noun",
+   "gloss": "potato",
+   "cefr": "A1",
+   "freqRank": 383,
+   "gender": "f"
+  },
+  {
+   "lemma": "Rasen",
+   "pos": "noun",
+   "gloss": "lawn",
+   "cefr": "B1",
+   "freqRank": 384,
+   "gender": "m"
+  },
+  {
+   "lemma": "Insekt",
+   "pos": "noun",
+   "gloss": "insect",
+   "cefr": "B2",
+   "freqRank": 385,
+   "gender": "n"
+  },
+  {
+   "lemma": "gut",
+   "pos": "adj",
+   "gloss": "good",
+   "cefr": "A1",
+   "freqRank": 386
+  },
+  {
+   "lemma": "schlecht",
+   "pos": "adj",
+   "gloss": "bad",
+   "cefr": "A1",
+   "freqRank": 387
+  },
+  {
+   "lemma": "groß",
+   "pos": "adj",
+   "gloss": "big",
+   "cefr": "A1",
+   "freqRank": 388
+  },
+  {
+   "lemma": "klein",
+   "pos": "adj",
+   "gloss": "small",
+   "cefr": "A1",
+   "freqRank": 389
+  },
+  {
+   "lemma": "neu",
+   "pos": "adj",
+   "gloss": "new",
+   "cefr": "A1",
+   "freqRank": 390
+  },
+  {
+   "lemma": "alt",
+   "pos": "adj",
+   "gloss": "old",
+   "cefr": "A1",
+   "freqRank": 391
+  },
+  {
+   "lemma": "jung",
+   "pos": "adj",
+   "gloss": "young",
+   "cefr": "A1",
+   "freqRank": 392
+  },
+  {
+   "lemma": "lang",
+   "pos": "adj",
+   "gloss": "long",
+   "cefr": "A1",
+   "freqRank": 393
+  },
+  {
+   "lemma": "kurz",
+   "pos": "adj",
+   "gloss": "short",
+   "cefr": "A1",
+   "freqRank": 394
+  },
+  {
+   "lemma": "hoch",
+   "pos": "adj",
+   "gloss": "high",
+   "cefr": "A1",
+   "freqRank": 395
+  },
+  {
+   "lemma": "niedrig",
+   "pos": "adj",
+   "gloss": "low",
+   "cefr": "A2",
+   "freqRank": 396
+  },
+  {
+   "lemma": "teuer",
+   "pos": "adj",
+   "gloss": "expensive",
+   "cefr": "A1",
+   "freqRank": 397
+  },
+  {
+   "lemma": "billig",
+   "pos": "adj",
+   "gloss": "cheap",
+   "cefr": "A1",
+   "freqRank": 398
+  },
+  {
+   "lemma": "schnell",
+   "pos": "adj",
+   "gloss": "fast",
+   "cefr": "A1",
+   "freqRank": 399
+  },
+  {
+   "lemma": "langsam",
+   "pos": "adj",
+   "gloss": "slow",
+   "cefr": "A1",
+   "freqRank": 400
+  },
+  {
+   "lemma": "schwer",
+   "pos": "adj",
+   "gloss": "difficult, heavy",
+   "cefr": "A1",
+   "freqRank": 401
+  },
+  {
+   "lemma": "einfach",
+   "pos": "adj",
+   "gloss": "easy, simple",
+   "cefr": "A1",
+   "freqRank": 402
+  },
+  {
+   "lemma": "schwierig",
+   "pos": "adj",
+   "gloss": "difficult",
+   "cefr": "A2",
+   "freqRank": 403
+  },
+  {
+   "lemma": "wichtig",
+   "pos": "adj",
+   "gloss": "important",
+   "cefr": "A1",
+   "freqRank": 404
+  },
+  {
+   "lemma": "richtig",
+   "pos": "adj",
+   "gloss": "correct",
+   "cefr": "A1",
+   "freqRank": 405
+  },
+  {
+   "lemma": "falsch",
+   "pos": "adj",
+   "gloss": "wrong",
+   "cefr": "A1",
+   "freqRank": 406
+  },
+  {
+   "lemma": "schön",
+   "pos": "adj",
+   "gloss": "beautiful, nice",
+   "cefr": "A1",
+   "freqRank": 407
+  },
+  {
+   "lemma": "voll",
+   "pos": "adj",
+   "gloss": "full",
+   "cefr": "A1",
+   "freqRank": 408
+  },
+  {
+   "lemma": "leer",
+   "pos": "adj",
+   "gloss": "empty",
+   "cefr": "A2",
+   "freqRank": 409
+  },
+  {
+   "lemma": "offen",
+   "pos": "adj",
+   "gloss": "open",
+   "cefr": "A1",
+   "freqRank": 410
+  },
+  {
+   "lemma": "geschlossen",
+   "pos": "adj",
+   "gloss": "closed",
+   "cefr": "A2",
+   "freqRank": 411
+  },
+  {
+   "lemma": "frei",
+   "pos": "adj",
+   "gloss": "free",
+   "cefr": "A1",
+   "freqRank": 412
+  },
+  {
+   "lemma": "sauber",
+   "pos": "adj",
+   "gloss": "clean",
+   "cefr": "A1",
+   "freqRank": 413
+  },
+  {
+   "lemma": "schmutzig",
+   "pos": "adj",
+   "gloss": "dirty",
+   "cefr": "A2",
+   "freqRank": 414
+  },
+  {
+   "lemma": "ruhig",
+   "pos": "adj",
+   "gloss": "quiet",
+   "cefr": "A2",
+   "freqRank": 415
+  },
+  {
+   "lemma": "laut",
+   "pos": "adj",
+   "gloss": "loud",
+   "cefr": "A1",
+   "freqRank": 416
+  },
+  {
+   "lemma": "still",
+   "pos": "adj",
+   "gloss": "silent",
+   "cefr": "B1",
+   "freqRank": 417
+  },
+  {
+   "lemma": "angenehm",
+   "pos": "adj",
+   "gloss": "pleasant",
+   "cefr": "B1",
+   "freqRank": 418
+  },
+  {
+   "lemma": "freundlich",
+   "pos": "adj",
+   "gloss": "friendly",
+   "cefr": "A1",
+   "freqRank": 419
+  },
+  {
+   "lemma": "nett",
+   "pos": "adj",
+   "gloss": "nice",
+   "cefr": "A1",
+   "freqRank": 420
+  },
+  {
+   "lemma": "müde",
+   "pos": "adj",
+   "gloss": "tired",
+   "cefr": "A1",
+   "freqRank": 421
+  },
+  {
+   "lemma": "krank",
+   "pos": "adj",
+   "gloss": "ill",
+   "cefr": "A1",
+   "freqRank": 422
+  },
+  {
+   "lemma": "gesund",
+   "pos": "adj",
+   "gloss": "healthy",
+   "cefr": "A1",
+   "freqRank": 423
+  },
+  {
+   "lemma": "möglich",
+   "pos": "adj",
+   "gloss": "possible",
+   "cefr": "A2",
+   "freqRank": 424
+  },
+  {
+   "lemma": "nötig",
+   "pos": "adj",
+   "gloss": "necessary",
+   "cefr": "B1",
+   "freqRank": 425
+  },
+  {
+   "lemma": "sicher",
+   "pos": "adj",
+   "gloss": "sure, safe",
+   "cefr": "A2",
+   "freqRank": 426
+  },
+  {
+   "lemma": "gleich",
+   "pos": "adj",
+   "gloss": "same, equal",
+   "cefr": "A1",
+   "freqRank": 427
+  },
+  {
+   "lemma": "verschieden",
+   "pos": "adj",
+   "gloss": "different",
+   "cefr": "A2",
+   "freqRank": 428
+  },
+  {
+   "lemma": "ähnlich",
+   "pos": "adj",
+   "gloss": "similar",
+   "cefr": "B1",
+   "freqRank": 429
+  },
+  {
+   "lemma": "bestimmt",
+   "pos": "adj",
+   "gloss": "certain, particular",
+   "cefr": "A2",
+   "freqRank": 430
+  },
+  {
+   "lemma": "eigen",
+   "pos": "adj",
+   "gloss": "own",
+   "cefr": "A2",
+   "freqRank": 431
+  },
+  {
+   "lemma": "ganz",
+   "pos": "adj",
+   "gloss": "whole",
+   "cefr": "A1",
+   "freqRank": 432
+  },
+  {
+   "lemma": "halb",
+   "pos": "adj",
+   "gloss": "half",
+   "cefr": "A1",
+   "freqRank": 433
+  },
+  {
+   "lemma": "weit",
+   "pos": "adj",
+   "gloss": "far, wide",
+   "cefr": "A1",
+   "freqRank": 434
+  },
+  {
+   "lemma": "nah",
+   "pos": "adj",
+   "gloss": "near",
+   "cefr": "A1",
+   "freqRank": 435
+  },
+  {
+   "lemma": "tief",
+   "pos": "adj",
+   "gloss": "deep",
+   "cefr": "A2",
+   "freqRank": 436
+  },
+  {
+   "lemma": "breit",
+   "pos": "adj",
+   "gloss": "wide",
+   "cefr": "A2",
+   "freqRank": 437
+  },
+  {
+   "lemma": "eng",
+   "pos": "adj",
+   "gloss": "narrow",
+   "cefr": "A2",
+   "freqRank": 438
+  },
+  {
+   "lemma": "stark",
+   "pos": "adj",
+   "gloss": "strong",
+   "cefr": "A1",
+   "freqRank": 439
+  },
+  {
+   "lemma": "schwach",
+   "pos": "adj",
+   "gloss": "weak",
+   "cefr": "A2",
+   "freqRank": 440
+  },
+  {
+   "lemma": "deutlich",
+   "pos": "adj",
+   "gloss": "clear",
+   "cefr": "B1",
+   "freqRank": 441
+  },
+  {
+   "lemma": "klar",
+   "pos": "adj",
+   "gloss": "clear",
+   "cefr": "A2",
+   "freqRank": 442
+  },
+  {
+   "lemma": "genau",
+   "pos": "adj",
+   "gloss": "exact",
+   "cefr": "A1",
+   "freqRank": 443
+  },
+  {
+   "lemma": "erstaunlich",
+   "pos": "adj",
+   "gloss": "astonishing",
+   "cefr": "B2",
+   "freqRank": 444
+  },
+  {
+   "lemma": "seltsam",
+   "pos": "adj",
+   "gloss": "strange",
+   "cefr": "B1",
+   "freqRank": 445
+  },
+  {
+   "lemma": "merkwürdig",
+   "pos": "adj",
+   "gloss": "odd",
+   "cefr": "B2",
+   "freqRank": 446
+  },
+  {
+   "lemma": "üblich",
+   "pos": "adj",
+   "gloss": "usual",
+   "cefr": "B2",
+   "freqRank": 447
+  },
+  {
+   "lemma": "regelmäßig",
+   "pos": "adj",
+   "gloss": "regular",
+   "cefr": "B1",
+   "freqRank": 448
+  },
+  {
+   "lemma": "zufrieden",
+   "pos": "adj",
+   "gloss": "satisfied",
+   "cefr": "A2",
+   "freqRank": 449
+  },
+  {
+   "lemma": "beliebt",
+   "pos": "adj",
+   "gloss": "popular",
+   "cefr": "B1",
+   "freqRank": 450
+  },
+  {
+   "lemma": "bekannt",
+   "pos": "adj",
+   "gloss": "well known",
+   "cefr": "A2",
+   "freqRank": 451
+  },
+  {
+   "lemma": "berühmt",
+   "pos": "adj",
+   "gloss": "famous",
+   "cefr": "B1",
+   "freqRank": 452
+  },
+  {
+   "lemma": "wertvoll",
+   "pos": "adj",
+   "gloss": "valuable",
+   "cefr": "B1",
+   "freqRank": 453
+  },
+  {
+   "lemma": "knapp",
+   "pos": "adj",
+   "gloss": "scarce, tight",
+   "cefr": "B2",
+   "freqRank": 454
+  },
+  {
+   "lemma": "gemischt",
+   "pos": "adj",
+   "gloss": "mixed",
+   "cefr": "B2",
+   "freqRank": 455
+  },
+  {
+   "lemma": "stabil",
+   "pos": "adj",
+   "gloss": "stable",
+   "cefr": "B2",
+   "freqRank": 456
+  },
+  {
+   "lemma": "kompliziert",
+   "pos": "adj",
+   "gloss": "complicated",
+   "cefr": "B1",
+   "freqRank": 457
+  },
+  {
+   "lemma": "verwirrend",
+   "pos": "adj",
+   "gloss": "confusing",
+   "cefr": "B2",
+   "freqRank": 458
+  },
+  {
+   "lemma": "unbequem",
+   "pos": "adj",
+   "gloss": "uncomfortable",
+   "cefr": "B1",
+   "freqRank": 459
+  },
+  {
+   "lemma": "bequem",
+   "pos": "adj",
+   "gloss": "comfortable",
+   "cefr": "A2",
+   "freqRank": 460
+  },
+  {
+   "lemma": "ehrlich",
+   "pos": "adj",
+   "gloss": "honest",
+   "cefr": "A2",
+   "freqRank": 461
+  },
+  {
+   "lemma": "abstrakt",
+   "pos": "adj",
+   "gloss": "abstract",
+   "cefr": "B2",
+   "freqRank": 462
+  },
+  {
+   "lemma": "konkret",
+   "pos": "adj",
+   "gloss": "concrete",
+   "cefr": "B2",
+   "freqRank": 463
+  },
+  {
+   "lemma": "systematisch",
+   "pos": "adj",
+   "gloss": "systematic",
+   "cefr": "B2",
+   "freqRank": 464
+  },
+  {
+   "lemma": "kollektiv",
+   "pos": "adj",
+   "gloss": "collective",
+   "cefr": "B2",
+   "freqRank": 465
+  },
+  {
+   "lemma": "sozial",
+   "pos": "adj",
+   "gloss": "social",
+   "cefr": "B1",
+   "freqRank": 466
+  },
+  {
+   "lemma": "politisch",
+   "pos": "adj",
+   "gloss": "political",
+   "cefr": "B1",
+   "freqRank": 467
+  },
+  {
+   "lemma": "wirtschaftlich",
+   "pos": "adj",
+   "gloss": "economic",
+   "cefr": "B2",
+   "freqRank": 468
+  },
+  {
+   "lemma": "industriell",
+   "pos": "adj",
+   "gloss": "industrial",
+   "cefr": "B2",
+   "freqRank": 469
+  },
+  {
+   "lemma": "nicht",
+   "pos": "adv",
+   "gloss": "not",
+   "cefr": "A1",
+   "freqRank": 470
+  },
+  {
+   "lemma": "auch",
+   "pos": "adv",
+   "gloss": "also",
+   "cefr": "A1",
+   "freqRank": 471
+  },
+  {
+   "lemma": "noch",
+   "pos": "adv",
+   "gloss": "still",
+   "cefr": "A1",
+   "freqRank": 472
+  },
+  {
+   "lemma": "schon",
+   "pos": "adv",
+   "gloss": "already",
+   "cefr": "A1",
+   "freqRank": 473
+  },
+  {
+   "lemma": "immer",
+   "pos": "adv",
+   "gloss": "always",
+   "cefr": "A1",
+   "freqRank": 474
+  },
+  {
+   "lemma": "nie",
+   "pos": "adv",
+   "gloss": "never",
+   "cefr": "A1",
+   "freqRank": 475
+  },
+  {
+   "lemma": "oft",
+   "pos": "adv",
+   "gloss": "often",
+   "cefr": "A1",
+   "freqRank": 476
+  },
+  {
+   "lemma": "selten",
+   "pos": "adv",
+   "gloss": "rarely",
+   "cefr": "A2",
+   "freqRank": 477
+  },
+  {
+   "lemma": "manchmal",
+   "pos": "adv",
+   "gloss": "sometimes",
+   "cefr": "A1",
+   "freqRank": 478
+  },
+  {
+   "lemma": "meistens",
+   "pos": "adv",
+   "gloss": "mostly",
+   "cefr": "A2",
+   "freqRank": 479
+  },
+  {
+   "lemma": "jetzt",
+   "pos": "adv",
+   "gloss": "now",
+   "cefr": "A1",
+   "freqRank": 480
+  },
+  {
+   "lemma": "heute",
+   "pos": "adv",
+   "gloss": "today",
+   "cefr": "A1",
+   "freqRank": 481
+  },
+  {
+   "lemma": "gestern",
+   "pos": "adv",
+   "gloss": "yesterday",
+   "cefr": "A1",
+   "freqRank": 482
+  },
+  {
+   "lemma": "morgen",
+   "pos": "adv",
+   "gloss": "tomorrow",
+   "cefr": "A1",
+   "freqRank": 483
+  },
+  {
+   "lemma": "damals",
+   "pos": "adv",
+   "gloss": "back then",
+   "cefr": "B1",
+   "freqRank": 484
+  },
+  {
+   "lemma": "früher",
+   "pos": "adv",
+   "gloss": "earlier, formerly",
+   "cefr": "A2",
+   "freqRank": 485
+  },
+  {
+   "lemma": "später",
+   "pos": "adv",
+   "gloss": "later",
+   "cefr": "A1",
+   "freqRank": 486
+  },
+  {
+   "lemma": "dann",
+   "pos": "adv",
+   "gloss": "then",
+   "cefr": "A1",
+   "freqRank": 487
+  },
+  {
+   "lemma": "danach",
+   "pos": "adv",
+   "gloss": "afterwards",
+   "cefr": "A2",
+   "freqRank": 488
+  },
+  {
+   "lemma": "vorher",
+   "pos": "adv",
+   "gloss": "beforehand",
+   "cefr": "A2",
+   "freqRank": 489
+  },
+  {
+   "lemma": "zuerst",
+   "pos": "adv",
+   "gloss": "first",
+   "cefr": "A1",
+   "freqRank": 490
+  },
+  {
+   "lemma": "endlich",
+   "pos": "adv",
+   "gloss": "finally",
+   "cefr": "A2",
+   "freqRank": 491
+  },
+  {
+   "lemma": "schließlich",
+   "pos": "adv",
+   "gloss": "finally, after all",
+   "cefr": "B1",
+   "freqRank": 492
+  },
+  {
+   "lemma": "plötzlich",
+   "pos": "adv",
+   "gloss": "suddenly",
+   "cefr": "A2",
+   "freqRank": 493
+  },
+  {
+   "lemma": "sofort",
+   "pos": "adv",
+   "gloss": "immediately",
+   "cefr": "A2",
+   "freqRank": 494
+  },
+  {
+   "lemma": "gerade",
+   "pos": "adv",
+   "gloss": "just, right now",
+   "cefr": "A1",
+   "freqRank": 495
+  },
+  {
+   "lemma": "längst",
+   "pos": "adv",
+   "gloss": "long since",
+   "cefr": "B1",
+   "freqRank": 496
+  },
+  {
+   "lemma": "inzwischen",
+   "pos": "adv",
+   "gloss": "meanwhile, by now",
+   "cefr": "B1",
+   "freqRank": 497
+  },
+  {
+   "lemma": "bereits",
+   "pos": "adv",
+   "gloss": "already",
+   "cefr": "B1",
+   "freqRank": 498
+  },
+  {
+   "lemma": "kaum",
+   "pos": "adv",
+   "gloss": "hardly",
+   "cefr": "B1",
+   "freqRank": 499
+  },
+  {
+   "lemma": "fast",
+   "pos": "adv",
+   "gloss": "almost",
+   "cefr": "A1",
+   "freqRank": 500
+  },
+  {
+   "lemma": "sehr",
+   "pos": "adv",
+   "gloss": "very",
+   "cefr": "A1",
+   "freqRank": 501
+  },
+  {
+   "lemma": "ziemlich",
+   "pos": "adv",
+   "gloss": "fairly",
+   "cefr": "A2",
+   "freqRank": 502
+  },
+  {
+   "lemma": "besonders",
+   "pos": "adv",
+   "gloss": "especially",
+   "cefr": "A2",
+   "freqRank": 503
+  },
+  {
+   "lemma": "wirklich",
+   "pos": "adv",
+   "gloss": "really",
+   "cefr": "A1",
+   "freqRank": 504
+  },
+  {
+   "lemma": "tatsächlich",
+   "pos": "adv",
+   "gloss": "actually, in fact",
+   "cefr": "B1",
+   "freqRank": 505
+  },
+  {
+   "lemma": "natürlich",
+   "pos": "adv",
+   "gloss": "of course",
+   "cefr": "A1",
+   "freqRank": 506
+  },
+  {
+   "lemma": "vielleicht",
+   "pos": "adv",
+   "gloss": "maybe",
+   "cefr": "A1",
+   "freqRank": 507
+  },
+  {
+   "lemma": "wahrscheinlich",
+   "pos": "adv",
+   "gloss": "probably",
+   "cefr": "B1",
+   "freqRank": 508
+  },
+  {
+   "lemma": "womöglich",
+   "pos": "adv",
+   "gloss": "possibly",
+   "cefr": "B2",
+   "freqRank": 509
+  },
+  {
+   "lemma": "hier",
+   "pos": "adv",
+   "gloss": "here",
+   "cefr": "A1",
+   "freqRank": 510
+  },
+  {
+   "lemma": "dort",
+   "pos": "adv",
+   "gloss": "there",
+   "cefr": "A1",
+   "freqRank": 511
+  },
+  {
+   "lemma": "da",
+   "pos": "adv",
+   "gloss": "there",
+   "cefr": "A1",
+   "freqRank": 512
+  },
+  {
+   "lemma": "überall",
+   "pos": "adv",
+   "gloss": "everywhere",
+   "cefr": "A2",
+   "freqRank": 513
+  },
+  {
+   "lemma": "nirgends",
+   "pos": "adv",
+   "gloss": "nowhere",
+   "cefr": "B1",
+   "freqRank": 514
+  },
+  {
+   "lemma": "oben",
+   "pos": "adv",
+   "gloss": "above",
+   "cefr": "A2",
+   "freqRank": 515
+  },
+  {
+   "lemma": "unten",
+   "pos": "adv",
+   "gloss": "below",
+   "cefr": "A2",
+   "freqRank": 516
+  },
+  {
+   "lemma": "draußen",
+   "pos": "adv",
+   "gloss": "outside",
+   "cefr": "A2",
+   "freqRank": 517
+  },
+  {
+   "lemma": "drinnen",
+   "pos": "adv",
+   "gloss": "inside",
+   "cefr": "A2",
+   "freqRank": 518
+  },
+  {
+   "lemma": "zusammen",
+   "pos": "adv",
+   "gloss": "together",
+   "cefr": "A1",
+   "freqRank": 519
+  },
+  {
+   "lemma": "allein",
+   "pos": "adv",
+   "gloss": "alone",
+   "cefr": "A1",
+   "freqRank": 520
+  },
+  {
+   "lemma": "wieder",
+   "pos": "adv",
+   "gloss": "again",
+   "cefr": "A1",
+   "freqRank": 521
+  },
+  {
+   "lemma": "weiter",
+   "pos": "adv",
+   "gloss": "further",
+   "cefr": "A1",
+   "freqRank": 522
+  },
+  {
+   "lemma": "zurück",
+   "pos": "adv",
+   "gloss": "back",
+   "cefr": "A1",
+   "freqRank": 523
+  },
+  {
+   "lemma": "trotzdem",
+   "pos": "adv",
+   "gloss": "nevertheless",
+   "cefr": "A2",
+   "freqRank": 524
+  },
+  {
+   "lemma": "deshalb",
+   "pos": "adv",
+   "gloss": "therefore",
+   "cefr": "A2",
+   "freqRank": 525
+  },
+  {
+   "lemma": "außerdem",
+   "pos": "adv",
+   "gloss": "besides",
+   "cefr": "B1",
+   "freqRank": 526
+  },
+  {
+   "lemma": "allerdings",
+   "pos": "adv",
+   "gloss": "however",
+   "cefr": "B1",
+   "freqRank": 527
+  },
+  {
+   "lemma": "zwar",
+   "pos": "adv",
+   "gloss": "admittedly",
+   "cefr": "B1",
+   "freqRank": 528
+  },
+  {
+   "lemma": "eigentlich",
+   "pos": "adv",
+   "gloss": "actually",
+   "cefr": "A2",
+   "freqRank": 529
+  },
+  {
+   "lemma": "genug",
+   "pos": "adv",
+   "gloss": "enough",
+   "cefr": "A1",
+   "freqRank": 530
+  },
+  {
+   "lemma": "mehr",
+   "pos": "adv",
+   "gloss": "more",
+   "cefr": "A1",
+   "freqRank": 531
+  },
+  {
+   "lemma": "weniger",
+   "pos": "adv",
+   "gloss": "less",
+   "cefr": "A1",
+   "freqRank": 532
+  },
+  {
+   "lemma": "zu",
+   "pos": "adv",
+   "gloss": "too",
+   "cefr": "A1",
+   "freqRank": 533
+  },
+  {
+   "lemma": "sogar",
+   "pos": "adv",
+   "gloss": "even",
+   "cefr": "A2",
+   "freqRank": 534
+  },
+  {
+   "lemma": "nur",
+   "pos": "adv",
+   "gloss": "only",
+   "cefr": "A1",
+   "freqRank": 535
+  },
+  {
+   "lemma": "etwa",
+   "pos": "adv",
+   "gloss": "approximately",
+   "cefr": "A2",
+   "freqRank": 536
+  },
+  {
+   "lemma": "ungefähr",
+   "pos": "adv",
+   "gloss": "roughly",
+   "cefr": "A2",
+   "freqRank": 537
+  },
+  {
+   "lemma": "mindestens",
+   "pos": "adv",
+   "gloss": "at least",
+   "cefr": "B1",
+   "freqRank": 538
+  },
+  {
+   "lemma": "höchstens",
+   "pos": "adv",
+   "gloss": "at most",
+   "cefr": "B1",
+   "freqRank": 539
+  },
+  {
+   "lemma": "in",
+   "pos": "prep",
+   "gloss": "in",
+   "cefr": "A1",
+   "freqRank": 540
+  },
+  {
+   "lemma": "auf",
+   "pos": "prep",
+   "gloss": "on",
+   "cefr": "A1",
+   "freqRank": 541
+  },
+  {
+   "lemma": "an",
+   "pos": "prep",
+   "gloss": "at, on",
+   "cefr": "A1",
+   "freqRank": 542
+  },
+  {
+   "lemma": "über",
+   "pos": "prep",
+   "gloss": "over, about",
+   "cefr": "A1",
+   "freqRank": 543
+  },
+  {
+   "lemma": "unter",
+   "pos": "prep",
+   "gloss": "under",
+   "cefr": "A1",
+   "freqRank": 544
+  },
+  {
+   "lemma": "vor",
+   "pos": "prep",
+   "gloss": "before, in front of",
+   "cefr": "A1",
+   "freqRank": 545
+  },
+  {
+   "lemma": "nach",
+   "pos": "prep",
+   "gloss": "after, to",
+   "cefr": "A1",
+   "freqRank": 546
+  },
+  {
+   "lemma": "bei",
+   "pos": "prep",
+   "gloss": "at, near",
+   "cefr": "A1",
+   "freqRank": 547
+  },
+  {
+   "lemma": "mit",
+   "pos": "prep",
+   "gloss": "with",
+   "cefr": "A1",
+   "freqRank": 548
+  },
+  {
+   "lemma": "ohne",
+   "pos": "prep",
+   "gloss": "without",
+   "cefr": "A1",
+   "freqRank": 549
+  },
+  {
+   "lemma": "für",
+   "pos": "prep",
+   "gloss": "for",
+   "cefr": "A1",
+   "freqRank": 550
+  },
+  {
+   "lemma": "gegen",
+   "pos": "prep",
+   "gloss": "against",
+   "cefr": "A1",
+   "freqRank": 551
+  },
+  {
+   "lemma": "um",
+   "pos": "prep",
+   "gloss": "around, at",
+   "cefr": "A1",
+   "freqRank": 552
+  },
+  {
+   "lemma": "durch",
+   "pos": "prep",
+   "gloss": "through",
+   "cefr": "A1",
+   "freqRank": 553
+  },
+  {
+   "lemma": "von",
+   "pos": "prep",
+   "gloss": "from, of",
+   "cefr": "A1",
+   "freqRank": 554
+  },
+  {
+   "lemma": "aus",
+   "pos": "prep",
+   "gloss": "out of, from",
+   "cefr": "A1",
+   "freqRank": 555
+  },
+  {
+   "lemma": "seit",
+   "pos": "prep",
+   "gloss": "since, for",
+   "cefr": "A1",
+   "freqRank": 556
+  },
+  {
+   "lemma": "bis",
+   "pos": "prep",
+   "gloss": "until",
+   "cefr": "A1",
+   "freqRank": 557
+  },
+  {
+   "lemma": "zwischen",
+   "pos": "prep",
+   "gloss": "between",
+   "cefr": "A1",
+   "freqRank": 558
+  },
+  {
+   "lemma": "neben",
+   "pos": "prep",
+   "gloss": "next to",
+   "cefr": "A1",
+   "freqRank": 559
+  },
+  {
+   "lemma": "hinter",
+   "pos": "prep",
+   "gloss": "behind",
+   "cefr": "A1",
+   "freqRank": 560
+  },
+  {
+   "lemma": "statt",
+   "pos": "prep",
+   "gloss": "instead of",
+   "cefr": "B1",
+   "freqRank": 561
+  },
+  {
+   "lemma": "trotz",
+   "pos": "prep",
+   "gloss": "despite",
+   "cefr": "B1",
+   "freqRank": 562
+  },
+  {
+   "lemma": "wegen",
+   "pos": "prep",
+   "gloss": "because of",
+   "cefr": "B1",
+   "freqRank": 563
+  },
+  {
+   "lemma": "während",
+   "pos": "prep",
+   "gloss": "during, while",
+   "cefr": "B1",
+   "freqRank": 564
+  },
+  {
+   "lemma": "innerhalb",
+   "pos": "prep",
+   "gloss": "within",
+   "cefr": "B2",
+   "freqRank": 565
+  },
+  {
+   "lemma": "und",
+   "pos": "conj",
+   "gloss": "and",
+   "cefr": "A1",
+   "freqRank": 566
+  },
+  {
+   "lemma": "oder",
+   "pos": "conj",
+   "gloss": "or",
+   "cefr": "A1",
+   "freqRank": 567
+  },
+  {
+   "lemma": "aber",
+   "pos": "conj",
+   "gloss": "but",
+   "cefr": "A1",
+   "freqRank": 568
+  },
+  {
+   "lemma": "denn",
+   "pos": "conj",
+   "gloss": "because",
+   "cefr": "A1",
+   "freqRank": 569
+  },
+  {
+   "lemma": "sondern",
+   "pos": "conj",
+   "gloss": "but rather",
+   "cefr": "A2",
+   "freqRank": 570
+  },
+  {
+   "lemma": "weil",
+   "pos": "conj",
+   "gloss": "because",
+   "cefr": "A1",
+   "freqRank": 571
+  },
+  {
+   "lemma": "dass",
+   "pos": "conj",
+   "gloss": "that",
+   "cefr": "A1",
+   "freqRank": 572
+  },
+  {
+   "lemma": "wenn",
+   "pos": "conj",
+   "gloss": "if, when",
+   "cefr": "A1",
+   "freqRank": 573
+  },
+  {
+   "lemma": "als",
+   "pos": "conj",
+   "gloss": "when, than, as",
+   "cefr": "A1",
+   "freqRank": 574
+  },
+  {
+   "lemma": "ob",
+   "pos": "conj",
+   "gloss": "whether",
+   "cefr": "A2",
+   "freqRank": 575
+  },
+  {
+   "lemma": "obwohl",
+   "pos": "conj",
+   "gloss": "although",
+   "cefr": "B1",
+   "freqRank": 576
+  },
+  {
+   "lemma": "damit",
+   "pos": "conj",
+   "gloss": "so that",
+   "cefr": "B1",
+   "freqRank": 577
+  },
+  {
+   "lemma": "sobald",
+   "pos": "conj",
+   "gloss": "as soon as",
+   "cefr": "B1",
+   "freqRank": 578
+  },
+  {
+   "lemma": "solange",
+   "pos": "conj",
+   "gloss": "as long as",
+   "cefr": "B1",
+   "freqRank": 579
+  },
+  {
+   "lemma": "bevor",
+   "pos": "conj",
+   "gloss": "before",
+   "cefr": "A2",
+   "freqRank": 580
+  },
+  {
+   "lemma": "nachdem",
+   "pos": "conj",
+   "gloss": "after",
+   "cefr": "B1",
+   "freqRank": 581
+  },
+  {
+   "lemma": "falls",
+   "pos": "conj",
+   "gloss": "in case",
+   "cefr": "B1",
+   "freqRank": 582
+  },
+  {
+   "lemma": "null",
+   "pos": "num",
+   "gloss": "zero",
+   "cefr": "A1",
+   "freqRank": 583
+  },
+  {
+   "lemma": "eins",
+   "pos": "num",
+   "gloss": "one",
+   "cefr": "A1",
+   "freqRank": 584
+  },
+  {
+   "lemma": "zwei",
+   "pos": "num",
+   "gloss": "two",
+   "cefr": "A1",
+   "freqRank": 585
+  },
+  {
+   "lemma": "drei",
+   "pos": "num",
+   "gloss": "three",
+   "cefr": "A1",
+   "freqRank": 586
+  },
+  {
+   "lemma": "vier",
+   "pos": "num",
+   "gloss": "four",
+   "cefr": "A1",
+   "freqRank": 587
+  },
+  {
+   "lemma": "fünf",
+   "pos": "num",
+   "gloss": "five",
+   "cefr": "A1",
+   "freqRank": 588
+  },
+  {
+   "lemma": "sechs",
+   "pos": "num",
+   "gloss": "six",
+   "cefr": "A1",
+   "freqRank": 589
+  },
+  {
+   "lemma": "sieben",
+   "pos": "num",
+   "gloss": "seven",
+   "cefr": "A1",
+   "freqRank": 590
+  },
+  {
+   "lemma": "acht",
+   "pos": "num",
+   "gloss": "eight",
+   "cefr": "A1",
+   "freqRank": 591
+  },
+  {
+   "lemma": "neun",
+   "pos": "num",
+   "gloss": "nine",
+   "cefr": "A1",
+   "freqRank": 592
+  },
+  {
+   "lemma": "zehn",
+   "pos": "num",
+   "gloss": "ten",
+   "cefr": "A1",
+   "freqRank": 593
+  },
+  {
+   "lemma": "elf",
+   "pos": "num",
+   "gloss": "eleven",
+   "cefr": "A1",
+   "freqRank": 594
+  },
+  {
+   "lemma": "zwölf",
+   "pos": "num",
+   "gloss": "twelve",
+   "cefr": "A1",
+   "freqRank": 595
+  },
+  {
+   "lemma": "zwanzig",
+   "pos": "num",
+   "gloss": "twenty",
+   "cefr": "A1",
+   "freqRank": 596
+  },
+  {
+   "lemma": "dreißig",
+   "pos": "num",
+   "gloss": "thirty",
+   "cefr": "A1",
+   "freqRank": 597
+  },
+  {
+   "lemma": "vierzig",
+   "pos": "num",
+   "gloss": "forty",
+   "cefr": "A1",
+   "freqRank": 598
+  },
+  {
+   "lemma": "fünfzig",
+   "pos": "num",
+   "gloss": "fifty",
+   "cefr": "A1",
+   "freqRank": 599
+  },
+  {
+   "lemma": "hundert",
+   "pos": "num",
+   "gloss": "hundred",
+   "cefr": "A1",
+   "freqRank": 600
+  },
+  {
+   "lemma": "tausend",
+   "pos": "num",
+   "gloss": "thousand",
+   "cefr": "A1",
+   "freqRank": 601
+  },
+  {
+   "lemma": "erst",
+   "pos": "adv",
+   "gloss": "only, not until",
+   "cefr": "A2",
+   "freqRank": 602
+  },
+  {
+   "lemma": "ja",
+   "pos": "particle",
+   "gloss": "yes",
+   "cefr": "A1",
+   "freqRank": 603
+  },
+  {
+   "lemma": "nein",
+   "pos": "particle",
+   "gloss": "no",
+   "cefr": "A1",
+   "freqRank": 604
+  },
+  {
+   "lemma": "doch",
+   "pos": "particle",
+   "gloss": "but, yes (contradicting)",
+   "cefr": "A2",
+   "freqRank": 605
+  },
+  {
+   "lemma": "mal",
+   "pos": "particle",
+   "gloss": "once, just",
+   "cefr": "A1",
+   "freqRank": 606
+  },
+  {
+   "lemma": "halt",
+   "pos": "particle",
+   "gloss": "just (particle)",
+   "cefr": "B2",
+   "freqRank": 607
+  },
+  {
+   "lemma": "eben",
+   "pos": "particle",
+   "gloss": "just, exactly",
+   "cefr": "B1",
+   "freqRank": 608
+  },
+  {
+   "lemma": "jen",
+   "pos": "det",
+   "gloss": "that (one)",
+   "cefr": "B1",
+   "freqRank": 609
+  },
+  {
+   "lemma": "beide",
+   "pos": "det",
+   "gloss": "both",
+   "cefr": "A2",
+   "freqRank": 610
+  },
+  {
+   "lemma": "nächst",
+   "pos": "adj",
+   "gloss": "next, nearest",
+   "cefr": "A1",
+   "freqRank": 611
+  },
+  {
+   "lemma": "meist",
+   "pos": "adj",
+   "gloss": "most",
+   "cefr": "A2",
+   "freqRank": 612
+  },
+  {
+   "lemma": "gern",
+   "pos": "adv",
+   "gloss": "gladly",
+   "cefr": "A1",
+   "freqRank": 613
+  },
+  {
+   "lemma": "los",
+   "pos": "adv",
+   "gloss": "off, going",
+   "cefr": "A2",
+   "freqRank": 614
+  },
+  {
+   "lemma": "her",
+   "pos": "adv",
+   "gloss": "here (towards)",
+   "cefr": "A2",
+   "freqRank": 615
+  },
+  {
+   "lemma": "hin",
+   "pos": "adv",
+   "gloss": "there (away)",
+   "cefr": "A2",
+   "freqRank": 616
+  },
+  {
+   "lemma": "raus",
+   "pos": "adv",
+   "gloss": "out",
+   "cefr": "A2",
+   "freqRank": 617
+  },
+  {
+   "lemma": "rein",
+   "pos": "adv",
+   "gloss": "in",
+   "cefr": "A2",
+   "freqRank": 618
+  },
+  {
+   "lemma": "weg",
+   "pos": "adv",
+   "gloss": "away",
+   "cefr": "A1",
+   "freqRank": 619
+  },
+  {
+   "lemma": "dabei",
+   "pos": "adv",
+   "gloss": "in doing so, along",
+   "cefr": "A2",
+   "freqRank": 620
+  },
+  {
+   "lemma": "darauf",
+   "pos": "adv",
+   "gloss": "on it, after that",
+   "cefr": "B1",
+   "freqRank": 621
+  },
+  {
+   "lemma": "darin",
+   "pos": "adv",
+   "gloss": "in it",
+   "cefr": "B1",
+   "freqRank": 622
+  },
+  {
+   "lemma": "darüber",
+   "pos": "adv",
+   "gloss": "about it, above it",
+   "cefr": "B1",
+   "freqRank": 623
+  },
+  {
+   "lemma": "darunter",
+   "pos": "adv",
+   "gloss": "under it, among them",
+   "cefr": "B1",
+   "freqRank": 624
+  },
+  {
+   "lemma": "dazu",
+   "pos": "adv",
+   "gloss": "in addition, for that",
+   "cefr": "B1",
+   "freqRank": 625
+  },
+  {
+   "lemma": "dagegen",
+   "pos": "adv",
+   "gloss": "against it, by contrast",
+   "cefr": "B1",
+   "freqRank": 626
+  },
+  {
+   "lemma": "davon",
+   "pos": "adv",
+   "gloss": "of it, from it",
+   "cefr": "B1",
+   "freqRank": 627
+  },
+  {
+   "lemma": "dafür",
+   "pos": "adv",
+   "gloss": "for it, in return",
+   "cefr": "B1",
+   "freqRank": 628
+  },
+  {
+   "lemma": "deswegen",
+   "pos": "adv",
+   "gloss": "for that reason",
+   "cefr": "B1",
+   "freqRank": 629
+  },
+  {
+   "lemma": "warum",
+   "pos": "adv",
+   "gloss": "why",
+   "cefr": "A1",
+   "freqRank": 630
+  },
+  {
+   "lemma": "wo",
+   "pos": "adv",
+   "gloss": "where",
+   "cefr": "A1",
+   "freqRank": 631
+  },
+  {
+   "lemma": "wie",
+   "pos": "adv",
+   "gloss": "how, as",
+   "cefr": "A1",
+   "freqRank": 632
+  },
+  {
+   "lemma": "wann",
+   "pos": "adv",
+   "gloss": "when",
+   "cefr": "A1",
+   "freqRank": 633
+  },
+  {
+   "lemma": "wohin",
+   "pos": "adv",
+   "gloss": "where to",
+   "cefr": "A2",
+   "freqRank": 634
+  },
+  {
+   "lemma": "woher",
+   "pos": "adv",
+   "gloss": "where from",
+   "cefr": "A2",
+   "freqRank": 635
+  },
+  {
+   "lemma": "ebenfalls",
+   "pos": "adv",
+   "gloss": "likewise",
+   "cefr": "B1",
+   "freqRank": 636
+  },
+  {
+   "lemma": "zugleich",
+   "pos": "adv",
+   "gloss": "at the same time",
+   "cefr": "B2",
+   "freqRank": 637
+  },
+  {
+   "lemma": "insofern",
+   "pos": "adv",
+   "gloss": "in that respect",
+   "cefr": "B2",
+   "freqRank": 638
+  },
+  {
+   "lemma": "zunächst",
+   "pos": "adv",
+   "gloss": "at first",
+   "cefr": "B1",
+   "freqRank": 639
+  },
+  {
+   "lemma": "umgekehrt",
+   "pos": "adv",
+   "gloss": "conversely",
+   "cefr": "B2",
+   "freqRank": 640
+  },
+  {
+   "lemma": "offenbar",
+   "pos": "adv",
+   "gloss": "apparently",
+   "cefr": "B2",
+   "freqRank": 641
+  },
+  {
+   "lemma": "angeblich",
+   "pos": "adv",
+   "gloss": "supposedly",
+   "cefr": "B2",
+   "freqRank": 642
+  },
+  {
+   "lemma": "gemeinsam",
+   "pos": "adj",
+   "gloss": "common, joint",
+   "cefr": "B1",
+   "freqRank": 643
+  },
+  {
+   "lemma": "einzeln",
+   "pos": "adj",
+   "gloss": "individual",
+   "cefr": "B1",
+   "freqRank": 644
+  },
+  {
+   "lemma": "einzig",
+   "pos": "adj",
+   "gloss": "only, single",
+   "cefr": "B1",
+   "freqRank": 645
+  },
+  {
+   "lemma": "gesamt",
+   "pos": "adj",
+   "gloss": "entire",
+   "cefr": "B2",
+   "freqRank": 646
+  },
+  {
+   "lemma": "ehemalig",
+   "pos": "adj",
+   "gloss": "former",
+   "cefr": "B2",
+   "freqRank": 647
+  },
+  {
+   "lemma": "jeweils",
+   "pos": "adv",
+   "gloss": "in each case",
+   "cefr": "B2",
+   "freqRank": 648
+  },
+  {
+   "lemma": "Ausnahme",
+   "pos": "noun",
+   "gloss": "exception",
+   "cefr": "B1",
+   "freqRank": 649,
+   "gender": "f"
+  },
+  {
+   "lemma": "Rolle",
+   "pos": "noun",
+   "gloss": "role",
+   "cefr": "B1",
+   "freqRank": 650,
+   "gender": "f"
+  },
+  {
+   "lemma": "Bild",
+   "pos": "noun",
+   "gloss": "picture",
+   "cefr": "A1",
+   "freqRank": 651,
+   "gender": "n"
+  },
+  {
+   "lemma": "Zustand",
+   "pos": "noun",
+   "gloss": "condition, state",
+   "cefr": "B2",
+   "freqRank": 652,
+   "gender": "m"
+  },
+  {
+   "lemma": "Vorstellung",
+   "pos": "noun",
+   "gloss": "idea, performance",
+   "cefr": "B1",
+   "freqRank": 653,
+   "gender": "f"
+  },
+  {
+   "lemma": "Erlebnis",
+   "pos": "noun",
+   "gloss": "experience",
+   "cefr": "B2",
+   "freqRank": 654,
+   "gender": "n"
+  },
+  {
+   "lemma": "Vorgang",
+   "pos": "noun",
+   "gloss": "process",
+   "cefr": "B2",
+   "freqRank": 655,
+   "gender": "m"
+  },
+  {
+   "lemma": "Auswahl",
+   "pos": "noun",
+   "gloss": "selection",
+   "cefr": "B2",
+   "freqRank": 656,
+   "gender": "f"
+  },
+  {
+   "lemma": "Wirkung",
+   "pos": "noun",
+   "gloss": "effect",
+   "cefr": "B2",
+   "freqRank": 657,
+   "gender": "f"
+  },
+  {
+   "lemma": "Zusammenhang",
+   "pos": "noun",
+   "gloss": "connection, context",
+   "cefr": "B2",
+   "freqRank": 658,
+   "gender": "m"
+  },
+  {
+   "lemma": "Grundlage",
+   "pos": "noun",
+   "gloss": "basis",
+   "cefr": "B2",
+   "freqRank": 659,
+   "gender": "f"
+  },
+  {
+   "lemma": "Konsequenz",
+   "pos": "noun",
+   "gloss": "consequence",
+   "cefr": "B2",
+   "freqRank": 660,
+   "gender": "f"
+  },
+  {
+   "lemma": "Rat",
+   "pos": "noun",
+   "gloss": "advice",
+   "cefr": "A2",
+   "freqRank": 661,
+   "gender": "m"
+  },
+  {
+   "lemma": "Pause",
+   "pos": "noun",
+   "gloss": "break",
+   "cefr": "A1",
+   "freqRank": 662,
+   "gender": "f"
+  },
+  {
+   "lemma": "Körper",
+   "pos": "noun",
+   "gloss": "body",
+   "cefr": "A2",
+   "freqRank": 663,
+   "gender": "m"
+  },
+  {
+   "lemma": "Zelle",
+   "pos": "noun",
+   "gloss": "cell",
+   "cefr": "B2",
+   "freqRank": 664,
+   "gender": "f"
+  },
+  {
+   "lemma": "Information",
+   "pos": "noun",
+   "gloss": "information",
+   "cefr": "A2",
+   "freqRank": 665,
+   "gender": "f"
+  },
+  {
+   "lemma": "Emotion",
+   "pos": "noun",
+   "gloss": "emotion",
+   "cefr": "B2",
+   "freqRank": 666,
+   "gender": "f"
+  },
+  {
+   "lemma": "Ton",
+   "pos": "noun",
+   "gloss": "sound, tone",
+   "cefr": "B1",
+   "freqRank": 667,
+   "gender": "m"
+  },
+  {
+   "lemma": "Rhythmus",
+   "pos": "noun",
+   "gloss": "rhythm",
+   "cefr": "B2",
+   "freqRank": 668,
+   "gender": "m"
+  },
+  {
+   "lemma": "Sekunde",
+   "pos": "noun",
+   "gloss": "second",
+   "cefr": "A2",
+   "freqRank": 669,
+   "gender": "f"
+  },
+  {
+   "lemma": "Bruchteil",
+   "pos": "noun",
+   "gloss": "fraction",
+   "cefr": "B2",
+   "freqRank": 670,
+   "gender": "m"
+  },
+  {
+   "lemma": "Wiederholung",
+   "pos": "noun",
+   "gloss": "repetition",
+   "cefr": "B1",
+   "freqRank": 671,
+   "gender": "f"
+  },
+  {
+   "lemma": "Teilnehmer",
+   "pos": "noun",
+   "gloss": "participant",
+   "cefr": "B2",
+   "freqRank": 672,
+   "gender": "m"
+  },
+  {
+   "lemma": "Befund",
+   "pos": "noun",
+   "gloss": "finding",
+   "cefr": "B2",
+   "freqRank": 673,
+   "gender": "m"
+  },
+  {
+   "lemma": "Beteiligung",
+   "pos": "noun",
+   "gloss": "participation",
+   "cefr": "B2",
+   "freqRank": 674,
+   "gender": "f"
+  },
+  {
+   "lemma": "Unterbrechung",
+   "pos": "noun",
+   "gloss": "interruption",
+   "cefr": "B2",
+   "freqRank": 675,
+   "gender": "f"
+  },
+  {
+   "lemma": "letzt",
+   "pos": "adj",
+   "gloss": "last",
+   "cefr": "A1",
+   "freqRank": 676
+  },
+  {
+   "lemma": "deutsch",
+   "pos": "adj",
+   "gloss": "German",
+   "cefr": "A1",
+   "freqRank": 677
+  },
+  {
+   "lemma": "Deutsche",
+   "pos": "noun",
+   "gloss": "German (person)",
+   "cefr": "A2",
+   "freqRank": 678,
+   "gender": "m"
+  },
+  {
+   "lemma": "Deutschland",
+   "pos": "noun",
+   "gloss": "Germany",
+   "cefr": "A1",
+   "freqRank": 679,
+   "gender": "n"
+  },
+  {
+   "lemma": "anders",
+   "pos": "adv",
+   "gloss": "differently",
+   "cefr": "A2",
+   "freqRank": 680
+  },
+  {
+   "lemma": "sonst",
+   "pos": "adv",
+   "gloss": "otherwise",
+   "cefr": "A2",
+   "freqRank": 681
+  },
+  {
+   "lemma": "also",
+   "pos": "adv",
+   "gloss": "so, therefore",
+   "cefr": "A1",
+   "freqRank": 682
+  },
+  {
+   "lemma": "paar",
+   "pos": "det",
+   "gloss": "a few",
+   "cefr": "A1",
+   "freqRank": 683
+  },
+  {
+   "lemma": "einmal",
+   "pos": "adv",
+   "gloss": "once",
+   "cefr": "A1",
+   "freqRank": 684
+  },
+  {
+   "lemma": "zweimal",
+   "pos": "adv",
+   "gloss": "twice",
+   "cefr": "A2",
+   "freqRank": 685
+  },
+  {
+   "lemma": "allem",
+   "pos": "pron",
+   "gloss": "all (dative)",
+   "cefr": "A2",
+   "freqRank": 686
+  },
+  {
+   "lemma": "völlig",
+   "pos": "adv",
+   "gloss": "completely",
+   "cefr": "B1",
+   "freqRank": 687
+  },
+  {
+   "lemma": "teilweise",
+   "pos": "adv",
+   "gloss": "partly",
+   "cefr": "B2",
+   "freqRank": 688
+  },
+  {
+   "lemma": "weitgehend",
+   "pos": "adv",
+   "gloss": "largely",
+   "cefr": "B2",
+   "freqRank": 689
+  },
+  {
+   "lemma": "jederzeit",
+   "pos": "adv",
+   "gloss": "at any time",
+   "cefr": "B2",
+   "freqRank": 690
+  },
+  {
+   "lemma": "auswendig",
+   "pos": "adv",
+   "gloss": "by heart",
+   "cefr": "B2",
+   "freqRank": 691
+  },
+  {
+   "lemma": "hinten",
+   "pos": "adv",
+   "gloss": "at the back",
+   "cefr": "A2",
+   "freqRank": 692
+  },
+  {
+   "lemma": "vorn",
+   "pos": "adv",
+   "gloss": "at the front",
+   "cefr": "A2",
+   "freqRank": 693
+  },
+  {
+   "lemma": "nun",
+   "pos": "adv",
+   "gloss": "now",
+   "cefr": "A2",
+   "freqRank": 694
+  },
+  {
+   "lemma": "endgültig",
+   "pos": "adj",
+   "gloss": "final",
+   "cefr": "B2",
+   "freqRank": 695
+  },
+  {
+   "lemma": "gewaltig",
+   "pos": "adj",
+   "gloss": "enormous",
+   "cefr": "B2",
+   "freqRank": 696
+  },
+  {
+   "lemma": "winzig",
+   "pos": "adj",
+   "gloss": "tiny",
+   "cefr": "B2",
+   "freqRank": 697
+  },
+  {
+   "lemma": "schmal",
+   "pos": "adj",
+   "gloss": "narrow",
+   "cefr": "B1",
+   "freqRank": 698
+  },
+  {
+   "lemma": "frisch",
+   "pos": "adj",
+   "gloss": "fresh",
+   "cefr": "A1",
+   "freqRank": 699
+  },
+  {
+   "lemma": "komplett",
+   "pos": "adj",
+   "gloss": "complete",
+   "cefr": "B1",
+   "freqRank": 700
+  },
+  {
+   "lemma": "allgemein",
+   "pos": "adj",
+   "gloss": "general",
+   "cefr": "B1",
+   "freqRank": 701
+  },
+  {
+   "lemma": "regional",
+   "pos": "adj",
+   "gloss": "regional",
+   "cefr": "B2",
+   "freqRank": 702
+  },
+  {
+   "lemma": "weiblich",
+   "pos": "adj",
+   "gloss": "feminine, female",
+   "cefr": "B1",
+   "freqRank": 703
+  },
+  {
+   "lemma": "männlich",
+   "pos": "adj",
+   "gloss": "masculine, male",
+   "cefr": "B1",
+   "freqRank": 704
+  },
+  {
+   "lemma": "zusätzlich",
+   "pos": "adj",
+   "gloss": "additional",
+   "cefr": "B1",
+   "freqRank": 705
+  },
+  {
+   "lemma": "praktisch",
+   "pos": "adj",
+   "gloss": "practical",
+   "cefr": "A2",
+   "freqRank": 706
+  },
+  {
+   "lemma": "rechtlich",
+   "pos": "adj",
+   "gloss": "legal",
+   "cefr": "B2",
+   "freqRank": 707
+  },
+  {
+   "lemma": "auffällig",
+   "pos": "adj",
+   "gloss": "striking",
+   "cefr": "B2",
+   "freqRank": 708
+  },
+  {
+   "lemma": "ungleich",
+   "pos": "adj",
+   "gloss": "unequal",
+   "cefr": "B2",
+   "freqRank": 709
+  },
+  {
+   "lemma": "hörbar",
+   "pos": "adj",
+   "gloss": "audible",
+   "cefr": "B2",
+   "freqRank": 710
+  },
+  {
+   "lemma": "Element",
+   "pos": "noun",
+   "gloss": "element",
+   "cefr": "B1",
+   "freqRank": 711,
+   "gender": "n"
+  },
+  {
+   "lemma": "Prinzip",
+   "pos": "noun",
+   "gloss": "principle",
+   "cefr": "B2",
+   "freqRank": 712,
+   "gender": "n"
+  },
+  {
+   "lemma": "Beweis",
+   "pos": "noun",
+   "gloss": "proof",
+   "cefr": "B2",
+   "freqRank": 713,
+   "gender": "m"
+  },
+  {
+   "lemma": "Witz",
+   "pos": "noun",
+   "gloss": "joke",
+   "cefr": "A2",
+   "freqRank": 714,
+   "gender": "m"
+  },
+  {
+   "lemma": "Karte",
+   "pos": "noun",
+   "gloss": "map, card",
+   "cefr": "A1",
+   "freqRank": 715,
+   "gender": "f"
+  },
+  {
+   "lemma": "Post",
+   "pos": "noun",
+   "gloss": "post, mail",
+   "cefr": "A1",
+   "freqRank": 716,
+   "gender": "f"
+  },
+  {
+   "lemma": "Drittel",
+   "pos": "noun",
+   "gloss": "third",
+   "cefr": "A2",
+   "freqRank": 717,
+   "gender": "n"
+  },
+  {
+   "lemma": "Grundstück",
+   "pos": "noun",
+   "gloss": "plot of land",
+   "cefr": "B2",
+   "freqRank": 718,
+   "gender": "n"
+  },
+  {
+   "lemma": "Hecke",
+   "pos": "noun",
+   "gloss": "hedge",
+   "cefr": "B2",
+   "freqRank": 719,
+   "gender": "f"
+  },
+  {
+   "lemma": "Arzt",
+   "pos": "noun",
+   "gloss": "doctor",
+   "cefr": "A1",
+   "freqRank": 720,
+   "gender": "m"
+  },
+  {
+   "lemma": "Bewegung",
+   "pos": "noun",
+   "gloss": "movement, exercise",
+   "cefr": "B1",
+   "freqRank": 721,
+   "gender": "f"
+  },
+  {
+   "lemma": "Generation",
+   "pos": "noun",
+   "gloss": "generation",
+   "cefr": "B1",
+   "freqRank": 722,
+   "gender": "f"
+  },
+  {
+   "lemma": "Kombination",
+   "pos": "noun",
+   "gloss": "combination",
+   "cefr": "B1",
+   "freqRank": 723,
+   "gender": "f"
+  },
+  {
+   "lemma": "Ereignis",
+   "pos": "noun",
+   "gloss": "event",
+   "cefr": "B2",
+   "freqRank": 724,
+   "gender": "n"
+  },
+  {
+   "lemma": "Unterricht",
+   "pos": "noun",
+   "gloss": "lessons, teaching",
+   "cefr": "A2",
+   "freqRank": 725,
+   "gender": "m"
+  },
+  {
+   "lemma": "Arbeitswelt",
+   "pos": "noun",
+   "gloss": "world of work",
+   "cefr": "B2",
+   "freqRank": 726,
+   "gender": "f"
+  },
+  {
+   "lemma": "Akzent",
+   "pos": "noun",
+   "gloss": "accent",
+   "cefr": "B2",
+   "freqRank": 727,
+   "gender": "m"
+  },
+  {
+   "lemma": "Standard",
+   "pos": "noun",
+   "gloss": "standard",
+   "cefr": "B2",
+   "freqRank": 728,
+   "gender": "m"
+  },
+  {
+   "lemma": "Wirtschaft",
+   "pos": "noun",
+   "gloss": "economy",
+   "cefr": "B1",
+   "freqRank": 729,
+   "gender": "f"
+  },
+  {
+   "lemma": "Identität",
+   "pos": "noun",
+   "gloss": "identity",
+   "cefr": "B2",
+   "freqRank": 730,
+   "gender": "f"
+  },
+  {
+   "lemma": "Datum",
+   "pos": "noun",
+   "gloss": "date",
+   "cefr": "A2",
+   "freqRank": 731,
+   "gender": "n"
+  },
+  {
+   "lemma": "Summe",
+   "pos": "noun",
+   "gloss": "sum",
+   "cefr": "B1",
+   "freqRank": 732,
+   "gender": "f"
+  },
+  {
+   "lemma": "Plan",
+   "pos": "noun",
+   "gloss": "plan",
+   "cefr": "A2",
+   "freqRank": 733,
+   "gender": "m"
+  },
+  {
+   "lemma": "Riss",
+   "pos": "noun",
+   "gloss": "rift, crack",
+   "cefr": "B2",
+   "freqRank": 734,
+   "gender": "m"
+  },
+  {
+   "lemma": "Ersatz",
+   "pos": "noun",
+   "gloss": "replacement",
+   "cefr": "B2",
+   "freqRank": 735,
+   "gender": "m"
+  },
+  {
+   "lemma": "Stimmung",
+   "pos": "noun",
+   "gloss": "mood",
+   "cefr": "B1",
+   "freqRank": 736,
+   "gender": "f"
+  },
+  {
+   "lemma": "Ausstieg",
+   "pos": "noun",
+   "gloss": "exit, phase-out",
+   "cefr": "B2",
+   "freqRank": 737,
+   "gender": "m"
+  },
+  {
+   "lemma": "Rückgang",
+   "pos": "noun",
+   "gloss": "decline",
+   "cefr": "B2",
+   "freqRank": 738,
+   "gender": "m"
+  },
+  {
+   "lemma": "Norden",
+   "pos": "noun",
+   "gloss": "north",
+   "cefr": "A2",
+   "freqRank": 739,
+   "gender": "m"
+  },
+  {
+   "lemma": "Süden",
+   "pos": "noun",
+   "gloss": "south",
+   "cefr": "A2",
+   "freqRank": 740,
+   "gender": "m"
+  },
+  {
+   "lemma": "Schweiz",
+   "pos": "noun",
+   "gloss": "Switzerland",
+   "cefr": "A1",
+   "freqRank": 741,
+   "gender": "f"
+  },
+  {
+   "lemma": "Enkel",
+   "pos": "noun",
+   "gloss": "grandchild",
+   "cefr": "B1",
+   "freqRank": 742,
+   "gender": "m"
+  },
+  {
+   "lemma": "Großeltern",
+   "pos": "noun",
+   "gloss": "grandparents",
+   "cefr": "A2",
+   "freqRank": 743,
+   "gender": "f"
+  },
+  {
+   "lemma": "schweigen",
+   "pos": "verb",
+   "gloss": "to be silent",
+   "cefr": "B1",
+   "freqRank": 744
+  },
+  {
+   "lemma": "passen",
+   "pos": "verb",
+   "gloss": "to fit, to suit",
+   "cefr": "A2",
+   "freqRank": 745
+  },
+  {
+   "lemma": "nennen",
+   "pos": "verb",
+   "gloss": "to name, to call",
+   "cefr": "A2",
+   "freqRank": 746
+  },
+  {
+   "lemma": "stimmen",
+   "pos": "verb",
+   "gloss": "to be correct",
+   "cefr": "A2",
+   "freqRank": 747
+  },
+  {
+   "lemma": "richten",
+   "pos": "verb",
+   "gloss": "to direct, to judge",
+   "cefr": "B2",
+   "freqRank": 748
+  },
+  {
+   "lemma": "wundern",
+   "pos": "verb",
+   "gloss": "to surprise, to wonder",
+   "cefr": "B1",
+   "freqRank": 749
+  },
+  {
+   "lemma": "entsprechen",
+   "pos": "verb",
+   "gloss": "to correspond to",
+   "cefr": "B1",
+   "freqRank": 750
+  },
+  {
+   "lemma": "geraten",
+   "pos": "verb",
+   "gloss": "to get into",
+   "cefr": "B2",
+   "freqRank": 751
+  },
+  {
+   "lemma": "mischen",
+   "pos": "verb",
+   "gloss": "to mix",
+   "cefr": "B1",
+   "freqRank": 752
+  },
+  {
+   "lemma": "gebären",
+   "pos": "verb",
+   "gloss": "to give birth",
+   "cefr": "B2",
+   "freqRank": 753
+  },
+  {
+   "lemma": "leisten",
+   "pos": "verb",
+   "gloss": "to afford, to achieve",
+   "cefr": "B1",
+   "freqRank": 754
+  },
+  {
+   "lemma": "unterstützen",
+   "pos": "verb",
+   "gloss": "to support",
+   "cefr": "B1",
+   "freqRank": 755
+  },
+  {
+   "lemma": "lassen",
+   "pos": "verb",
+   "gloss": "to let, to leave",
+   "cefr": "A2",
+   "freqRank": 756
+  },
+  {
+   "lemma": "fallen",
+   "pos": "verb",
+   "gloss": "to fall",
+   "cefr": "A2",
+   "freqRank": 757
+  },
+  {
+   "lemma": "behalten",
+   "pos": "verb",
+   "gloss": "to keep, to retain",
+   "cefr": "B1",
+   "freqRank": 758
+  },
+  {
+   "lemma": "klingen",
+   "pos": "verb",
+   "gloss": "to sound",
+   "cefr": "B1",
+   "freqRank": 759
+  },
+  {
+   "lemma": "brechen",
+   "pos": "verb",
+   "gloss": "to break",
+   "cefr": "B1",
+   "freqRank": 760
+  },
+  {
+   "lemma": "fangen",
+   "pos": "verb",
+   "gloss": "to catch",
+   "cefr": "B1",
+   "freqRank": 761
+  },
+  {
+   "lemma": "hängen",
+   "pos": "verb",
+   "gloss": "to hang",
+   "cefr": "A2",
+   "freqRank": 762
+  },
+  {
+   "lemma": "schlagen",
+   "pos": "verb",
+   "gloss": "to hit, to beat",
+   "cefr": "B1",
+   "freqRank": 763
+  },
+  {
+   "lemma": "springen",
+   "pos": "verb",
+   "gloss": "to jump",
+   "cefr": "A2",
+   "freqRank": 764
+  },
+  {
+   "lemma": "steigen",
+   "pos": "verb",
+   "gloss": "to climb, to rise",
+   "cefr": "A2",
+   "freqRank": 765
+  },
+  {
+   "lemma": "treten",
+   "pos": "verb",
+   "gloss": "to step, to kick",
+   "cefr": "B1",
+   "freqRank": 766
+  },
+  {
+   "lemma": "werben",
+   "pos": "verb",
+   "gloss": "to advertise, to recruit",
+   "cefr": "B2",
+   "freqRank": 767
+  },
+  {
+   "lemma": "fressen",
+   "pos": "verb",
+   "gloss": "to eat (of animals)",
+   "cefr": "B1",
+   "freqRank": 768
+  },
+  {
+   "lemma": "greifen",
+   "pos": "verb",
+   "gloss": "to grasp, to reach",
+   "cefr": "B1",
+   "freqRank": 769
+  },
+  {
+   "lemma": "fließen",
+   "pos": "verb",
+   "gloss": "to flow",
+   "cefr": "B1",
+   "freqRank": 770
+  },
+  {
+   "lemma": "sterben",
+   "pos": "verb",
+   "gloss": "to die",
+   "cefr": "A2",
+   "freqRank": 771
+  },
+  {
+   "lemma": "wachsen",
+   "pos": "verb",
+   "gloss": "to grow",
+   "cefr": "A2",
+   "freqRank": 772
+  },
+  {
+   "lemma": "schieben",
+   "pos": "verb",
+   "gloss": "to push, to shove",
+   "cefr": "B1",
+   "freqRank": 773
+  },
+  {
+   "lemma": "empfinden",
+   "pos": "verb",
+   "gloss": "to feel, to perceive",
+   "cefr": "B2",
+   "freqRank": 774
+  },
+  {
+   "lemma": "gewinnen",
+   "pos": "verb",
+   "gloss": "to win, to gain",
+   "cefr": "A2",
+   "freqRank": 775
+  },
+  {
+   "lemma": "zwingen",
+   "pos": "verb",
+   "gloss": "to force",
+   "cefr": "B2",
+   "freqRank": 776
+  },
+  {
+   "lemma": "rufen",
+   "pos": "verb",
+   "gloss": "to call, to shout",
+   "cefr": "A2",
+   "freqRank": 777
+  },
+  {
+   "lemma": "schreien",
+   "pos": "verb",
+   "gloss": "to scream, to shout",
+   "cefr": "B1",
+   "freqRank": 778
+  },
+  {
+   "lemma": "schneiden",
+   "pos": "verb",
+   "gloss": "to cut",
+   "cefr": "A2",
+   "freqRank": 779
+  },
+  {
+   "lemma": "waschen",
+   "pos": "verb",
+   "gloss": "to wash",
+   "cefr": "A2",
+   "freqRank": 780
+  },
+  {
+   "lemma": "gießen",
+   "pos": "verb",
+   "gloss": "to pour, to water",
+   "cefr": "B1",
+   "freqRank": 781
+  },
+  {
+   "lemma": "schmelzen",
+   "pos": "verb",
+   "gloss": "to melt",
+   "cefr": "B2",
+   "freqRank": 782
+  },
+  {
+   "lemma": "dauern",
+   "pos": "verb",
+   "gloss": "to last, to take (time)",
+   "cefr": "A2",
+   "freqRank": 783
+  },
+  {
+   "lemma": "fehlen",
+   "pos": "verb",
+   "gloss": "to be missing, to be absent",
+   "cefr": "A2",
+   "freqRank": 784
+  },
+  {
+   "lemma": "ablesen",
+   "pos": "verb",
+   "gloss": "to read off, to read out",
+   "cefr": "B1",
+   "freqRank": 785
+  },
+  {
+   "lemma": "bestellen",
+   "pos": "verb",
+   "gloss": "to order",
+   "cefr": "A2",
+   "freqRank": 786
+  },
+  {
+   "lemma": "existieren",
+   "pos": "verb",
+   "gloss": "to exist",
+   "cefr": "B1",
+   "freqRank": 787
+  },
+  {
+   "lemma": "so",
+   "pos": "adv",
+   "gloss": "so, thus, like that",
+   "cefr": "A1",
+   "freqRank": 788
+  },
+  {
+   "lemma": "ab",
+   "pos": "prep",
+   "gloss": "from, starting at",
+   "cefr": "A2",
+   "freqRank": 789
+  },
+  {
+   "lemma": "gar",
+   "pos": "particle",
+   "gloss": "at all (with nicht); quite",
+   "cefr": "B1",
+   "freqRank": 790
+  },
+  {
+   "lemma": "direkt",
+   "pos": "adj",
+   "gloss": "direct, straight",
+   "cefr": "A2",
+   "freqRank": 791
+  },
+  {
+   "lemma": "abends",
+   "pos": "adv",
+   "gloss": "in the evening(s)",
+   "cefr": "A2",
+   "freqRank": 792
+  },
+  {
+   "lemma": "außen",
+   "pos": "adv",
+   "gloss": "outside, on the outside",
+   "cefr": "B1",
+   "freqRank": 793
+  },
+  {
+   "lemma": "einige",
+   "pos": "pron",
+   "gloss": "some, several",
+   "cefr": "A2",
+   "freqRank": 794
+  },
+  {
+   "lemma": "irgendwann",
+   "pos": "adv",
+   "gloss": "sometime, at some point",
+   "cefr": "B1",
+   "freqRank": 795
+  },
+  {
+   "lemma": "wiederum",
+   "pos": "adv",
+   "gloss": "in turn, again",
+   "cefr": "B2",
+   "freqRank": 796
+  },
+  {
+   "lemma": "daraus",
+   "pos": "adv",
+   "gloss": "from that, out of it",
+   "cefr": "B1",
+   "freqRank": 797
+  }
+ ]
+}

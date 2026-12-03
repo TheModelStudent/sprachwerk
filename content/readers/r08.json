@@ -1,0 +1,295 @@
+{
+ "id": "r08",
+ "title": "Der letzte Zug",
+ "cefr": "B1",
+ "subtitle": "Eine kurze Geschichte",
+ "paragraphs": [
+  "Der Zug um 23:47 Uhr war der letzte, und Marek wusste, dass er ihn verpassen würde. Er sah es an der Uhr über dem Bahnsteig, er sah es an den Menschen, die schon aufgestanden waren, und er sah es an dem Regen, der seit einer Stunde gegen die Scheiben schlug.",
+  "Er hatte den Abend bei einem Kollegen verbracht, der Geburtstag hatte. Es war nett gewesen, ein bisschen zu laut, und irgendwann hatte jemand vorgeschlagen, noch eine Runde zu bestellen. Marek hatte nicht Nein gesagt. Er sagte selten Nein, und das war, wie er inzwischen wusste, sein größtes Problem.",
+  "Am Bahnsteig standen drei Menschen. Eine ältere Frau mit einem Koffer, der zu groß für sie war. Ein junger Mann mit Kopfhörern, der niemanden ansah. Und eine Frau in einem gelben Mantel, die rauchte, obwohl es verboten war.",
+  "Die Anzeige sprang um. Zug fällt aus.",
+  "Die ältere Frau seufzte laut, als hätte sie darauf gewartet. Der junge Mann nahm die Kopfhörer nicht ab. Die Frau im gelben Mantel drehte sich zu Marek um und sagte: „Na, dann.“",
+  "Sie gingen zusammen zum Taxistand, weil man in solchen Situationen zusammengeht, ohne dass es jemand vorschlägt. Es stand kein Taxi da. Es würde auch keins kommen, sagte die Frau, nicht um diese Zeit, nicht bei diesem Wetter, nicht in dieser Stadt.",
+  "„Wo müssen Sie hin?“ fragte sie.",
+  "Marek nannte den Namen eines Dorfes, das ungefähr zwanzig Kilometer entfernt lag. Sie lachte, aber es klang nicht unfreundlich.",
+  "„Ich fahre in die Gegenrichtung“, sagte sie. „Aber ich kenne hier ein Hotel, das billig ist und nicht besonders sauber. Wenn Sie wollen, zeige ich es Ihnen.“",
+  "Sie liefen durch den Regen, und sie erzählte, dass sie seit elf Jahren in dieser Stadt wohne und den letzten Zug schon dreimal verpasst habe. Beim ersten Mal habe sie geweint. Beim zweiten Mal habe sie ein Zimmer genommen. Beim dritten Mal sei sie einfach die ganze Nacht gelaufen und morgens direkt zur Arbeit gegangen.",
+  "„Und?“ fragte Marek. „Was war besser?“",
+  "Sie überlegte einen Moment. „Das Laufen“, sagte sie. „Man kommt müde an, aber man hat wenigstens etwas entschieden.“",
+  "Vor dem Hotel blieb sie stehen und zeigte auf die Tür. Dann gab sie ihm die Hand, was ihn überraschte, und ging in die Dunkelheit zurück, ohne sich noch einmal umzudrehen.",
+  "Marek stand eine Weile vor dem Eingang. Das Licht in der Lobby war gelb und flackerte leicht. Dann drehte er sich um und fing an zu laufen."
+ ],
+ "questions": [
+  {
+   "question": "Warum verpasst Marek den Zug nicht?",
+   "answers": [
+    "der Zug fällt aus",
+    "er wird gestrichen",
+    "der Zug kommt gar nicht"
+   ]
+  },
+  {
+   "question": "Wo war Marek an diesem Abend?",
+   "answers": [
+    "bei einem Kollegen der Geburtstag hatte",
+    "auf einem Geburtstag",
+    "bei einem Kollegen"
+   ]
+  },
+  {
+   "question": "Was schlägt die Frau im gelben Mantel vor?",
+   "answers": [
+    "sie zeigt ihm ein billiges Hotel",
+    "ein Hotel in der Nähe",
+    "sie will ihm ein Hotel zeigen"
+   ]
+  },
+  {
+   "question": "Welche Möglichkeit fand die Frau am besten?",
+   "answers": [
+    "zu Fuß nach Hause zu laufen",
+    "das Laufen",
+    "die ganze Nacht zu laufen"
+   ]
+  },
+  {
+   "question": "Was macht Marek am Ende?",
+   "answers": [
+    "er läuft los",
+    "er geht nicht ins Hotel sondern läuft",
+    "er fängt an zu laufen"
+   ]
+  }
+ ],
+ "summary": "Marek verpasst nach einem Geburtstag den letzten Zug, der ohnehin ausfällt. Eine fremde Frau bringt ihn zu einem billigen Hotel und erzählt, dass sie in solchen Nächten am liebsten zu Fuß gegangen ist. Am Ende betritt er das Hotel nicht, sondern läuft ebenfalls los.",
+ "glossary": [
+  {
+   "lemma": "Marek",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "Marek (a name)"
+  },
+  {
+   "lemma": "Bahnsteig",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "platform"
+  },
+  {
+   "lemma": "alt",
+   "pos": "adj",
+   "gloss": "old"
+  },
+  {
+   "lemma": "gelb",
+   "pos": "adj",
+   "gloss": "yellow"
+  },
+  {
+   "lemma": "Mantel",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "coat"
+  },
+  {
+   "lemma": "aufstehen",
+   "pos": "verb",
+   "gloss": "to get up, to stand up"
+  },
+  {
+   "lemma": "Scheibe",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "pane, slice"
+  },
+  {
+   "lemma": "verbringen",
+   "pos": "verb",
+   "gloss": "to spend (time)"
+  },
+  {
+   "lemma": "Geburtstag",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "birthday"
+  },
+  {
+   "lemma": "bisschen",
+   "pos": "adv",
+   "gloss": "a bit, a little"
+  },
+  {
+   "lemma": "vorschlagen",
+   "pos": "verb",
+   "gloss": "to suggest, to propose"
+  },
+  {
+   "lemma": "Runde",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "round, lap"
+  },
+  {
+   "lemma": "groß",
+   "pos": "adj",
+   "gloss": "big, large"
+  },
+  {
+   "lemma": "Koffer",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "suitcase"
+  },
+  {
+   "lemma": "Kopfhörer",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "headphones"
+  },
+  {
+   "lemma": "ansehen",
+   "pos": "verb",
+   "gloss": "to look at"
+  },
+  {
+   "lemma": "rauchen",
+   "pos": "verb",
+   "gloss": "to smoke"
+  },
+  {
+   "lemma": "verbieten",
+   "pos": "verb",
+   "gloss": "to forbid, to ban"
+  },
+  {
+   "lemma": "Anzeige",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "display, advertisement"
+  },
+  {
+   "lemma": "seufzen",
+   "pos": "verb",
+   "gloss": "to sigh"
+  },
+  {
+   "lemma": "warten",
+   "pos": "verb",
+   "gloss": "to wait"
+  },
+  {
+   "lemma": "na",
+   "pos": "particle",
+   "gloss": "well, so"
+  },
+  {
+   "lemma": "Taxistand",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "taxi rank"
+  },
+  {
+   "lemma": "Situation",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "situation"
+  },
+  {
+   "lemma": "zusammengehen",
+   "pos": "verb",
+   "gloss": "to go together, to fit"
+  },
+  {
+   "lemma": "Taxi",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "taxi"
+  },
+  {
+   "lemma": "entfernt",
+   "pos": "adj",
+   "gloss": "distant, away"
+  },
+  {
+   "lemma": "unfreundlich",
+   "pos": "adj",
+   "gloss": "unfriendly"
+  },
+  {
+   "lemma": "Gegenrichtung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "opposite direction"
+  },
+  {
+   "lemma": "dreimal",
+   "pos": "adv",
+   "gloss": "three times"
+  },
+  {
+   "lemma": "zweit",
+   "pos": "adj",
+   "gloss": "second"
+  },
+  {
+   "lemma": "dritt",
+   "pos": "adj",
+   "gloss": "third"
+  },
+  {
+   "lemma": "Moment",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "moment"
+  },
+  {
+   "lemma": "wenigstens",
+   "pos": "adv",
+   "gloss": "at least"
+  },
+  {
+   "lemma": "entscheiden",
+   "pos": "verb",
+   "gloss": "to decide"
+  },
+  {
+   "lemma": "überraschen",
+   "pos": "verb",
+   "gloss": "to surprise"
+  },
+  {
+   "lemma": "Dunkelheit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "darkness"
+  },
+  {
+   "lemma": "umdrehen",
+   "pos": "verb",
+   "gloss": "to turn around"
+  },
+  {
+   "lemma": "Eingang",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "entrance"
+  },
+  {
+   "lemma": "Lobby",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "lobby, foyer"
+  },
+  {
+   "lemma": "flackern",
+   "pos": "verb",
+   "gloss": "to flicker"
+  },
+  {
+   "lemma": "leicht",
+   "pos": "adj",
+   "gloss": "light, easy, slight"
+  }
+ ],
+ "wordCount": 404
+}

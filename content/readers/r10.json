@@ -1,0 +1,495 @@
+{
+ "id": "r10",
+ "title": "Das Ende der Kohle",
+ "cefr": "B2",
+ "subtitle": "Eine Region wird umgebaut, und niemand weiß genau, wozu",
+ "paragraphs": [
+  "Wer heute durch die Lausitz fährt, sieht eine Landschaft, die zweimal erfunden wurde. Zuerst wurde sie aufgerissen: Über Jahrzehnte hinweg trugen gewaltige Bagger ganze Dörfer ab, um an die Braunkohle darunter zu kommen. Dann wurde sie geflutet. Wo Krater lagen, liegen heute Seen mit Stegen und Ferienwohnungen. Von einigen Orten, die es einmal gab, ist nichts geblieben als der Name auf einer alten Karte.",
+  "Braunkohle war für diese Region nie nur ein Energieträger. Sie war Arbeitsplatz, Identität und Lebensrhythmus zugleich. In der DDR galt der Bergbau als Rückgrat der Wirtschaft, und die Menschen, die dort arbeiteten, gehörten zu den besser bezahlten und höher geachteten. Nach 1990 brach ein großer Teil dieser Struktur innerhalb weniger Jahre weg. Wer sich heute über die Stimmung in der Region wundert, sollte diese Erfahrung mitdenken.",
+  "Nun soll die Kohle endgültig verschwinden. Der Ausstieg ist beschlossen, das Datum steht, und der Bund hat eine Summe zugesagt, die in der Region niemand für möglich gehalten hätte: mehrere Milliarden Euro für den sogenannten Strukturwandel. Das Geld soll dafür sorgen, dass an die Stelle der Kohle etwas anderes tritt.",
+  "Nur was? Genau hier beginnt der Streit. Ein Teil der Mittel fließt in Forschungsinstitute und Universitäten, in der Hoffnung, dass sich um sie herum Unternehmen ansiedeln. Ein anderer Teil geht in Verkehrsprojekte, weil ohne schnelle Verbindungen niemand kommt. Wieder ein anderer verschwindet in Vorhaben, die Kritiker als Symbolpolitik bezeichnen: sanierte Marktplätze, Rad- und Wanderwege, Besucherzentren.",
+  "Wirtschaftsforscher weisen darauf hin, dass Strukturwandel selten nach Plan verläuft. Das Ruhrgebiet, oft als Vorbild genannt, hat den Wandel über sechzig Jahre gestreckt und gilt trotzdem nicht als abgeschlossen. Ganze Regionen zu erneuern dauert länger als eine Legislaturperiode, und die Erfolge zeigen sich erst, wenn diejenigen, die sie beschlossen haben, längst nicht mehr im Amt sind.",
+  "Vor Ort ist die Stimmung entsprechend gemischt. Wer jung ist und studiert hat, sieht zum ersten Mal seit Langem einen Grund zu bleiben. Wer Mitte fünfzig ist und im Tagebau arbeitet, hört vor allem, dass sein Beruf in wenigen Jahren nicht mehr existiert, und die Zusicherung, dass niemand ins Bergfreie fällt, klingt für ihn abstrakt. Zwischen beiden Gruppen verläuft ein Riss, der sich auch in Wahlergebnissen zeigt.",
+  "Dazu kommt eine Frage, die selten offen gestellt wird: ob eine Region überhaupt dieselbe Zahl an Menschen und Arbeitsplätzen behalten muss. Manche Fachleute argumentieren, ein Schrumpfen sei nicht per se ein Scheitern, solange die Lebensqualität derer steigt, die bleiben. In der politischen Debatte lässt sich dieser Gedanke kaum aussprechen, denn er klingt nach Aufgabe.",
+  "Und über allem steht die Zeit. Die Kraftwerke sollen abgeschaltet werden, ob der Ersatz bereitsteht oder nicht. Wer den Ausstieg beschleunigen will, verweist auf das Klima. Wer ihn verlangsamen will, verweist auf die Versorgungssicherheit und auf die Menschen, deren Verträge noch laufen. Beide Seiten haben Argumente, die stimmen, und beide sprechen über unterschiedliche Zeiträume.",
+  "Am Ende wird man an dieser Region ablesen können, ob sich ein industrieller Umbau politisch gestalten lässt oder ob er den Betroffenen nur zustößt. Es ist ein Experiment mit realen Biografien, und es läuft bereits."
+ ],
+ "questions": [
+  {
+   "question": "Wie hat der Bergbau die Landschaft der Lausitz verändert?",
+   "answers": [
+    "Dörfer wurden abgetragen und später entstanden Seen",
+    "die Landschaft wurde aufgerissen und geflutet",
+    "erst Krater dann Seen"
+   ]
+  },
+  {
+   "question": "Warum war Braunkohle mehr als nur Energie für die Region?",
+   "answers": [
+    "sie war Arbeitsplatz und Identität",
+    "sie prägte das Leben der Menschen",
+    "sie war auch Identität und Lebensrhythmus"
+   ]
+  },
+  {
+   "question": "Wofür wird das Geld für den Strukturwandel ausgegeben?",
+   "answers": [
+    "für Forschung Verkehr und Stadtprojekte",
+    "Universitäten Verkehrsprojekte und Marktplätze",
+    "für Forschungsinstitute und Verkehr"
+   ]
+  },
+  {
+   "question": "Was sagen Wirtschaftsforscher über den Wandel im Ruhrgebiet?",
+   "answers": [
+    "er dauert schon sechzig Jahre und ist nicht abgeschlossen",
+    "er verläuft langsam",
+    "er ist auch nach sechzig Jahren nicht fertig"
+   ]
+  },
+  {
+   "question": "Welche Frage wird laut Text selten offen gestellt?",
+   "answers": [
+    "ob die Region gleich viele Menschen behalten muss",
+    "ob Schrumpfen wirklich ein Scheitern ist",
+    "ob die Zahl der Arbeitsplätze gleich bleiben muss"
+   ]
+  }
+ ],
+ "summary": "Die Lausitz soll den Ausstieg aus der Braunkohle mit Milliardenhilfen bewältigen, doch es ist umstritten, worin der Ersatz bestehen soll. Erfahrungen aus dem Ruhrgebiet zeigen, dass solche Umbrüche Jahrzehnte dauern und selten nach Plan verlaufen. Vor Ort verläuft ein Riss zwischen denen, die eine Zukunft sehen, und denen, deren Beruf verschwindet.",
+ "glossary": [
+  {
+   "lemma": "Braunkohle",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "lignite, brown coal"
+  },
+  {
+   "lemma": "beschließen",
+   "pos": "verb",
+   "gloss": "to decide, to resolve"
+  },
+  {
+   "lemma": "Strukturwandel",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "structural change"
+  },
+  {
+   "lemma": "ander",
+   "pos": "adj",
+   "gloss": "other"
+  },
+  {
+   "lemma": "Lausitz",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "Lusatia (a region)"
+  },
+  {
+   "lemma": "Landschaft",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "landscape"
+  },
+  {
+   "lemma": "erfinden",
+   "pos": "verb",
+   "gloss": "to invent"
+  },
+  {
+   "lemma": "aufreißen",
+   "pos": "verb",
+   "gloss": "to tear open"
+  },
+  {
+   "lemma": "hinweg",
+   "pos": "adv",
+   "gloss": "across, over"
+  },
+  {
+   "lemma": "Bagger",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "excavator, digger"
+  },
+  {
+   "lemma": "fluten",
+   "pos": "verb",
+   "gloss": "to flood"
+  },
+  {
+   "lemma": "Krater",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "crater"
+  },
+  {
+   "lemma": "Steg",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "jetty, footbridge"
+  },
+  {
+   "lemma": "Ferienwohnung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "holiday flat"
+  },
+  {
+   "lemma": "Energieträger",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "energy source"
+  },
+  {
+   "lemma": "Lebensrhythmus",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "rhythm of life"
+  },
+  {
+   "lemma": "DDR",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "GDR, East Germany"
+  },
+  {
+   "lemma": "Bergbau",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "mining"
+  },
+  {
+   "lemma": "Rückgrat",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "backbone, spine"
+  },
+  {
+   "lemma": "geachtet",
+   "pos": "adj",
+   "gloss": "respected"
+  },
+  {
+   "lemma": "mitdenken",
+   "pos": "verb",
+   "gloss": "to think along, to consider too"
+  },
+  {
+   "lemma": "Bund",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "federal government, alliance"
+  },
+  {
+   "lemma": "zusagen",
+   "pos": "verb",
+   "gloss": "to promise, to agree to"
+  },
+  {
+   "lemma": "Milliarde",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "billion"
+  },
+  {
+   "lemma": "sogenannt",
+   "pos": "adj",
+   "gloss": "so-called"
+  },
+  {
+   "lemma": "sorgen",
+   "pos": "verb",
+   "gloss": "to care, to ensure"
+  },
+  {
+   "lemma": "Mittel",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "means, funds"
+  },
+  {
+   "lemma": "Forschungsinstitut",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "research institute"
+  },
+  {
+   "lemma": "Hoffnung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "hope"
+  },
+  {
+   "lemma": "herum",
+   "pos": "adv",
+   "gloss": "around"
+  },
+  {
+   "lemma": "Unternehmen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "company, enterprise"
+  },
+  {
+   "lemma": "Verkehrsprojekt",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "transport project"
+  },
+  {
+   "lemma": "Vorhaben",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "plan, project"
+  },
+  {
+   "lemma": "Kritiker",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "critic"
+  },
+  {
+   "lemma": "Symbolpolitik",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "symbolic politics"
+  },
+  {
+   "lemma": "bezeichnen",
+   "pos": "verb",
+   "gloss": "to describe as, to denote"
+  },
+  {
+   "lemma": "Marktplatz",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "marketplace"
+  },
+  {
+   "lemma": "Rad",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "wheel, bike"
+  },
+  {
+   "lemma": "Wanderweg",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "hiking trail"
+  },
+  {
+   "lemma": "Besucherzentrum",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "visitor centre"
+  },
+  {
+   "lemma": "Wirtschaftsforscher",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "economic researcher"
+  },
+  {
+   "lemma": "weisen",
+   "pos": "verb",
+   "gloss": "to point, to show"
+  },
+  {
+   "lemma": "Ruhrgebiet",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "the Ruhr area"
+  },
+  {
+   "lemma": "Vorbild",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "model, example"
+  },
+  {
+   "lemma": "Wandel",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "change, transformation"
+  },
+  {
+   "lemma": "sechzig",
+   "pos": "num",
+   "gloss": "sixty"
+  },
+  {
+   "lemma": "strecken",
+   "pos": "verb",
+   "gloss": "to stretch"
+  },
+  {
+   "lemma": "abschließen",
+   "pos": "verb",
+   "gloss": "to complete, to lock"
+  },
+  {
+   "lemma": "erneuern",
+   "pos": "verb",
+   "gloss": "to renew"
+  },
+  {
+   "lemma": "Legislaturperiode",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "parliamentary term"
+  },
+  {
+   "lemma": "Erfolg",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "success"
+  },
+  {
+   "lemma": "diejenigen",
+   "pos": "pron",
+   "gloss": "those, the ones"
+  },
+  {
+   "lemma": "Amt",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "office, authority"
+  },
+  {
+   "lemma": "entsprechend",
+   "pos": "adj",
+   "gloss": "corresponding, appropriate"
+  },
+  {
+   "lemma": "studieren",
+   "pos": "verb",
+   "gloss": "to study"
+  },
+  {
+   "lemma": "Tagebau",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "open-cast mining"
+  },
+  {
+   "lemma": "Zusicherung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "assurance, guarantee"
+  },
+  {
+   "lemma": "bergfrei",
+   "pos": "adj",
+   "gloss": "released from mining status"
+  },
+  {
+   "lemma": "Wahlergebnis",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "election result"
+  },
+  {
+   "lemma": "überhaupt",
+   "pos": "adv",
+   "gloss": "at all, generally"
+  },
+  {
+   "lemma": "Fachleute",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "experts"
+  },
+  {
+   "lemma": "per",
+   "pos": "prep",
+   "gloss": "per, by"
+  },
+  {
+   "lemma": "Lebensqualität",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "quality of life"
+  },
+  {
+   "lemma": "aussprechen",
+   "pos": "verb",
+   "gloss": "to pronounce, to express"
+  },
+  {
+   "lemma": "Kraftwerk",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "power station"
+  },
+  {
+   "lemma": "abschalten",
+   "pos": "verb",
+   "gloss": "to switch off"
+  },
+  {
+   "lemma": "bereitstehen",
+   "pos": "verb",
+   "gloss": "to be ready, to stand by"
+  },
+  {
+   "lemma": "verlangsamen",
+   "pos": "verb",
+   "gloss": "to slow down"
+  },
+  {
+   "lemma": "Versorgungssicherheit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "security of supply"
+  },
+  {
+   "lemma": "Vertrag",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "contract, treaty"
+  },
+  {
+   "lemma": "Argument",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "argument"
+  },
+  {
+   "lemma": "unterschiedlich",
+   "pos": "adj",
+   "gloss": "different, varying"
+  },
+  {
+   "lemma": "Zeitraum",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "period of time"
+  },
+  {
+   "lemma": "Umbau",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "conversion, restructuring"
+  },
+  {
+   "lemma": "Betroffene",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "person affected"
+  },
+  {
+   "lemma": "zustoßen",
+   "pos": "verb",
+   "gloss": "to happen to, to befall"
+  },
+  {
+   "lemma": "Biografie",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "biography"
+  }
+ ],
+ "wordCount": 500
+}

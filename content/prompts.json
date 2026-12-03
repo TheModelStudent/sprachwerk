@@ -1,0 +1,171 @@
+{
+ "version": "2026-07-26.1",
+ "description": "Free Write prompts with native-quality model answers (SPEC §3.7). There is no LLM in this app, so grading is self-scoring against a rubric plus a model answer to compare with. The model is not a 'correct answer' — several good answers exist — it is a demonstration of the structures a B2 examiner is looking for, which is why each one ships with the list of what it is demonstrating.",
+ "prompts": [
+  {
+   "id": "fw001",
+   "cefr": "A2",
+   "title": "Dein Wochenende",
+   "prompt": "Beschreib dein letztes Wochenende. Was hast du gemacht, mit wem, und was war das Beste daran?",
+   "minWords": 100,
+   "maxWords": 150,
+   "targetTags": [
+    "verb.perfekt-aux",
+    "order.tekamolo",
+    "connector.subordinating"
+   ],
+   "model": "Am Samstagmorgen bin ich ziemlich spät aufgestanden, weil ich die ganze Woche früh im Büro war. Nach dem Frühstück habe ich mich mit Jonas im Park getroffen. Wir sind fast zwei Stunden spazieren gegangen und haben über seine neue Wohnung gesprochen. Danach sind wir in ein kleines Café am Kanal gegangen, wo es überraschend guten Kuchen gab.\n\nAm Sonntag bin ich zu Hause geblieben, weil es den ganzen Tag geregnet hat. Ich habe endlich das Buch zu Ende gelesen, das seit Wochen auf meinem Nachttisch lag. Abends habe ich für die Woche vorgekocht, damit ich nicht jeden Tag einkaufen muss.\n\nDas Beste war der Spaziergang. Wir hatten uns seit dem Sommer nicht mehr gesehen, und es war, als wäre keine Zeit vergangen.",
+   "structures": [
+    "Perfekt with the right auxiliary throughout: bin aufgestanden and bin gegangen (motion) against habe gelesen and habe gesprochen.",
+    "weil and damit both send the verb to the end.",
+    "TeKaMoLo: 'fast zwei Stunden' before 'im Park'.",
+    "A relative clause with 'das', verb-final."
+   ]
+  },
+  {
+   "id": "fw002",
+   "cefr": "A2",
+   "title": "Deine Stadt",
+   "prompt": "Beschreib die Stadt oder den Ort, wo du wohnst. Was gefällt dir, was nicht?",
+   "minWords": 100,
+   "maxWords": 150,
+   "targetTags": [
+    "adj.weak",
+    "case.dat.after-verb",
+    "connector.adverbial"
+   ],
+   "model": "Ich wohne seit vier Jahren in einer mittelgroßen Stadt im Süden. Sie hat ungefähr hunderttausend Einwohner, also ist sie weder ein Dorf noch eine Großstadt. Das gefällt mir gut, weil man alles zu Fuß erreichen kann.\n\nBesonders mag ich die Altstadt mit den engen Gassen und den alten Häusern. Samstags ist dort Markt, und im Sommer sitzen die Leute bis spät draußen. Der öffentliche Nahverkehr funktioniert allerdings schlecht. Nach zehn Uhr abends fährt fast nichts mehr, deshalb braucht man hier eigentlich ein Auto.\n\nWas mir am meisten fehlt, ist ein gutes Kino. Für einen Film muss man vierzig Minuten mit dem Zug fahren.",
+   "structures": [
+    "gefallen and fehlen both take the dative, and the thing liked is the subject.",
+    "deshalb triggers inversion: 'deshalb braucht man'.",
+    "weder … noch, already negative.",
+    "Weak adjective endings after den: 'den engen Gassen', 'den alten Häusern'."
+   ]
+  },
+  {
+   "id": "fw003",
+   "cefr": "B1",
+   "title": "Handy im Alltag",
+   "prompt": "Wie viel Zeit verbringst du am Handy? Ist das ein Problem? Begründe deine Meinung.",
+   "minWords": 150,
+   "maxWords": 200,
+   "targetTags": [
+    "connector.subordinating",
+    "verb.konjunktiv2",
+    "nominalization"
+   ],
+   "model": "Meine Bildschirmzeit liegt bei etwa drei Stunden am Tag, und ehrlich gesagt hat mich diese Zahl überrascht, als ich sie zum ersten Mal gesehen habe. Der größte Teil davon entfällt nicht auf etwas Nützliches, sondern auf das gedankenlose Scrollen zwischen zwei Terminen.\n\nOb das ein Problem ist, hängt meiner Meinung nach davon ab, was dabei verdrängt wird. Solange ich trotzdem lese, Sport mache und Freunde treffe, sehe ich keinen Grund zur Sorge. Problematisch wird es erst, wenn das Handy die Aufmerksamkeit übernimmt, die eigentlich einem Gespräch gehört.\n\nIch hätte gern eine einfache Lösung, aber die gibt es wohl nicht. Was bei mir hilft, ist banal: Ich lege das Gerät in einen anderen Raum, wenn ich mich konzentrieren muss. Ohne diese kleine Hürde greife ich alle paar Minuten danach, ohne es überhaupt zu merken.\n\nWas mich am meisten stört, ist nicht die Dauer, sondern die Unterbrechung. Ein Blick aufs Display reicht, um den Faden zu verlieren, und danach braucht man mehrere Minuten, bis man wieder drin ist. Diese verlorene Zeit taucht in keiner Statistik auf.",
+   "structures": [
+    "ob and solange and wenn all send the verb to the end.",
+    "abhängen von + Dativ, with davon pointing forward at the ob-clause.",
+    "Konjunktiv II for a wish: 'Ich hätte gern'.",
+    "Nominalstil: 'das gedankenlose Scrollen', 'zur Sorge'.",
+    "nicht … sondern after a negative."
+   ]
+  },
+  {
+   "id": "fw004",
+   "cefr": "B1",
+   "title": "Ein Missverständnis",
+   "prompt": "Erzähl von einer Situation, in der du oder jemand anderes etwas falsch verstanden hat. Was ist passiert?",
+   "minWords": 150,
+   "maxWords": 200,
+   "targetTags": [
+    "verb.perfekt-aux",
+    "order.verb-final",
+    "particle.modal"
+   ],
+   "model": "In meiner ersten Woche in Deutschland hat mich eine Kollegin gefragt, ob ich am Freitag „mitkommen“ wolle. Ich habe ja gesagt, ohne nachzufragen, wohin eigentlich. Ich bin davon ausgegangen, dass es um ein Mittagessen geht.\n\nAm Freitag standen dann alle mit Sporttaschen vor dem Büro. Es stellte sich heraus, dass die Abteilung jeden Monat zusammen klettern geht. Ich hatte Jeans an und keine Ahnung, wie man einen Klettergurt anlegt.\n\nMeine Kollegin hat nur gelacht und gesagt: „Das hättest du doch fragen können.“ Sie hatte natürlich recht. Ich habe an dem Tag gelernt, dass man ruhig nachfragen darf, auch wenn man Angst hat, dumm zu wirken. Seitdem frage ich lieber einmal zu viel.\n\nRückblickend war es die harmloseste Art, eine Lektion zu lernen. Peinlich war nur der Moment auf dem Parkplatz, und der war nach zehn Minuten vorbei. Die Angst davor, unwissend zu wirken, hätte mich dagegen monatelang gebremst.\n\nHeute frage ich sofort nach, wenn ich etwas nicht verstehe. Niemand hat sich je darüber geärgert.",
+   "structures": [
+    "ob, dass and wie all trigger verb-final.",
+    "Perfekt in speech, Präteritum for 'standen' and 'stellte sich heraus' — the mix is natural.",
+    "Modal particles doing real work: doch in the reproach, ruhig granting permission.",
+    "Konjunktiv II for the unreal past: 'hättest du fragen können'."
+   ]
+  },
+  {
+   "id": "fw005",
+   "cefr": "B2",
+   "title": "Homeoffice",
+   "prompt": "Sollten Unternehmen ihren Angestellten dauerhaft Homeoffice anbieten? Nimm Stellung und begründe.",
+   "minWords": 200,
+   "maxWords": 250,
+   "targetTags": [
+    "verb.passive",
+    "connector.adverbial",
+    "nominalization",
+    "verb.konjunktiv2"
+   ],
+   "model": "Seit der Pandemie wird die Frage, ob Arbeit an einen Ort gebunden sein muss, ernsthaft diskutiert. Meiner Ansicht nach sollte Homeoffice angeboten, aber nicht vorgeschrieben werden.\n\nFür eine dauerhafte Regelung spricht zunächst der Wegfall des Pendelns. Wer täglich zwei Stunden im Zug verbringt, gewinnt durch die Umstellung eine beträchtliche Menge Lebenszeit zurück. Hinzu kommt, dass Unternehmen bei der Einstellung nicht mehr auf die Region beschränkt sind. Gerade in Branchen, in denen Fachkräfte fehlen, ist das ein handfester Vorteil.\n\nDagegen spricht allerdings, dass informeller Austausch fast vollständig verloren geht. Vieles, was im Büro nebenbei geklärt wird, erfordert zu Hause eine Sitzung. Für Berufsanfänger ist das gravierend, weil sie am meisten davon lernen, anderen bei der Arbeit zuzusehen.\n\nIch würde deshalb für eine Mischung plädieren: zwei feste Bürotage pro Woche, der Rest frei wählbar. So blieben die Vorteile beider Modelle erhalten, ohne dass man sich für eines entscheiden müsste.\n\nEntscheidend ist am Ende, wer die Wahl trifft. Wird Homeoffice angeordnet, um Bürofläche zu sparen, kippt der Vorteil sofort ins Gegenteil. Wird es angeboten, entsteht genau die Flexibilität, von der beide Seiten profitieren. Der Unterschied liegt nicht im Modell, sondern in der Freiwilligkeit. Wer wirklich zwei Tage im Büro verbringen will, sollte das ebenso frei entscheiden dürfen wie jemand, der lieber ganz zu Hause bleibt.",
+   "structures": [
+    "werden-passive with a modal: 'sollte angeboten werden', 'geklärt wird'.",
+    "Position-1 adverbs triggering inversion: 'Hinzu kommt', 'Dagegen spricht'.",
+    "Nominalstil: 'der Wegfall des Pendelns', 'bei der Einstellung', 'durch die Umstellung'.",
+    "Konjunktiv II for the recommendation: 'würde plädieren', 'blieben erhalten', 'müsste'.",
+    "A relative clause with a preposition: 'in denen Fachkräfte fehlen'."
+   ]
+  },
+  {
+   "id": "fw006",
+   "cefr": "B2",
+   "title": "Kostenloser Nahverkehr",
+   "prompt": "Sollte der öffentliche Nahverkehr kostenlos sein? Diskutiere Vor- und Nachteile und komm zu einem Urteil.",
+   "minWords": 200,
+   "maxWords": 250,
+   "targetTags": [
+    "verb.passive",
+    "connector.adverbial",
+    "case.gen",
+    "nominalization"
+   ],
+   "model": "Die Forderung nach einem kostenlosen Nahverkehr taucht in jedem Wahlkampf wieder auf. Sie klingt zunächst überzeugend, hält einer genaueren Prüfung aber nur teilweise stand.\n\nEinerseits würde der Verzicht auf Fahrscheine den Zugang für alle erleichtern, besonders für Menschen mit geringem Einkommen. Der Kontrollaufwand entfiele, und die Fahrzeuge wären schneller unterwegs, weil an jeder Haltestelle Zeit gespart würde. Trotz dieser Vorteile bleibt jedoch ein grundlegendes Problem bestehen.\n\nAndererseits nämlich ist der Preis selten der Grund, warum jemand das Auto nimmt. Entscheidend sind Takt und Zuverlässigkeit. Wenn der Bus nur einmal pro Stunde fährt, ändert auch ein Preis von null nichts. Wird das vorhandene Geld für die Abschaffung der Tickets ausgegeben, fehlt es genau dort, wo der Ausbau nötig wäre.\n\nMein Urteil fällt deshalb differenziert aus: Statt eines kostenlosen Angebots wären günstige, einfache Tarife bei deutlich besserem Takt der wirksamere Weg.\n\nHinzu kommt ein Verteilungsargument, das selten genannt wird. Ein kostenloses Angebot nützt vor allem denen, die bereits gut angebunden sind. Wer auf dem Land wohnt und ohnehin keinen Anschluss hat, bekommt durch die Abschaffung der Tickets nichts. Die Maßnahme wäre also ausgerechnet dort wirkungslos, wo der Bedarf am größten ist. Sinnvoller wäre es, zuerst den Takt zu verdichten und erst danach über die Preise zu reden.",
+   "structures": [
+    "Genitive prepositions: 'trotz dieser Vorteile', 'statt eines kostenlosen Angebots'.",
+    "Passive including a conditional one: 'gespart würde', 'wird ausgegeben'.",
+    "Einerseits … andererseits, both triggering inversion.",
+    "Konjunktiv II throughout the hypothetical: entfiele, wären, würde erleichtern.",
+    "Nominalstil: 'die Forderung nach', 'der Verzicht auf', 'die Abschaffung der Tickets'."
+   ]
+  },
+  {
+   "id": "fw007",
+   "cefr": "B1",
+   "title": "Etwas Neues lernen",
+   "prompt": "Was hast du zuletzt gelernt — eine Fähigkeit, ein Fach, ein Hobby? Wie bist du vorgegangen und was war schwierig?",
+   "minWords": 150,
+   "maxWords": 200,
+   "targetTags": [
+    "connector.subordinating",
+    "verb.konjunktiv2",
+    "order.tekamolo"
+   ],
+   "model": "Vor etwa einem Jahr habe ich angefangen, Klavier zu lernen. Ich hatte als Kind nie Unterricht, und irgendwann hat es mich geärgert, dass ich Noten nicht lesen konnte.\n\nAm Anfang habe ich es allein mit einer App versucht. Das hat drei Wochen funktioniert, danach bin ich nicht weitergekommen, weil mir niemand gesagt hat, dass meine Handhaltung völlig falsch war. Seitdem gehe ich alle zwei Wochen zu einer Lehrerin. Zwanzig Minuten täglich bringen mehr als zwei Stunden am Sonntag, das habe ich schnell gemerkt.\n\nAm schwierigsten ist die Geduld. Man hört den Fortschritt erst nach Monaten, und dazwischen klingt alles gleich schlecht. Wenn ich noch einmal anfangen würde, würde ich mir früher jemanden suchen, der zuhört. Ohne Rückmeldung übt man vor allem seine eigenen Fehler ein.\n\nWas ich unterschätzt habe, ist der Unterschied zwischen Üben und Spielen. Tonleitern zu wiederholen fühlt sich nach Arbeit an, ein ganzes Stück durchzuspielen nach Belohnung. Inzwischen mache ich beides täglich, aber in dieser Reihenfolge — sonst bleibt das Langweilige liegen.",
+   "structures": [
+    "weil, dass and wenn all send the verb to the end.",
+    "Konjunktiv II for the unreal condition: 'wenn ich anfangen würde, würde ich'.",
+    "TeKaMoLo: 'alle zwei Wochen' before 'zu einer Lehrerin'.",
+    "A relative clause: 'jemanden, der zuhört'."
+   ]
+  },
+  {
+   "id": "fw008",
+   "cefr": "A2",
+   "title": "Essen und Kochen",
+   "prompt": "Kochst du selbst? Beschreib ein Gericht, das du gut kannst, und wie man es macht.",
+   "minWords": 100,
+   "maxWords": 150,
+   "targetTags": [
+    "case.acc.after-verb",
+    "order.tekamolo",
+    "connector.subordinating"
+   ],
+   "model": "Ich koche fast jeden Abend, weil Essen bestellen auf Dauer zu teuer wird. Am besten kann ich Linsensuppe. Das Rezept habe ich von meiner Großmutter, und es braucht nur wenige Zutaten.\n\nZuerst schneide ich eine Zwiebel, zwei Karotten und etwas Sellerie klein und brate alles kurz in Öl an. Dann gebe ich die Linsen dazu und gieße Wasser auf. Das Ganze muss ungefähr vierzig Minuten kochen. Zum Schluss kommen Salz, Pfeffer und ein Schuss Essig hinein — der Essig ist wichtig, sonst schmeckt die Suppe langweilig.\n\nAm nächsten Tag schmeckt sie sogar besser. Deshalb koche ich immer eine große Menge und esse zwei Tage davon.",
+   "structures": [
+    "Accusative objects after the verb: 'eine Zwiebel, zwei Karotten … schneide ich'.",
+    "weil sends the verb final; deshalb triggers inversion.",
+    "Sequencing adverbs in the Vorfeld: Zuerst, Dann, Zum Schluss.",
+    "Separable verbs closing the bracket: 'brate … an', 'gieße … auf'."
+   ]
+  }
+ ]
+}

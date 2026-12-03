@@ -1,0 +1,2555 @@
+{
+ "version": "2026-07-26.1",
+ "description": "Strong verbs grouped by ABLAUT CLASS, never alphabetically (SPEC §3.4d). The class is the thing being learned: knowing that bleiben→blieb→geblieben is ei–ie–ie means you can produce treiben→trieb→getrieben without ever having met it. Plus the dative verbs, the verb+preposition valency pairs, and the Konjunktiv II forms that are worth knowing as real forms.",
+ "ablautClasses": [
+  {
+   "id": "ei-ie-ie",
+   "pattern": "ei – ie – ie",
+   "statement": "ei in the infinitive becomes a long ie in both the preterite and the participle.",
+   "why": "The biggest and most regular class. Once you hear the long ie you can stop thinking.",
+   "verbs": [
+    {
+     "infinitive": "bleiben",
+     "preterite": "blieb",
+     "participle": "geblieben",
+     "aux": "sein",
+     "gloss": "to stay"
+    },
+    {
+     "infinitive": "schreiben",
+     "preterite": "schrieb",
+     "participle": "geschrieben",
+     "aux": "haben",
+     "gloss": "to write"
+    },
+    {
+     "infinitive": "treiben",
+     "preterite": "trieb",
+     "participle": "getrieben",
+     "aux": "haben",
+     "gloss": "to drive, to propel"
+    },
+    {
+     "infinitive": "steigen",
+     "preterite": "stieg",
+     "participle": "gestiegen",
+     "aux": "sein",
+     "gloss": "to climb, to rise"
+    },
+    {
+     "infinitive": "schweigen",
+     "preterite": "schwieg",
+     "participle": "geschwiegen",
+     "aux": "haben",
+     "gloss": "to be silent"
+    },
+    {
+     "infinitive": "leihen",
+     "preterite": "lieh",
+     "participle": "geliehen",
+     "aux": "haben",
+     "gloss": "to lend, to borrow"
+    },
+    {
+     "infinitive": "scheinen",
+     "preterite": "schien",
+     "participle": "geschienen",
+     "aux": "haben",
+     "gloss": "to shine, to seem"
+    },
+    {
+     "infinitive": "reiben",
+     "preterite": "rieb",
+     "participle": "gerieben",
+     "aux": "haben",
+     "gloss": "to rub, to grate"
+    },
+    {
+     "infinitive": "meiden",
+     "preterite": "mied",
+     "participle": "gemieden",
+     "aux": "haben",
+     "gloss": "to avoid"
+    },
+    {
+     "infinitive": "weisen",
+     "preterite": "wies",
+     "participle": "gewiesen",
+     "aux": "haben",
+     "gloss": "to point, to show"
+    },
+    {
+     "infinitive": "preisen",
+     "preterite": "pries",
+     "participle": "gepriesen",
+     "aux": "haben",
+     "gloss": "to praise"
+    },
+    {
+     "infinitive": "verzeihen",
+     "preterite": "verzieh",
+     "participle": "verziehen",
+     "aux": "haben",
+     "gloss": "to forgive"
+    },
+    {
+     "infinitive": "entscheiden",
+     "preterite": "entschied",
+     "participle": "entschieden",
+     "aux": "haben",
+     "gloss": "to decide"
+    },
+    {
+     "infinitive": "vermeiden",
+     "preterite": "vermied",
+     "participle": "vermieden",
+     "aux": "haben",
+     "gloss": "to avoid"
+    },
+    {
+     "infinitive": "beweisen",
+     "preterite": "bewies",
+     "participle": "bewiesen",
+     "aux": "haben",
+     "gloss": "to prove"
+    },
+    {
+     "infinitive": "erscheinen",
+     "preterite": "erschien",
+     "participle": "erschienen",
+     "aux": "sein",
+     "gloss": "to appear"
+    },
+    {
+     "infinitive": "beschreiben",
+     "preterite": "beschrieb",
+     "participle": "beschrieben",
+     "aux": "haben",
+     "gloss": "to describe"
+    },
+    {
+     "infinitive": "unterschreiben",
+     "preterite": "unterschrieb",
+     "participle": "unterschrieben",
+     "aux": "haben",
+     "gloss": "to sign"
+    },
+    {
+     "infinitive": "überweisen",
+     "preterite": "überwies",
+     "participle": "überwiesen",
+     "aux": "haben",
+     "gloss": "to transfer (money)"
+    },
+    {
+     "infinitive": "betreiben",
+     "preterite": "betrieb",
+     "participle": "betrieben",
+     "aux": "haben",
+     "gloss": "to operate, to run"
+    },
+    {
+     "infinitive": "scheiden",
+     "preterite": "schied",
+     "participle": "geschieden",
+     "aux": "haben",
+     "gloss": "to separate, to divorce"
+    },
+    {
+     "infinitive": "gedeihen",
+     "preterite": "gedieh",
+     "participle": "gediehen",
+     "aux": "sein",
+     "gloss": "to thrive"
+    },
+    {
+     "infinitive": "verbleiben",
+     "preterite": "verblieb",
+     "participle": "verblieben",
+     "aux": "sein",
+     "gloss": "to remain"
+    }
+   ]
+  },
+  {
+   "id": "ei-i-i",
+   "pattern": "ei – i – i",
+   "statement": "ei becomes a SHORT i, and the following consonant doubles or is already double.",
+   "why": "Same starting vowel as ei–ie–ie, opposite length. The consonant tells you which: a double consonant or ß/t means short.",
+   "verbs": [
+    {
+     "infinitive": "reiten",
+     "preterite": "ritt",
+     "participle": "geritten",
+     "aux": "sein",
+     "gloss": "to ride"
+    },
+    {
+     "infinitive": "greifen",
+     "preterite": "griff",
+     "participle": "gegriffen",
+     "aux": "haben",
+     "gloss": "to grasp"
+    },
+    {
+     "infinitive": "pfeifen",
+     "preterite": "pfiff",
+     "participle": "gepfiffen",
+     "aux": "haben",
+     "gloss": "to whistle"
+    },
+    {
+     "infinitive": "streiten",
+     "preterite": "stritt",
+     "participle": "gestritten",
+     "aux": "haben",
+     "gloss": "to argue"
+    },
+    {
+     "infinitive": "schneiden",
+     "preterite": "schnitt",
+     "participle": "geschnitten",
+     "aux": "haben",
+     "gloss": "to cut"
+    },
+    {
+     "infinitive": "beißen",
+     "preterite": "biss",
+     "participle": "gebissen",
+     "aux": "haben",
+     "gloss": "to bite"
+    },
+    {
+     "infinitive": "leiden",
+     "preterite": "litt",
+     "participle": "gelitten",
+     "aux": "haben",
+     "gloss": "to suffer"
+    },
+    {
+     "infinitive": "reißen",
+     "preterite": "riss",
+     "participle": "gerissen",
+     "aux": "haben",
+     "gloss": "to tear"
+    },
+    {
+     "infinitive": "gleiten",
+     "preterite": "glitt",
+     "participle": "geglitten",
+     "aux": "sein",
+     "gloss": "to glide"
+    },
+    {
+     "infinitive": "schleichen",
+     "preterite": "schlich",
+     "participle": "geschlichen",
+     "aux": "sein",
+     "gloss": "to creep"
+    },
+    {
+     "infinitive": "streichen",
+     "preterite": "strich",
+     "participle": "gestrichen",
+     "aux": "haben",
+     "gloss": "to paint, to stroke"
+    },
+    {
+     "infinitive": "weichen",
+     "preterite": "wich",
+     "participle": "gewichen",
+     "aux": "sein",
+     "gloss": "to yield, to give way"
+    },
+    {
+     "infinitive": "vergleichen",
+     "preterite": "verglich",
+     "participle": "verglichen",
+     "aux": "haben",
+     "gloss": "to compare"
+    },
+    {
+     "infinitive": "begreifen",
+     "preterite": "begriff",
+     "participle": "begriffen",
+     "aux": "haben",
+     "gloss": "to grasp, to understand"
+    },
+    {
+     "infinitive": "ergreifen",
+     "preterite": "ergriff",
+     "participle": "ergriffen",
+     "aux": "haben",
+     "gloss": "to seize"
+    },
+    {
+     "infinitive": "angreifen",
+     "preterite": "griff an",
+     "participle": "angegriffen",
+     "aux": "haben",
+     "gloss": "to attack"
+    },
+    {
+     "infinitive": "schreiten",
+     "preterite": "schritt",
+     "participle": "geschritten",
+     "aux": "sein",
+     "gloss": "to stride"
+    },
+    {
+     "infinitive": "gleichen",
+     "preterite": "glich",
+     "participle": "geglichen",
+     "aux": "haben",
+     "gloss": "to resemble"
+    },
+    {
+     "infinitive": "erschleichen",
+     "preterite": "erschlich",
+     "participle": "erschlichen",
+     "aux": "haben",
+     "gloss": "to obtain by stealth"
+    }
+   ]
+  },
+  {
+   "id": "ie-o-o",
+   "pattern": "ie – o – o",
+   "statement": "Long ie becomes o in both the preterite and the participle.",
+   "why": "The class of motion and perception verbs. Many take sein, because many of them are motion.",
+   "verbs": [
+    {
+     "infinitive": "fliegen",
+     "preterite": "flog",
+     "participle": "geflogen",
+     "aux": "sein",
+     "gloss": "to fly"
+    },
+    {
+     "infinitive": "ziehen",
+     "preterite": "zog",
+     "participle": "gezogen",
+     "aux": "haben",
+     "gloss": "to pull"
+    },
+    {
+     "infinitive": "biegen",
+     "preterite": "bog",
+     "participle": "gebogen",
+     "aux": "haben",
+     "gloss": "to bend"
+    },
+    {
+     "infinitive": "frieren",
+     "preterite": "fror",
+     "participle": "gefroren",
+     "aux": "haben",
+     "gloss": "to freeze, to be cold"
+    },
+    {
+     "infinitive": "verlieren",
+     "preterite": "verlor",
+     "participle": "verloren",
+     "aux": "haben",
+     "gloss": "to lose"
+    },
+    {
+     "infinitive": "schließen",
+     "preterite": "schloss",
+     "participle": "geschlossen",
+     "aux": "haben",
+     "gloss": "to close"
+    },
+    {
+     "infinitive": "riechen",
+     "preterite": "roch",
+     "participle": "gerochen",
+     "aux": "haben",
+     "gloss": "to smell"
+    },
+    {
+     "infinitive": "wiegen",
+     "preterite": "wog",
+     "participle": "gewogen",
+     "aux": "haben",
+     "gloss": "to weigh"
+    },
+    {
+     "infinitive": "fließen",
+     "preterite": "floss",
+     "participle": "geflossen",
+     "aux": "sein",
+     "gloss": "to flow"
+    },
+    {
+     "infinitive": "genießen",
+     "preterite": "genoss",
+     "participle": "genossen",
+     "aux": "haben",
+     "gloss": "to enjoy"
+    },
+    {
+     "infinitive": "gießen",
+     "preterite": "goss",
+     "participle": "gegossen",
+     "aux": "haben",
+     "gloss": "to pour"
+    },
+    {
+     "infinitive": "schieben",
+     "preterite": "schob",
+     "participle": "geschoben",
+     "aux": "haben",
+     "gloss": "to push"
+    },
+    {
+     "infinitive": "bieten",
+     "preterite": "bot",
+     "participle": "geboten",
+     "aux": "haben",
+     "gloss": "to offer"
+    },
+    {
+     "infinitive": "fliehen",
+     "preterite": "floh",
+     "participle": "geflohen",
+     "aux": "sein",
+     "gloss": "to flee"
+    },
+    {
+     "infinitive": "schießen",
+     "preterite": "schoss",
+     "participle": "geschossen",
+     "aux": "haben",
+     "gloss": "to shoot"
+    },
+    {
+     "infinitive": "kriechen",
+     "preterite": "kroch",
+     "participle": "gekrochen",
+     "aux": "sein",
+     "gloss": "to crawl"
+    },
+    {
+     "infinitive": "verbieten",
+     "preterite": "verbot",
+     "participle": "verboten",
+     "aux": "haben",
+     "gloss": "to forbid"
+    },
+    {
+     "infinitive": "anbieten",
+     "preterite": "bot an",
+     "participle": "angeboten",
+     "aux": "haben",
+     "gloss": "to offer"
+    },
+    {
+     "infinitive": "beschließen",
+     "preterite": "beschloss",
+     "participle": "beschlossen",
+     "aux": "haben",
+     "gloss": "to decide, to resolve"
+    },
+    {
+     "infinitive": "verschließen",
+     "preterite": "verschloss",
+     "participle": "verschlossen",
+     "aux": "haben",
+     "gloss": "to lock"
+    },
+    {
+     "infinitive": "verschieben",
+     "preterite": "verschob",
+     "participle": "verschoben",
+     "aux": "haben",
+     "gloss": "to postpone"
+    },
+    {
+     "infinitive": "anziehen",
+     "preterite": "zog an",
+     "participle": "angezogen",
+     "aux": "haben",
+     "gloss": "to put on, to attract"
+    },
+    {
+     "infinitive": "ausziehen",
+     "preterite": "zog aus",
+     "participle": "ausgezogen",
+     "aux": "haben",
+     "gloss": "to take off"
+    },
+    {
+     "infinitive": "umziehen",
+     "preterite": "zog um",
+     "participle": "umgezogen",
+     "aux": "sein",
+     "gloss": "to move house"
+    },
+    {
+     "infinitive": "erziehen",
+     "preterite": "erzog",
+     "participle": "erzogen",
+     "aux": "haben",
+     "gloss": "to bring up, to educate"
+    }
+   ]
+  },
+  {
+   "id": "i-a-u",
+   "pattern": "i – a – u",
+   "statement": "Short i, then a, then u. Almost always with a nasal (n, ng, nk) after the vowel.",
+   "why": "The nasal is the tell. If the stem is i + n/ng/nk, this is the class.",
+   "verbs": [
+    {
+     "infinitive": "trinken",
+     "preterite": "trank",
+     "participle": "getrunken",
+     "aux": "haben",
+     "gloss": "to drink"
+    },
+    {
+     "infinitive": "singen",
+     "preterite": "sang",
+     "participle": "gesungen",
+     "aux": "haben",
+     "gloss": "to sing"
+    },
+    {
+     "infinitive": "finden",
+     "preterite": "fand",
+     "participle": "gefunden",
+     "aux": "haben",
+     "gloss": "to find"
+    },
+    {
+     "infinitive": "binden",
+     "preterite": "band",
+     "participle": "gebunden",
+     "aux": "haben",
+     "gloss": "to tie"
+    },
+    {
+     "infinitive": "springen",
+     "preterite": "sprang",
+     "participle": "gesprungen",
+     "aux": "sein",
+     "gloss": "to jump"
+    },
+    {
+     "infinitive": "zwingen",
+     "preterite": "zwang",
+     "participle": "gezwungen",
+     "aux": "haben",
+     "gloss": "to force"
+    },
+    {
+     "infinitive": "gelingen",
+     "preterite": "gelang",
+     "participle": "gelungen",
+     "aux": "sein",
+     "gloss": "to succeed"
+    },
+    {
+     "infinitive": "sinken",
+     "preterite": "sank",
+     "participle": "gesunken",
+     "aux": "sein",
+     "gloss": "to sink"
+    },
+    {
+     "infinitive": "klingen",
+     "preterite": "klang",
+     "participle": "geklungen",
+     "aux": "haben",
+     "gloss": "to sound"
+    },
+    {
+     "infinitive": "stinken",
+     "preterite": "stank",
+     "participle": "gestunken",
+     "aux": "haben",
+     "gloss": "to stink"
+    },
+    {
+     "infinitive": "verschwinden",
+     "preterite": "verschwand",
+     "participle": "verschwunden",
+     "aux": "sein",
+     "gloss": "to disappear"
+    },
+    {
+     "infinitive": "dringen",
+     "preterite": "drang",
+     "participle": "gedrungen",
+     "aux": "sein",
+     "gloss": "to penetrate"
+    },
+    {
+     "infinitive": "ringen",
+     "preterite": "rang",
+     "participle": "gerungen",
+     "aux": "haben",
+     "gloss": "to wrestle"
+    },
+    {
+     "infinitive": "verbinden",
+     "preterite": "verband",
+     "participle": "verbunden",
+     "aux": "haben",
+     "gloss": "to connect"
+    },
+    {
+     "infinitive": "empfinden",
+     "preterite": "empfand",
+     "participle": "empfunden",
+     "aux": "haben",
+     "gloss": "to feel, to perceive"
+    },
+    {
+     "infinitive": "erfinden",
+     "preterite": "erfand",
+     "participle": "erfunden",
+     "aux": "haben",
+     "gloss": "to invent"
+    },
+    {
+     "infinitive": "überwinden",
+     "preterite": "überwand",
+     "participle": "überwunden",
+     "aux": "haben",
+     "gloss": "to overcome"
+    },
+    {
+     "infinitive": "misslingen",
+     "preterite": "misslang",
+     "participle": "misslungen",
+     "aux": "sein",
+     "gloss": "to fail"
+    },
+    {
+     "infinitive": "schwingen",
+     "preterite": "schwang",
+     "participle": "geschwungen",
+     "aux": "haben",
+     "gloss": "to swing"
+    },
+    {
+     "infinitive": "bezwingen",
+     "preterite": "bezwang",
+     "participle": "bezwungen",
+     "aux": "haben",
+     "gloss": "to conquer"
+    }
+   ]
+  },
+  {
+   "id": "i-a-o",
+   "pattern": "i – a – o",
+   "statement": "Short i, then a, then o. A small class — the participle is the only thing separating it from i–a–u.",
+   "why": "Four verbs, all with a doubled nasal (nn, mm). Worth knowing precisely because it looks like i–a–u and is not.",
+   "verbs": [
+    {
+     "infinitive": "beginnen",
+     "preterite": "begann",
+     "participle": "begonnen",
+     "aux": "haben",
+     "gloss": "to begin"
+    },
+    {
+     "infinitive": "gewinnen",
+     "preterite": "gewann",
+     "participle": "gewonnen",
+     "aux": "haben",
+     "gloss": "to win"
+    },
+    {
+     "infinitive": "schwimmen",
+     "preterite": "schwamm",
+     "participle": "geschwommen",
+     "aux": "sein",
+     "gloss": "to swim"
+    },
+    {
+     "infinitive": "spinnen",
+     "preterite": "spann",
+     "participle": "gesponnen",
+     "aux": "haben",
+     "gloss": "to spin; to be crazy"
+    },
+    {
+     "infinitive": "rinnen",
+     "preterite": "rann",
+     "participle": "geronnen",
+     "aux": "sein",
+     "gloss": "to trickle"
+    },
+    {
+     "infinitive": "sinnen",
+     "preterite": "sann",
+     "participle": "gesonnen",
+     "aux": "haben",
+     "gloss": "to ponder"
+    },
+    {
+     "infinitive": "zerrinnen",
+     "preterite": "zerrann",
+     "participle": "zerronnen",
+     "aux": "sein",
+     "gloss": "to melt away"
+    },
+    {
+     "infinitive": "entrinnen",
+     "preterite": "entrann",
+     "participle": "entronnen",
+     "aux": "sein",
+     "gloss": "to escape"
+    }
+   ]
+  },
+  {
+   "id": "e-a-o",
+   "pattern": "e – a – o",
+   "statement": "e becomes a in the preterite and o in the participle. Most of these also change e→i in the du/er present.",
+   "why": "The largest class of everyday verbs. The present-tense vowel change is part of the same pattern, not a separate fact to learn.",
+   "verbs": [
+    {
+     "infinitive": "nehmen",
+     "preterite": "nahm",
+     "participle": "genommen",
+     "aux": "haben",
+     "gloss": "to take",
+     "present3": "nimmt"
+    },
+    {
+     "infinitive": "sprechen",
+     "preterite": "sprach",
+     "participle": "gesprochen",
+     "aux": "haben",
+     "gloss": "to speak",
+     "present3": "spricht"
+    },
+    {
+     "infinitive": "treffen",
+     "preterite": "traf",
+     "participle": "getroffen",
+     "aux": "haben",
+     "gloss": "to meet, to hit",
+     "present3": "trifft"
+    },
+    {
+     "infinitive": "helfen",
+     "preterite": "half",
+     "participle": "geholfen",
+     "aux": "haben",
+     "gloss": "to help",
+     "present3": "hilft"
+    },
+    {
+     "infinitive": "sterben",
+     "preterite": "starb",
+     "participle": "gestorben",
+     "aux": "sein",
+     "gloss": "to die",
+     "present3": "stirbt"
+    },
+    {
+     "infinitive": "werfen",
+     "preterite": "warf",
+     "participle": "geworfen",
+     "aux": "haben",
+     "gloss": "to throw",
+     "present3": "wirft"
+    },
+    {
+     "infinitive": "brechen",
+     "preterite": "brach",
+     "participle": "gebrochen",
+     "aux": "haben",
+     "gloss": "to break",
+     "present3": "bricht"
+    },
+    {
+     "infinitive": "stehlen",
+     "preterite": "stahl",
+     "participle": "gestohlen",
+     "aux": "haben",
+     "gloss": "to steal",
+     "present3": "stiehlt"
+    },
+    {
+     "infinitive": "befehlen",
+     "preterite": "befahl",
+     "participle": "befohlen",
+     "aux": "haben",
+     "gloss": "to command",
+     "present3": "befiehlt"
+    },
+    {
+     "infinitive": "empfehlen",
+     "preterite": "empfahl",
+     "participle": "empfohlen",
+     "aux": "haben",
+     "gloss": "to recommend",
+     "present3": "empfiehlt"
+    },
+    {
+     "infinitive": "gelten",
+     "preterite": "galt",
+     "participle": "gegolten",
+     "aux": "haben",
+     "gloss": "to be valid",
+     "present3": "gilt"
+    },
+    {
+     "infinitive": "werben",
+     "preterite": "warb",
+     "participle": "geworben",
+     "aux": "haben",
+     "gloss": "to advertise",
+     "present3": "wirbt"
+    },
+    {
+     "infinitive": "verderben",
+     "preterite": "verdarb",
+     "participle": "verdorben",
+     "aux": "sein",
+     "gloss": "to spoil",
+     "present3": "verdirbt"
+    },
+    {
+     "infinitive": "erschrecken",
+     "preterite": "erschrak",
+     "participle": "erschrocken",
+     "aux": "sein",
+     "gloss": "to be startled",
+     "present3": "erschrickt"
+    },
+    {
+     "infinitive": "versprechen",
+     "preterite": "versprach",
+     "participle": "versprochen",
+     "aux": "haben",
+     "gloss": "to promise",
+     "present3": "verspricht"
+    },
+    {
+     "infinitive": "entsprechen",
+     "preterite": "entsprach",
+     "participle": "entsprochen",
+     "aux": "haben",
+     "gloss": "to correspond to",
+     "present3": "entspricht"
+    },
+    {
+     "infinitive": "widersprechen",
+     "preterite": "widersprach",
+     "participle": "widersprochen",
+     "aux": "haben",
+     "gloss": "to contradict",
+     "present3": "widerspricht"
+    },
+    {
+     "infinitive": "unterbrechen",
+     "preterite": "unterbrach",
+     "participle": "unterbrochen",
+     "aux": "haben",
+     "gloss": "to interrupt",
+     "present3": "unterbricht"
+    },
+    {
+     "infinitive": "verbergen",
+     "preterite": "verbarg",
+     "participle": "verborgen",
+     "aux": "haben",
+     "gloss": "to conceal",
+     "present3": "verbirgt"
+    },
+    {
+     "infinitive": "bergen",
+     "preterite": "barg",
+     "participle": "geborgen",
+     "aux": "haben",
+     "gloss": "to salvage, to hold",
+     "present3": "birgt"
+    },
+    {
+     "infinitive": "bewerben",
+     "preterite": "bewarb",
+     "participle": "beworben",
+     "aux": "haben",
+     "gloss": "to apply",
+     "present3": "bewirbt"
+    }
+   ]
+  },
+  {
+   "id": "e-a-e",
+   "pattern": "e – a – e",
+   "statement": "e becomes a in the preterite but comes BACK to e in the participle.",
+   "why": "The one class where the participle returns to the infinitive vowel. Confusing it with e–a–o produces *gegoben for gegeben.",
+   "verbs": [
+    {
+     "infinitive": "geben",
+     "preterite": "gab",
+     "participle": "gegeben",
+     "aux": "haben",
+     "gloss": "to give",
+     "present3": "gibt"
+    },
+    {
+     "infinitive": "sehen",
+     "preterite": "sah",
+     "participle": "gesehen",
+     "aux": "haben",
+     "gloss": "to see",
+     "present3": "sieht"
+    },
+    {
+     "infinitive": "lesen",
+     "preterite": "las",
+     "participle": "gelesen",
+     "aux": "haben",
+     "gloss": "to read",
+     "present3": "liest"
+    },
+    {
+     "infinitive": "essen",
+     "preterite": "aß",
+     "participle": "gegessen",
+     "aux": "haben",
+     "gloss": "to eat",
+     "present3": "isst"
+    },
+    {
+     "infinitive": "treten",
+     "preterite": "trat",
+     "participle": "getreten",
+     "aux": "sein",
+     "gloss": "to step",
+     "present3": "tritt"
+    },
+    {
+     "infinitive": "vergessen",
+     "preterite": "vergaß",
+     "participle": "vergessen",
+     "aux": "haben",
+     "gloss": "to forget",
+     "present3": "vergisst"
+    },
+    {
+     "infinitive": "messen",
+     "preterite": "maß",
+     "participle": "gemessen",
+     "aux": "haben",
+     "gloss": "to measure",
+     "present3": "misst"
+    },
+    {
+     "infinitive": "fressen",
+     "preterite": "fraß",
+     "participle": "gefressen",
+     "aux": "haben",
+     "gloss": "to eat (of animals)",
+     "present3": "frisst"
+    },
+    {
+     "infinitive": "geschehen",
+     "preterite": "geschah",
+     "participle": "geschehen",
+     "aux": "sein",
+     "gloss": "to happen",
+     "present3": "geschieht"
+    },
+    {
+     "infinitive": "genesen",
+     "preterite": "genas",
+     "participle": "genesen",
+     "aux": "sein",
+     "gloss": "to recover"
+    },
+    {
+     "infinitive": "vergeben",
+     "preterite": "vergab",
+     "participle": "vergeben",
+     "aux": "haben",
+     "gloss": "to forgive",
+     "present3": "vergibt"
+    },
+    {
+     "infinitive": "ergeben",
+     "preterite": "ergab",
+     "participle": "ergeben",
+     "aux": "haben",
+     "gloss": "to result in",
+     "present3": "ergibt"
+    },
+    {
+     "infinitive": "angeben",
+     "preterite": "gab an",
+     "participle": "angegeben",
+     "aux": "haben",
+     "gloss": "to state, to show off",
+     "present3": "gibt an"
+    },
+    {
+     "infinitive": "aufgeben",
+     "preterite": "gab auf",
+     "participle": "aufgegeben",
+     "aux": "haben",
+     "gloss": "to give up",
+     "present3": "gibt auf"
+    },
+    {
+     "infinitive": "betreten",
+     "preterite": "betrat",
+     "participle": "betreten",
+     "aux": "haben",
+     "gloss": "to enter",
+     "present3": "betritt"
+    },
+    {
+     "infinitive": "ansehen",
+     "preterite": "sah an",
+     "participle": "angesehen",
+     "aux": "haben",
+     "gloss": "to look at",
+     "present3": "sieht an"
+    },
+    {
+     "infinitive": "übersehen",
+     "preterite": "übersah",
+     "participle": "übersehen",
+     "aux": "haben",
+     "gloss": "to overlook",
+     "present3": "übersieht"
+    },
+    {
+     "infinitive": "vorlesen",
+     "preterite": "las vor",
+     "participle": "vorgelesen",
+     "aux": "haben",
+     "gloss": "to read aloud",
+     "present3": "liest vor"
+    }
+   ]
+  },
+  {
+   "id": "a-u-a",
+   "pattern": "a – u – a",
+   "statement": "a becomes u in the preterite and comes back to a in the participle. The present takes an umlaut: du fährst, er fährt.",
+   "why": "The participle looks like the infinitive, so the preterite is the only form you have to store.",
+   "verbs": [
+    {
+     "infinitive": "fahren",
+     "preterite": "fuhr",
+     "participle": "gefahren",
+     "aux": "sein",
+     "gloss": "to drive, to travel",
+     "present3": "fährt"
+    },
+    {
+     "infinitive": "tragen",
+     "preterite": "trug",
+     "participle": "getragen",
+     "aux": "haben",
+     "gloss": "to carry, to wear",
+     "present3": "trägt"
+    },
+    {
+     "infinitive": "schlagen",
+     "preterite": "schlug",
+     "participle": "geschlagen",
+     "aux": "haben",
+     "gloss": "to hit",
+     "present3": "schlägt"
+    },
+    {
+     "infinitive": "laden",
+     "preterite": "lud",
+     "participle": "geladen",
+     "aux": "haben",
+     "gloss": "to load, to invite",
+     "present3": "lädt"
+    },
+    {
+     "infinitive": "graben",
+     "preterite": "grub",
+     "participle": "gegraben",
+     "aux": "haben",
+     "gloss": "to dig",
+     "present3": "gräbt"
+    },
+    {
+     "infinitive": "waschen",
+     "preterite": "wusch",
+     "participle": "gewaschen",
+     "aux": "haben",
+     "gloss": "to wash",
+     "present3": "wäscht"
+    },
+    {
+     "infinitive": "wachsen",
+     "preterite": "wuchs",
+     "participle": "gewachsen",
+     "aux": "sein",
+     "gloss": "to grow",
+     "present3": "wächst"
+    },
+    {
+     "infinitive": "schaffen",
+     "preterite": "schuf",
+     "participle": "geschaffen",
+     "aux": "haben",
+     "gloss": "to create",
+     "note": "Only in the 'create' sense. 'to manage' is weak: schaffte, geschafft."
+    },
+    {
+     "infinitive": "einladen",
+     "preterite": "lud ein",
+     "participle": "eingeladen",
+     "aux": "haben",
+     "gloss": "to invite",
+     "present3": "lädt ein"
+    },
+    {
+     "infinitive": "erfahren",
+     "preterite": "erfuhr",
+     "participle": "erfahren",
+     "aux": "haben",
+     "gloss": "to find out, to experience",
+     "present3": "erfährt"
+    },
+    {
+     "infinitive": "abfahren",
+     "preterite": "fuhr ab",
+     "participle": "abgefahren",
+     "aux": "sein",
+     "gloss": "to depart",
+     "present3": "fährt ab"
+    },
+    {
+     "infinitive": "vorschlagen",
+     "preterite": "schlug vor",
+     "participle": "vorgeschlagen",
+     "aux": "haben",
+     "gloss": "to suggest",
+     "present3": "schlägt vor"
+    },
+    {
+     "infinitive": "beitragen",
+     "preterite": "trug bei",
+     "participle": "beigetragen",
+     "aux": "haben",
+     "gloss": "to contribute",
+     "present3": "trägt bei"
+    },
+    {
+     "infinitive": "ertragen",
+     "preterite": "ertrug",
+     "participle": "ertragen",
+     "aux": "haben",
+     "gloss": "to endure",
+     "present3": "erträgt"
+    }
+   ]
+  },
+  {
+   "id": "a-ie-a",
+   "pattern": "a – ie – a",
+   "statement": "a becomes ie in the preterite and returns to a in the participle. Present takes an umlaut: er fällt, er hält.",
+   "why": "Same shape as a–u–a with a different preterite vowel, and the same reward: only one form to store.",
+   "verbs": [
+    {
+     "infinitive": "fallen",
+     "preterite": "fiel",
+     "participle": "gefallen",
+     "aux": "sein",
+     "gloss": "to fall",
+     "present3": "fällt"
+    },
+    {
+     "infinitive": "halten",
+     "preterite": "hielt",
+     "participle": "gehalten",
+     "aux": "haben",
+     "gloss": "to hold, to stop",
+     "present3": "hält"
+    },
+    {
+     "infinitive": "lassen",
+     "preterite": "ließ",
+     "participle": "gelassen",
+     "aux": "haben",
+     "gloss": "to let, to leave",
+     "present3": "lässt"
+    },
+    {
+     "infinitive": "schlafen",
+     "preterite": "schlief",
+     "participle": "geschlafen",
+     "aux": "haben",
+     "gloss": "to sleep",
+     "present3": "schläft"
+    },
+    {
+     "infinitive": "raten",
+     "preterite": "riet",
+     "participle": "geraten",
+     "aux": "haben",
+     "gloss": "to advise, to guess",
+     "present3": "rät"
+    },
+    {
+     "infinitive": "blasen",
+     "preterite": "blies",
+     "participle": "geblasen",
+     "aux": "haben",
+     "gloss": "to blow",
+     "present3": "bläst"
+    },
+    {
+     "infinitive": "braten",
+     "preterite": "briet",
+     "participle": "gebraten",
+     "aux": "haben",
+     "gloss": "to fry, to roast",
+     "present3": "brät"
+    },
+    {
+     "infinitive": "gefallen",
+     "preterite": "gefiel",
+     "participle": "gefallen",
+     "aux": "haben",
+     "gloss": "to please",
+     "present3": "gefällt"
+    },
+    {
+     "infinitive": "enthalten",
+     "preterite": "enthielt",
+     "participle": "enthalten",
+     "aux": "haben",
+     "gloss": "to contain",
+     "present3": "enthält"
+    },
+    {
+     "infinitive": "behalten",
+     "preterite": "behielt",
+     "participle": "behalten",
+     "aux": "haben",
+     "gloss": "to keep",
+     "present3": "behält"
+    },
+    {
+     "infinitive": "verlassen",
+     "preterite": "verließ",
+     "participle": "verlassen",
+     "aux": "haben",
+     "gloss": "to leave",
+     "present3": "verlässt"
+    },
+    {
+     "infinitive": "einschlafen",
+     "preterite": "schlief ein",
+     "participle": "eingeschlafen",
+     "aux": "sein",
+     "gloss": "to fall asleep",
+     "present3": "schläft ein"
+    },
+    {
+     "infinitive": "unterhalten",
+     "preterite": "unterhielt",
+     "participle": "unterhalten",
+     "aux": "haben",
+     "gloss": "to entertain, to converse",
+     "present3": "unterhält"
+    },
+    {
+     "infinitive": "zulassen",
+     "preterite": "ließ zu",
+     "participle": "zugelassen",
+     "aux": "haben",
+     "gloss": "to permit",
+     "present3": "lässt zu"
+    }
+   ]
+  },
+  {
+   "id": "a-i-a",
+   "pattern": "a/ä – i – a",
+   "statement": "a (or ä) becomes a SHORT i in the preterite and returns to a in the participle.",
+   "why": "Identical in shape to a–ie–a but with a short vowel. fangen→fing, not *fieng — and the participle comes back to a either way.",
+   "verbs": [
+    {
+     "infinitive": "fangen",
+     "preterite": "fing",
+     "participle": "gefangen",
+     "aux": "haben",
+     "gloss": "to catch",
+     "present3": "fängt"
+    },
+    {
+     "infinitive": "hängen",
+     "preterite": "hing",
+     "participle": "gehangen",
+     "aux": "haben",
+     "gloss": "to hang (intransitive)",
+     "note": "Transitive hängen is weak: hängte, gehängt. Same spelling, two verbs."
+    },
+    {
+     "infinitive": "anfangen",
+     "preterite": "fing an",
+     "participle": "angefangen",
+     "aux": "haben",
+     "gloss": "to begin",
+     "present3": "fängt an"
+    },
+    {
+     "infinitive": "empfangen",
+     "preterite": "empfing",
+     "participle": "empfangen",
+     "aux": "haben",
+     "gloss": "to receive",
+     "present3": "empfängt"
+    }
+   ]
+  },
+  {
+   "id": "x-ie-x",
+   "pattern": "vowel – ie – same vowel",
+   "statement": "The preterite is ie whatever the infinitive vowel is, and the participle returns to that original vowel.",
+   "why": "The old reduplicating class. There is no single infinitive vowel to key off — laufen, heißen, rufen and stoßen all take ie in the preterite and all give their own vowel back in the participle. That IS the pattern.",
+   "verbs": [
+    {
+     "infinitive": "laufen",
+     "preterite": "lief",
+     "participle": "gelaufen",
+     "aux": "sein",
+     "gloss": "to run, to walk",
+     "present3": "läuft"
+    },
+    {
+     "infinitive": "heißen",
+     "preterite": "hieß",
+     "participle": "geheißen",
+     "aux": "haben",
+     "gloss": "to be called"
+    },
+    {
+     "infinitive": "rufen",
+     "preterite": "rief",
+     "participle": "gerufen",
+     "aux": "haben",
+     "gloss": "to call"
+    },
+    {
+     "infinitive": "stoßen",
+     "preterite": "stieß",
+     "participle": "gestoßen",
+     "aux": "haben",
+     "gloss": "to push, to bump",
+     "present3": "stößt"
+    },
+    {
+     "infinitive": "anrufen",
+     "preterite": "rief an",
+     "participle": "angerufen",
+     "aux": "haben",
+     "gloss": "to phone"
+    }
+   ]
+  },
+  {
+   "id": "misc-o-o",
+   "pattern": "vowel – o – o",
+   "statement": "The preterite and the participle are both o, but the infinitive vowel varies.",
+   "why": "A small leftover group. Filing lügen under ie–o–o would have been a lie: its infinitive vowel is ü, and a learner applying the ie–o–o rule to it would predict the wrong stem.",
+   "verbs": [
+    {
+     "infinitive": "schmelzen",
+     "preterite": "schmolz",
+     "participle": "geschmolzen",
+     "aux": "sein",
+     "gloss": "to melt",
+     "present3": "schmilzt"
+    },
+    {
+     "infinitive": "betrügen",
+     "preterite": "betrog",
+     "participle": "betrogen",
+     "aux": "haben",
+     "gloss": "to deceive"
+    },
+    {
+     "infinitive": "lügen",
+     "preterite": "log",
+     "participle": "gelogen",
+     "aux": "haben",
+     "gloss": "to lie, to tell a lie"
+    }
+   ]
+  },
+  {
+   "id": "irregular",
+   "pattern": "one of a kind",
+   "statement": "These follow no class. They are also the most frequent verbs in the language, so you will meet them constantly and learn them by exposure.",
+   "why": "Frequency and irregularity go together in every language: the commonest verbs are used often enough to resist levelling.",
+   "verbs": [
+    {
+     "infinitive": "sein",
+     "preterite": "war",
+     "participle": "gewesen",
+     "aux": "sein",
+     "gloss": "to be",
+     "present3": "ist"
+    },
+    {
+     "infinitive": "haben",
+     "preterite": "hatte",
+     "participle": "gehabt",
+     "aux": "haben",
+     "gloss": "to have",
+     "present3": "hat"
+    },
+    {
+     "infinitive": "werden",
+     "preterite": "wurde",
+     "participle": "geworden",
+     "aux": "sein",
+     "gloss": "to become",
+     "present3": "wird"
+    },
+    {
+     "infinitive": "gehen",
+     "preterite": "ging",
+     "participle": "gegangen",
+     "aux": "sein",
+     "gloss": "to go"
+    },
+    {
+     "infinitive": "stehen",
+     "preterite": "stand",
+     "participle": "gestanden",
+     "aux": "haben",
+     "gloss": "to stand"
+    },
+    {
+     "infinitive": "tun",
+     "preterite": "tat",
+     "participle": "getan",
+     "aux": "haben",
+     "gloss": "to do"
+    },
+    {
+     "infinitive": "bringen",
+     "preterite": "brachte",
+     "participle": "gebracht",
+     "aux": "haben",
+     "gloss": "to bring"
+    },
+    {
+     "infinitive": "denken",
+     "preterite": "dachte",
+     "participle": "gedacht",
+     "aux": "haben",
+     "gloss": "to think"
+    },
+    {
+     "infinitive": "kennen",
+     "preterite": "kannte",
+     "participle": "gekannt",
+     "aux": "haben",
+     "gloss": "to know (be acquainted)"
+    },
+    {
+     "infinitive": "nennen",
+     "preterite": "nannte",
+     "participle": "genannt",
+     "aux": "haben",
+     "gloss": "to name"
+    },
+    {
+     "infinitive": "rennen",
+     "preterite": "rannte",
+     "participle": "gerannt",
+     "aux": "sein",
+     "gloss": "to run"
+    },
+    {
+     "infinitive": "senden",
+     "preterite": "sandte",
+     "participle": "gesandt",
+     "aux": "haben",
+     "gloss": "to send"
+    },
+    {
+     "infinitive": "wenden",
+     "preterite": "wandte",
+     "participle": "gewandt",
+     "aux": "haben",
+     "gloss": "to turn"
+    },
+    {
+     "infinitive": "wissen",
+     "preterite": "wusste",
+     "participle": "gewusst",
+     "aux": "haben",
+     "gloss": "to know (a fact)",
+     "present3": "weiß"
+    },
+    {
+     "infinitive": "sitzen",
+     "preterite": "saß",
+     "participle": "gesessen",
+     "aux": "haben",
+     "gloss": "to sit"
+    },
+    {
+     "infinitive": "liegen",
+     "preterite": "lag",
+     "participle": "gelegen",
+     "aux": "haben",
+     "gloss": "to lie, to be situated"
+    },
+    {
+     "infinitive": "bitten",
+     "preterite": "bat",
+     "participle": "gebeten",
+     "aux": "haben",
+     "gloss": "to ask, to request"
+    },
+    {
+     "infinitive": "kommen",
+     "preterite": "kam",
+     "participle": "gekommen",
+     "aux": "sein",
+     "gloss": "to come"
+    },
+    {
+     "infinitive": "können",
+     "preterite": "konnte",
+     "participle": "gekonnt",
+     "aux": "haben",
+     "gloss": "to be able to",
+     "present3": "kann"
+    },
+    {
+     "infinitive": "müssen",
+     "preterite": "musste",
+     "participle": "gemusst",
+     "aux": "haben",
+     "gloss": "to have to",
+     "present3": "muss"
+    },
+    {
+     "infinitive": "dürfen",
+     "preterite": "durfte",
+     "participle": "gedurft",
+     "aux": "haben",
+     "gloss": "to be allowed to",
+     "present3": "darf"
+    },
+    {
+     "infinitive": "sollen",
+     "preterite": "sollte",
+     "participle": "gesollt",
+     "aux": "haben",
+     "gloss": "to be supposed to",
+     "present3": "soll"
+    },
+    {
+     "infinitive": "wollen",
+     "preterite": "wollte",
+     "participle": "gewollt",
+     "aux": "haben",
+     "gloss": "to want to",
+     "present3": "will"
+    },
+    {
+     "infinitive": "mögen",
+     "preterite": "mochte",
+     "participle": "gemocht",
+     "aux": "haben",
+     "gloss": "to like",
+     "present3": "mag"
+    }
+   ]
+  }
+ ],
+ "auxiliaryRule": {
+  "statement": "sein for a change of state or a change of place. haben for everything else.",
+  "why": "This is a meaning test, not a list. If the subject ends up somewhere new, or ends up in a new condition, it is sein. Verbs with a direct object are always haben, because having an object means the subject did something rather than became something.",
+  "seinTriggers": [
+   {
+    "kind": "motion",
+    "label": "change of place",
+    "examples": [
+     "gehen",
+     "fahren",
+     "kommen",
+     "laufen",
+     "fliegen",
+     "reisen",
+     "steigen",
+     "fallen",
+     "springen"
+    ]
+   },
+   {
+    "kind": "change-of-state",
+    "label": "change of state",
+    "examples": [
+     "werden",
+     "sterben",
+     "wachsen",
+     "einschlafen",
+     "aufwachen",
+     "schmelzen",
+     "verschwinden"
+    ]
+   },
+   {
+    "kind": "lexical",
+    "label": "three that just are",
+    "examples": [
+     "sein",
+     "bleiben",
+     "passieren"
+    ],
+    "note": "bleiben is the odd one: staying is the opposite of changing, but it takes sein anyway. Learn it as an exception rather than bending the rule."
+   }
+  ]
+ },
+ "dativeVerbs": [
+  {
+   "verb": "helfen",
+   "gloss": "to help",
+   "example": "Ich helfe meinem Bruder.",
+   "exampleEnglish": "I'm helping my brother.",
+   "trap": "English 'help someone' looks accusative."
+  },
+  {
+   "verb": "danken",
+   "gloss": "to thank",
+   "example": "Ich danke dir für den Tipp.",
+   "exampleEnglish": "Thanks for the tip."
+  },
+  {
+   "verb": "gefallen",
+   "gloss": "to please, to be liked by",
+   "example": "Der Film gefällt mir.",
+   "exampleEnglish": "I like the film.",
+   "trap": "The German subject is the thing liked, not the person. Literally: the film pleases me."
+  },
+  {
+   "verb": "gehören",
+   "gloss": "to belong to",
+   "example": "Das Buch gehört meiner Schwester.",
+   "exampleEnglish": "The book belongs to my sister."
+  },
+  {
+   "verb": "passen",
+   "gloss": "to suit, to fit",
+   "example": "Der Termin passt mir gut.",
+   "exampleEnglish": "That time works for me."
+  },
+  {
+   "verb": "folgen",
+   "gloss": "to follow",
+   "example": "Der Hund folgt seinem Herrchen.",
+   "exampleEnglish": "The dog follows its owner."
+  },
+  {
+   "verb": "antworten",
+   "gloss": "to answer (a person)",
+   "example": "Sie antwortet mir nicht.",
+   "exampleEnglish": "She isn't answering me.",
+   "trap": "You answer a PERSON in the dative but a question with auf + accusative."
+  },
+  {
+   "verb": "glauben",
+   "gloss": "to believe (a person)",
+   "example": "Ich glaube dir.",
+   "exampleEnglish": "I believe you.",
+   "trap": "Believing a person is dative; believing IN something is an + accusative."
+  },
+  {
+   "verb": "gratulieren",
+   "gloss": "to congratulate",
+   "example": "Wir gratulieren dir zum Geburtstag.",
+   "exampleEnglish": "Happy birthday."
+  },
+  {
+   "verb": "begegnen",
+   "gloss": "to meet, to encounter",
+   "example": "Ich bin ihm gestern begegnet.",
+   "exampleEnglish": "I ran into him yesterday.",
+   "trap": "Takes sein in the perfect — it is a motion verb."
+  },
+  {
+   "verb": "schmecken",
+   "gloss": "to taste good to",
+   "example": "Das Essen schmeckt mir.",
+   "exampleEnglish": "I like the food.",
+   "trap": "Same shape as gefallen: the food is the subject."
+  },
+  {
+   "verb": "fehlen",
+   "gloss": "to be missing to",
+   "example": "Du fehlst mir.",
+   "exampleEnglish": "I miss you.",
+   "trap": "The person missed is the SUBJECT. Literally: you are missing to me."
+  },
+  {
+   "verb": "dienen",
+   "gloss": "to serve",
+   "example": "Das dient der Sicherheit.",
+   "exampleEnglish": "That serves safety."
+  },
+  {
+   "verb": "vertrauen",
+   "gloss": "to trust",
+   "example": "Ich vertraue meinen Kollegen.",
+   "exampleEnglish": "I trust my colleagues."
+  },
+  {
+   "verb": "zuhören",
+   "gloss": "to listen to",
+   "example": "Hör mir bitte zu.",
+   "exampleEnglish": "Please listen to me."
+  },
+  {
+   "verb": "widersprechen",
+   "gloss": "to contradict",
+   "example": "Er widerspricht seinem Chef nie.",
+   "exampleEnglish": "He never contradicts his boss."
+  },
+  {
+   "verb": "gelingen",
+   "gloss": "to succeed for",
+   "example": "Der Kuchen ist mir gelungen.",
+   "exampleEnglish": "The cake turned out well.",
+   "trap": "The thing that succeeded is the subject."
+  },
+  {
+   "verb": "auffallen",
+   "gloss": "to strike, to be noticeable to",
+   "example": "Mir ist etwas aufgefallen.",
+   "exampleEnglish": "Something struck me."
+  },
+  {
+   "verb": "ähneln",
+   "gloss": "to resemble",
+   "example": "Sie ähnelt ihrer Mutter.",
+   "exampleEnglish": "She looks like her mother."
+  },
+  {
+   "verb": "zustimmen",
+   "gloss": "to agree with",
+   "example": "Ich stimme dir zu.",
+   "exampleEnglish": "I agree with you."
+  }
+ ],
+ "valency": [
+  {
+   "verb": "warten",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to wait for",
+   "example": "Ich warte auf den Bus.",
+   "exampleEnglish": "I'm waiting for the bus."
+  },
+  {
+   "verb": "denken",
+   "prep": "an",
+   "case": "acc",
+   "gloss": "to think of/about",
+   "example": "Ich denke oft an dich.",
+   "exampleEnglish": "I often think of you."
+  },
+  {
+   "verb": "sich freuen",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to look forward to",
+   "example": "Ich freue mich auf den Urlaub.",
+   "exampleEnglish": "I'm looking forward to the holiday.",
+   "note": "auf = still to come; über = already happened. The preposition carries the tense."
+  },
+  {
+   "verb": "sich freuen",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to be pleased about",
+   "example": "Ich freue mich über dein Geschenk.",
+   "exampleEnglish": "I'm pleased about your present."
+  },
+  {
+   "verb": "sich interessieren",
+   "prep": "für",
+   "case": "acc",
+   "gloss": "to be interested in",
+   "example": "Sie interessiert sich für Politik.",
+   "exampleEnglish": "She's interested in politics."
+  },
+  {
+   "verb": "teilnehmen",
+   "prep": "an",
+   "case": "dat",
+   "gloss": "to take part in",
+   "example": "Wir nehmen an der Konferenz teil.",
+   "exampleEnglish": "We're taking part in the conference."
+  },
+  {
+   "verb": "bestehen",
+   "prep": "aus",
+   "case": "dat",
+   "gloss": "to consist of",
+   "example": "Das Team besteht aus fünf Leuten.",
+   "exampleEnglish": "The team consists of five people.",
+   "note": "bestehen auf +D means to insist on. Different preposition, different verb."
+  },
+  {
+   "verb": "bestehen",
+   "prep": "auf",
+   "case": "dat",
+   "gloss": "to insist on",
+   "example": "Er besteht auf seinem Recht.",
+   "exampleEnglish": "He insists on his right."
+  },
+  {
+   "verb": "sich handeln",
+   "prep": "um",
+   "case": "acc",
+   "gloss": "to be a matter of",
+   "example": "Es handelt sich um einen Irrtum.",
+   "exampleEnglish": "It's a mistake."
+  },
+  {
+   "verb": "sich kümmern",
+   "prep": "um",
+   "case": "acc",
+   "gloss": "to take care of",
+   "example": "Ich kümmere mich um die Kinder.",
+   "exampleEnglish": "I'll look after the children."
+  },
+  {
+   "verb": "abhängen",
+   "prep": "von",
+   "case": "dat",
+   "gloss": "to depend on",
+   "example": "Das hängt vom Wetter ab.",
+   "exampleEnglish": "That depends on the weather."
+  },
+  {
+   "verb": "sich erinnern",
+   "prep": "an",
+   "case": "acc",
+   "gloss": "to remember",
+   "example": "Ich erinnere mich an den Tag.",
+   "exampleEnglish": "I remember the day."
+  },
+  {
+   "verb": "sich gewöhnen",
+   "prep": "an",
+   "case": "acc",
+   "gloss": "to get used to",
+   "example": "Man gewöhnt sich an alles.",
+   "exampleEnglish": "You get used to anything."
+  },
+  {
+   "verb": "sich beschäftigen",
+   "prep": "mit",
+   "case": "dat",
+   "gloss": "to occupy oneself with",
+   "example": "Er beschäftigt sich mit Geschichte.",
+   "exampleEnglish": "He works on history."
+  },
+  {
+   "verb": "sich bewerben",
+   "prep": "um",
+   "case": "acc",
+   "gloss": "to apply for",
+   "example": "Sie bewirbt sich um die Stelle.",
+   "exampleEnglish": "She's applying for the job."
+  },
+  {
+   "verb": "sich bewerben",
+   "prep": "bei",
+   "case": "dat",
+   "gloss": "to apply to (a company)",
+   "example": "Ich bewerbe mich bei einer Bank.",
+   "exampleEnglish": "I'm applying to a bank."
+  },
+  {
+   "verb": "sich entscheiden",
+   "prep": "für",
+   "case": "acc",
+   "gloss": "to decide on",
+   "example": "Wir haben uns für den Zug entschieden.",
+   "exampleEnglish": "We decided on the train."
+  },
+  {
+   "verb": "sich verlassen",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to rely on",
+   "example": "Du kannst dich auf mich verlassen.",
+   "exampleEnglish": "You can rely on me."
+  },
+  {
+   "verb": "sich ärgern",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to be annoyed about",
+   "example": "Ich ärgere mich über den Lärm.",
+   "exampleEnglish": "The noise annoys me."
+  },
+  {
+   "verb": "sich beschweren",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to complain about",
+   "example": "Sie beschwert sich über den Service.",
+   "exampleEnglish": "She's complaining about the service."
+  },
+  {
+   "verb": "sich wundern",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to be surprised at",
+   "example": "Ich wundere mich über nichts mehr.",
+   "exampleEnglish": "Nothing surprises me any more."
+  },
+  {
+   "verb": "sich sorgen",
+   "prep": "um",
+   "case": "acc",
+   "gloss": "to worry about",
+   "example": "Er sorgt sich um seine Eltern.",
+   "exampleEnglish": "He worries about his parents."
+  },
+  {
+   "verb": "sich konzentrieren",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to concentrate on",
+   "example": "Konzentrier dich auf die Arbeit.",
+   "exampleEnglish": "Concentrate on the work."
+  },
+  {
+   "verb": "sich vorbereiten",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to prepare for",
+   "example": "Ich bereite mich auf die Prüfung vor.",
+   "exampleEnglish": "I'm preparing for the exam."
+  },
+  {
+   "verb": "sich bedanken",
+   "prep": "für",
+   "case": "acc",
+   "gloss": "to say thank you for",
+   "example": "Ich bedanke mich für die Hilfe.",
+   "exampleEnglish": "Thank you for the help."
+  },
+  {
+   "verb": "sich streiten",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to argue about",
+   "example": "Sie streiten sich über Geld.",
+   "exampleEnglish": "They argue about money."
+  },
+  {
+   "verb": "sich unterhalten",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to talk about",
+   "example": "Wir unterhalten uns über den Film.",
+   "exampleEnglish": "We're talking about the film."
+  },
+  {
+   "verb": "sich bemühen",
+   "prep": "um",
+   "case": "acc",
+   "gloss": "to strive for",
+   "example": "Er bemüht sich um eine Lösung.",
+   "exampleEnglish": "He's working towards a solution."
+  },
+  {
+   "verb": "sich eignen",
+   "prep": "für",
+   "case": "acc",
+   "gloss": "to be suitable for",
+   "example": "Das eignet sich für Anfänger.",
+   "exampleEnglish": "That's suitable for beginners."
+  },
+  {
+   "verb": "achten",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to pay attention to",
+   "example": "Achte auf den Verkehr.",
+   "exampleEnglish": "Watch the traffic."
+  },
+  {
+   "verb": "antworten",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to answer (a question)",
+   "example": "Er antwortet auf meine Frage.",
+   "exampleEnglish": "He answers my question.",
+   "note": "The PERSON answered is dative; the QUESTION answered is auf + accusative."
+  },
+  {
+   "verb": "arbeiten",
+   "prep": "an",
+   "case": "dat",
+   "gloss": "to work on",
+   "example": "Sie arbeitet an ihrem Projekt.",
+   "exampleEnglish": "She's working on her project."
+  },
+  {
+   "verb": "aufhören",
+   "prep": "mit",
+   "case": "dat",
+   "gloss": "to stop doing",
+   "example": "Hör mit dem Lärm auf.",
+   "exampleEnglish": "Stop that noise."
+  },
+  {
+   "verb": "anfangen",
+   "prep": "mit",
+   "case": "dat",
+   "gloss": "to start with",
+   "example": "Wir fangen mit der Grammatik an.",
+   "exampleEnglish": "We'll start with the grammar."
+  },
+  {
+   "verb": "beginnen",
+   "prep": "mit",
+   "case": "dat",
+   "gloss": "to begin with",
+   "example": "Der Kurs beginnt mit einer Wiederholung.",
+   "exampleEnglish": "The course begins with a review."
+  },
+  {
+   "verb": "berichten",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to report on",
+   "example": "Die Zeitung berichtet über den Streik.",
+   "exampleEnglish": "The paper reports on the strike."
+  },
+  {
+   "verb": "bitten",
+   "prep": "um",
+   "case": "acc",
+   "gloss": "to ask for",
+   "example": "Ich bitte um Verständnis.",
+   "exampleEnglish": "I ask for your understanding."
+  },
+  {
+   "verb": "danken",
+   "prep": "für",
+   "case": "acc",
+   "gloss": "to thank for",
+   "example": "Ich danke dir für alles.",
+   "exampleEnglish": "Thank you for everything."
+  },
+  {
+   "verb": "diskutieren",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to discuss",
+   "example": "Wir diskutieren über die Regeln.",
+   "exampleEnglish": "We're discussing the rules."
+  },
+  {
+   "verb": "einladen",
+   "prep": "zu",
+   "case": "dat",
+   "gloss": "to invite to",
+   "example": "Sie lädt uns zum Essen ein.",
+   "exampleEnglish": "She's inviting us to dinner."
+  },
+  {
+   "verb": "erzählen",
+   "prep": "von",
+   "case": "dat",
+   "gloss": "to tell about",
+   "example": "Erzähl mir von deiner Reise.",
+   "exampleEnglish": "Tell me about your trip."
+  },
+  {
+   "verb": "fragen",
+   "prep": "nach",
+   "case": "dat",
+   "gloss": "to ask about/after",
+   "example": "Er fragt nach dem Weg.",
+   "exampleEnglish": "He's asking for directions."
+  },
+  {
+   "verb": "gehören",
+   "prep": "zu",
+   "case": "dat",
+   "gloss": "to be part of",
+   "example": "Das gehört zu meinen Aufgaben.",
+   "exampleEnglish": "That's part of my job.",
+   "note": "gehören + bare dative = to belong to an owner. gehören zu = to be part of a set."
+  },
+  {
+   "verb": "glauben",
+   "prep": "an",
+   "case": "acc",
+   "gloss": "to believe in",
+   "example": "Sie glaubt an sich.",
+   "exampleEnglish": "She believes in herself."
+  },
+  {
+   "verb": "helfen",
+   "prep": "bei",
+   "case": "dat",
+   "gloss": "to help with",
+   "example": "Er hilft mir bei den Hausaufgaben.",
+   "exampleEnglish": "He helps me with the homework."
+  },
+  {
+   "verb": "hoffen",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to hope for",
+   "example": "Wir hoffen auf besseres Wetter.",
+   "exampleEnglish": "We're hoping for better weather."
+  },
+  {
+   "verb": "kämpfen",
+   "prep": "für",
+   "case": "acc",
+   "gloss": "to fight for",
+   "example": "Sie kämpfen für ihre Rechte.",
+   "exampleEnglish": "They're fighting for their rights."
+  },
+  {
+   "verb": "kämpfen",
+   "prep": "gegen",
+   "case": "acc",
+   "gloss": "to fight against",
+   "example": "Wir kämpfen gegen die Zeit.",
+   "exampleEnglish": "We're fighting against the clock."
+  },
+  {
+   "verb": "leiden",
+   "prep": "unter",
+   "case": "dat",
+   "gloss": "to suffer from",
+   "example": "Er leidet unter dem Stress.",
+   "exampleEnglish": "He suffers from the stress."
+  },
+  {
+   "verb": "nachdenken",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to think about",
+   "example": "Ich denke über den Vorschlag nach.",
+   "exampleEnglish": "I'm thinking about the proposal."
+  },
+  {
+   "verb": "protestieren",
+   "prep": "gegen",
+   "case": "acc",
+   "gloss": "to protest against",
+   "example": "Sie protestieren gegen das Gesetz.",
+   "exampleEnglish": "They're protesting against the law."
+  },
+  {
+   "verb": "reagieren",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to react to",
+   "example": "Er reagiert nicht auf meine Mails.",
+   "exampleEnglish": "He doesn't answer my emails."
+  },
+  {
+   "verb": "rechnen",
+   "prep": "mit",
+   "case": "dat",
+   "gloss": "to reckon with, to expect",
+   "example": "Damit hatte ich nicht gerechnet.",
+   "exampleEnglish": "I hadn't expected that."
+  },
+  {
+   "verb": "riechen",
+   "prep": "nach",
+   "case": "dat",
+   "gloss": "to smell of",
+   "example": "Es riecht nach Kaffee.",
+   "exampleEnglish": "It smells of coffee."
+  },
+  {
+   "verb": "schmecken",
+   "prep": "nach",
+   "case": "dat",
+   "gloss": "to taste of",
+   "example": "Das schmeckt nach Zimt.",
+   "exampleEnglish": "That tastes of cinnamon."
+  },
+  {
+   "verb": "schreiben",
+   "prep": "an",
+   "case": "acc",
+   "gloss": "to write to",
+   "example": "Ich schreibe an meine Tante.",
+   "exampleEnglish": "I'm writing to my aunt."
+  },
+  {
+   "verb": "sorgen",
+   "prep": "für",
+   "case": "acc",
+   "gloss": "to see to, to provide for",
+   "example": "Ich sorge für das Essen.",
+   "exampleEnglish": "I'll take care of the food."
+  },
+  {
+   "verb": "sprechen",
+   "prep": "über",
+   "case": "acc",
+   "gloss": "to speak about",
+   "example": "Wir sprechen über die Zukunft.",
+   "exampleEnglish": "We're talking about the future."
+  },
+  {
+   "verb": "sprechen",
+   "prep": "mit",
+   "case": "dat",
+   "gloss": "to speak with",
+   "example": "Ich spreche mit dem Chef.",
+   "exampleEnglish": "I'll speak to the boss."
+  },
+  {
+   "verb": "sterben",
+   "prep": "an",
+   "case": "dat",
+   "gloss": "to die of",
+   "example": "Er starb an einer Krankheit.",
+   "exampleEnglish": "He died of an illness."
+  },
+  {
+   "verb": "suchen",
+   "prep": "nach",
+   "case": "dat",
+   "gloss": "to search for",
+   "example": "Ich suche nach einer Lösung.",
+   "exampleEnglish": "I'm looking for a solution."
+  },
+  {
+   "verb": "träumen",
+   "prep": "von",
+   "case": "dat",
+   "gloss": "to dream of",
+   "example": "Sie träumt von einem Haus.",
+   "exampleEnglish": "She dreams of a house."
+  },
+  {
+   "verb": "sich verabschieden",
+   "prep": "von",
+   "case": "dat",
+   "gloss": "to say goodbye to",
+   "example": "Ich verabschiede mich von euch.",
+   "exampleEnglish": "I'll say goodbye to you all."
+  },
+  {
+   "verb": "verzichten",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to do without",
+   "example": "Ich verzichte auf den Nachtisch.",
+   "exampleEnglish": "I'll skip dessert."
+  },
+  {
+   "verb": "sich wenden",
+   "prep": "an",
+   "case": "acc",
+   "gloss": "to turn to (a person)",
+   "example": "Wenden Sie sich an die Verwaltung.",
+   "exampleEnglish": "Contact the administration."
+  },
+  {
+   "verb": "zweifeln",
+   "prep": "an",
+   "case": "dat",
+   "gloss": "to doubt",
+   "example": "Ich zweifle an seiner Aussage.",
+   "exampleEnglish": "I doubt his statement."
+  },
+  {
+   "verb": "sich beziehen",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to refer to",
+   "example": "Ich beziehe mich auf Ihr Schreiben.",
+   "exampleEnglish": "I refer to your letter."
+  },
+  {
+   "verb": "bestehen",
+   "prep": "in",
+   "case": "dat",
+   "gloss": "to consist in",
+   "example": "Die Aufgabe besteht in der Analyse.",
+   "exampleEnglish": "The task consists in the analysis."
+  },
+  {
+   "verb": "sich schämen",
+   "prep": "für",
+   "case": "acc",
+   "gloss": "to be ashamed of",
+   "example": "Ich schäme mich für mein Verhalten.",
+   "exampleEnglish": "I'm ashamed of my behaviour."
+  },
+  {
+   "verb": "sich verlieben",
+   "prep": "in",
+   "case": "acc",
+   "gloss": "to fall in love with",
+   "example": "Er hat sich in sie verliebt.",
+   "exampleEnglish": "He fell in love with her.",
+   "note": "in + accusative, because falling in love is a movement into a new state."
+  },
+  {
+   "verb": "sich richten",
+   "prep": "nach",
+   "case": "dat",
+   "gloss": "to go by, to depend on",
+   "example": "Der Preis richtet sich nach der Menge.",
+   "exampleEnglish": "The price depends on the quantity."
+  },
+  {
+   "verb": "sich erkundigen",
+   "prep": "nach",
+   "case": "dat",
+   "gloss": "to enquire about",
+   "example": "Ich erkundige mich nach dem Termin.",
+   "exampleEnglish": "I'll ask about the appointment."
+  },
+  {
+   "verb": "sich einigen",
+   "prep": "auf",
+   "case": "acc",
+   "gloss": "to agree on",
+   "example": "Sie einigten sich auf einen Kompromiss.",
+   "exampleEnglish": "They agreed on a compromise."
+  },
+  {
+   "verb": "sich beteiligen",
+   "prep": "an",
+   "case": "dat",
+   "gloss": "to participate in",
+   "example": "Viele beteiligen sich an der Aktion.",
+   "exampleEnglish": "Many are taking part in the campaign."
+  },
+  {
+   "verb": "sich orientieren",
+   "prep": "an",
+   "case": "dat",
+   "gloss": "to take one's bearings from",
+   "example": "Wir orientieren uns an den Vorgaben.",
+   "exampleEnglish": "We go by the guidelines."
+  },
+  {
+   "verb": "gelten",
+   "prep": "als",
+   "case": "nom",
+   "gloss": "to be regarded as",
+   "example": "Er gilt als zuverlässig.",
+   "exampleEnglish": "He's considered reliable.",
+   "note": "als takes no case of its own — the noun stays nominative."
+  },
+  {
+   "verb": "sich halten",
+   "prep": "an",
+   "case": "acc",
+   "gloss": "to stick to",
+   "example": "Halt dich an die Regeln.",
+   "exampleEnglish": "Stick to the rules."
+  },
+  {
+   "verb": "erinnern",
+   "prep": "an",
+   "case": "acc",
+   "gloss": "to remind of",
+   "example": "Das erinnert mich an früher.",
+   "exampleEnglish": "That reminds me of the old days."
+  },
+  {
+   "verb": "zwingen",
+   "prep": "zu",
+   "case": "dat",
+   "gloss": "to force into",
+   "example": "Niemand zwingt dich zu einer Entscheidung.",
+   "exampleEnglish": "Nobody's forcing you to decide."
+  },
+  {
+   "verb": "führen",
+   "prep": "zu",
+   "case": "dat",
+   "gloss": "to lead to",
+   "example": "Das führt zu Problemen.",
+   "exampleEnglish": "That leads to problems."
+  },
+  {
+   "verb": "beitragen",
+   "prep": "zu",
+   "case": "dat",
+   "gloss": "to contribute to",
+   "example": "Jeder trägt zum Erfolg bei.",
+   "exampleEnglish": "Everyone contributes to the success."
+  },
+  {
+   "verb": "passen",
+   "prep": "zu",
+   "case": "dat",
+   "gloss": "to go with",
+   "example": "Der Wein passt zum Fisch.",
+   "exampleEnglish": "The wine goes with the fish."
+  },
+  {
+   "verb": "sich entschuldigen",
+   "prep": "bei",
+   "case": "dat",
+   "gloss": "to apologise to",
+   "example": "Entschuldige dich bei ihr.",
+   "exampleEnglish": "Apologise to her."
+  },
+  {
+   "verb": "sich entschuldigen",
+   "prep": "für",
+   "case": "acc",
+   "gloss": "to apologise for",
+   "example": "Ich entschuldige mich für die Verspätung.",
+   "exampleEnglish": "I apologise for being late."
+  }
+ ],
+ "konjunktiv2": [
+  {
+   "infinitive": "sein",
+   "form": "wäre",
+   "gloss": "would be",
+   "real": true,
+   "example": "Das wäre schön.",
+   "exampleEnglish": "That would be nice."
+  },
+  {
+   "infinitive": "haben",
+   "form": "hätte",
+   "gloss": "would have",
+   "real": true,
+   "example": "Ich hätte gern einen Kaffee.",
+   "exampleEnglish": "I'd like a coffee."
+  },
+  {
+   "infinitive": "können",
+   "form": "könnte",
+   "gloss": "could",
+   "real": true,
+   "example": "Könnten Sie mir helfen?",
+   "exampleEnglish": "Could you help me?"
+  },
+  {
+   "infinitive": "müssen",
+   "form": "müsste",
+   "gloss": "would have to",
+   "real": true,
+   "example": "Das müsste reichen.",
+   "exampleEnglish": "That should be enough."
+  },
+  {
+   "infinitive": "werden",
+   "form": "würde",
+   "gloss": "would",
+   "real": true,
+   "example": "Ich würde gern mitkommen.",
+   "exampleEnglish": "I'd like to come along."
+  },
+  {
+   "infinitive": "sollen",
+   "form": "sollte",
+   "gloss": "should",
+   "real": true,
+   "example": "Du solltest früher schlafen.",
+   "exampleEnglish": "You should sleep earlier."
+  },
+  {
+   "infinitive": "wollen",
+   "form": "wollte",
+   "gloss": "would want",
+   "real": true,
+   "example": "Ich wollte nur fragen.",
+   "exampleEnglish": "I just wanted to ask."
+  },
+  {
+   "infinitive": "dürfen",
+   "form": "dürfte",
+   "gloss": "might, would be allowed",
+   "real": true,
+   "example": "Dürfte ich kurz stören?",
+   "exampleEnglish": "Might I interrupt briefly?"
+  },
+  {
+   "infinitive": "gehen",
+   "form": "ginge",
+   "gloss": "would go, would work",
+   "real": true,
+   "example": "Ginge das auch morgen?",
+   "exampleEnglish": "Would tomorrow work too?"
+  },
+  {
+   "infinitive": "kommen",
+   "form": "käme",
+   "gloss": "would come",
+   "real": true,
+   "example": "Wenn er käme, wäre ich froh.",
+   "exampleEnglish": "If he came, I'd be glad."
+  },
+  {
+   "infinitive": "geben",
+   "form": "gäbe",
+   "gloss": "would give",
+   "real": true,
+   "example": "Es gäbe eine andere Möglichkeit.",
+   "exampleEnglish": "There would be another option."
+  },
+  {
+   "infinitive": "wissen",
+   "form": "wüsste",
+   "gloss": "would know",
+   "real": true,
+   "example": "Ich wüsste gern mehr.",
+   "exampleEnglish": "I'd like to know more."
+  },
+  {
+   "infinitive": "brauchen",
+   "form": "bräuchte",
+   "gloss": "would need",
+   "real": true,
+   "example": "Ich bräuchte noch zehn Minuten.",
+   "exampleEnglish": "I'd need another ten minutes."
+  },
+  {
+   "infinitive": "tun",
+   "form": "täte",
+   "gloss": "would do",
+   "real": true,
+   "example": "Das täte mir leid.",
+   "exampleEnglish": "I'd be sorry about that."
+  },
+  {
+   "infinitive": "finden",
+   "form": "fände",
+   "gloss": "would find",
+   "real": true,
+   "example": "Ich fände das gut.",
+   "exampleEnglish": "I'd think that's good."
+  }
+ ]
+}

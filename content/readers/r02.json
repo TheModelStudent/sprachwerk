@@ -1,0 +1,264 @@
+{
+ "id": "r02",
+ "title": "Warum Deutsche so gern wandern",
+ "cefr": "A2",
+ "subtitle": "Ein Volk, das am Wochenende in den Wald geht",
+ "paragraphs": [
+  "An einem schönen Sonntag im Herbst sind die Wälder in Deutschland voll. Familien, ältere Paare, junge Leute mit großen Rucksäcken. Alle laufen in dieselbe Richtung, alle grüßen sich, und fast alle haben feste Schuhe an. Wandern ist in Deutschland kein Sport für Spezialisten, sondern etwas ganz Normales.",
+  "Das war nicht immer so. Vor zweihundert Jahren ging man zu Fuß, weil man musste. Erst im neunzehnten Jahrhundert wurde das Laufen im Wald zu einem Vergnügen. Dichter schrieben über die Ruhe unter den Bäumen, und die Städte wurden gleichzeitig größer, lauter und schmutziger. Wer es sich leisten konnte, fuhr am Wochenende raus.",
+  "Heute gibt es in Deutschland über zweihunderttausend Kilometer markierte Wanderwege. Freiwillige malen die Zeichen an die Bäume und halten die Wege sauber. Es kostet nichts, und man braucht keine Erlaubnis. Der Wald gehört zwar jemandem, aber betreten darf ihn jeder. Dieses Recht steht sogar im Gesetz.",
+  "Viele Deutsche erklären das Wandern mit einem Wort, das schwer zu übersetzen ist: Waldeinsamkeit. Gemeint ist nicht Traurigkeit, sondern eine ruhige, angenehme Art von Alleinsein zwischen Bäumen. Man hört nur die eigenen Schritte, und die Gedanken werden langsamer.",
+  "Natürlich ist nicht alles romantisch. An schönen Tagen sind die bekannten Wege so voll, dass man kaum allein ist. In manchen Regionen gibt es Streit über Parkplätze und Mülleimer. Und wer im Wald wohnt, findet die Besucher aus der Stadt nicht immer angenehm.",
+  "Trotzdem bleibt das Wandern eines der wenigen Dinge, die fast alle mögen. Es kostet kein Geld, man braucht kein Talent, und man kann dabei reden oder schweigen. Vielleicht ist genau das der Grund, warum es so gut zu diesem Land passt.",
+  "Wer heute anfangen will, braucht wenig. Feste Schuhe, eine Jacke gegen den Regen und eine App mit Karten. Viele Wege sind so gut markiert, dass man sich kaum verlaufen kann. In fast jedem Dorf am Weg gibt es außerdem ein Gasthaus, in dem man mittags warm essen kann. Genau diese Mischung aus Natur und Kuchen erklärt vielleicht am besten, warum das Wandern hier nie aus der Mode gekommen ist."
+ ],
+ "questions": [
+  {
+   "question": "Seit wann wandern die Deutschen zum Vergnügen?",
+   "answers": [
+    "seit dem neunzehnten Jahrhundert",
+    "erst im 19. Jahrhundert",
+    "seit etwa zweihundert Jahren"
+   ]
+  },
+  {
+   "question": "Wie viele Kilometer Wanderwege gibt es ungefähr?",
+   "answers": [
+    "über zweihunderttausend Kilometer",
+    "mehr als 200000 Kilometer",
+    "zweihunderttausend"
+   ]
+  },
+  {
+   "question": "Was bedeutet Waldeinsamkeit?",
+   "answers": [
+    "eine angenehme Art von Alleinsein im Wald",
+    "ruhiges Alleinsein zwischen Bäumen",
+    "nicht Traurigkeit sondern Ruhe"
+   ]
+  },
+  {
+   "question": "Wer kümmert sich um die Wanderwege?",
+   "answers": [
+    "Freiwillige",
+    "freiwillige Helfer",
+    "ehrenamtliche Helfer"
+   ]
+  },
+  {
+   "question": "Welche Probleme nennt der Text?",
+   "answers": [
+    "volle Wege und Streit über Parkplätze",
+    "zu viele Besucher",
+    "Müll und Parkplätze"
+   ]
+  }
+ ],
+ "summary": "Wandern ist in Deutschland eine ganz normale Freizeitbeschäftigung für alle Altersgruppen. Es wurde erst im neunzehnten Jahrhundert zum Vergnügen und wird heute durch ein dichtes Wegenetz und freies Betretungsrecht unterstützt. Beliebte Wege sind allerdings oft überfüllt, was zu Konflikten führt.",
+ "glossary": [
+  {
+   "lemma": "Wandern",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "hiking"
+  },
+  {
+   "lemma": "alt",
+   "pos": "adj",
+   "gloss": "old"
+  },
+  {
+   "lemma": "Rucksack",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "rucksack, backpack"
+  },
+  {
+   "lemma": "Richtung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "direction"
+  },
+  {
+   "lemma": "fest",
+   "pos": "adj",
+   "gloss": "firm, fixed, solid"
+  },
+  {
+   "lemma": "Sport",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "sport, exercise"
+  },
+  {
+   "lemma": "Spezialist",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "specialist"
+  },
+  {
+   "lemma": "normal",
+   "pos": "adj",
+   "gloss": "normal, ordinary"
+  },
+  {
+   "lemma": "zweihundert",
+   "pos": "num",
+   "gloss": "two hundred"
+  },
+  {
+   "lemma": "neunzehnt",
+   "pos": "adj",
+   "gloss": "nineteenth"
+  },
+  {
+   "lemma": "Vergnügen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "pleasure, enjoyment"
+  },
+  {
+   "lemma": "Dichter",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "poet"
+  },
+  {
+   "lemma": "gleichzeitig",
+   "pos": "adj",
+   "gloss": "simultaneous, at the same time"
+  },
+  {
+   "lemma": "Wochenende",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "weekend"
+  },
+  {
+   "lemma": "zweihunderttausend",
+   "pos": "num",
+   "gloss": "two hundred thousand"
+  },
+  {
+   "lemma": "Wanderweg",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "hiking trail"
+  },
+  {
+   "lemma": "freiwillig",
+   "pos": "adj",
+   "gloss": "voluntary"
+  },
+  {
+   "lemma": "Freiwillige",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "volunteer"
+  },
+  {
+   "lemma": "Zeichen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "sign, character"
+  },
+  {
+   "lemma": "Erlaubnis",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "permission"
+  },
+  {
+   "lemma": "übersetzen",
+   "pos": "verb",
+   "gloss": "to translate"
+  },
+  {
+   "lemma": "Waldeinsamkeit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "forest solitude"
+  },
+  {
+   "lemma": "meinen",
+   "pos": "verb",
+   "gloss": "to mean, to think"
+  },
+  {
+   "lemma": "Traurigkeit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "sadness"
+  },
+  {
+   "lemma": "Alleinsein",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "being alone, solitude"
+  },
+  {
+   "lemma": "romantisch",
+   "pos": "adj",
+   "gloss": "romantic"
+  },
+  {
+   "lemma": "Talent",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "talent"
+  },
+  {
+   "lemma": "Fest",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "festival, celebration"
+  },
+  {
+   "lemma": "Jacke",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "jacket"
+  },
+  {
+   "lemma": "App",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "app"
+  },
+  {
+   "lemma": "Gasthaus",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "inn, guesthouse"
+  },
+  {
+   "lemma": "mittags",
+   "pos": "adv",
+   "gloss": "at midday"
+  },
+  {
+   "lemma": "warm",
+   "pos": "adj",
+   "gloss": "warm"
+  },
+  {
+   "lemma": "Mischung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "mixture, blend"
+  },
+  {
+   "lemma": "Kuchen",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "cake"
+  },
+  {
+   "lemma": "Mode",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "fashion"
+  }
+ ],
+ "wordCount": 337
+}

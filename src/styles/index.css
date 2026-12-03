@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-ink-950 text-ink-100 font-sans antialiased;
+    /* Dense and calm. No decorative motion anywhere. */
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Motion only where it carries meaning — and never for people who opted out. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  ::selection {
+    @apply bg-ink-600 text-ink-50;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ink-400 ring-offset-2 ring-offset-ink-950;
+  }
+
+  input[type='range'] {
+    @apply accent-ink-200;
+  }
+}
+
+@layer components {
+  .kbd {
+    @apply inline-flex h-5 min-w-[1.25rem] items-center justify-center rounded border border-ink-700 bg-ink-850 px-1 font-mono text-2xs text-ink-300;
+  }
+
+  .panel {
+    @apply rounded-lg border border-ink-700 bg-ink-900;
+  }
+
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-md border border-ink-700 bg-ink-800 px-3 py-1.5 text-sm text-ink-100 transition-colors hover:bg-ink-700 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-md bg-ink-100 px-4 py-2 text-sm font-medium text-ink-950 transition-colors hover:bg-white disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  .field {
+    @apply w-full rounded-md border border-ink-700 bg-ink-850 px-3 py-2 text-ink-50 placeholder:text-ink-500 focus:border-ink-500 focus:outline-none;
+  }
+
+  .label {
+    @apply text-2xs font-medium uppercase tracking-wider text-ink-400;
+  }
+}
+
+/* The word-order builder's invalid-drop shake. Motion carries meaning here —
+   it says "that arrangement is not legal" before you have read the reason — so
+   it is one of the few animations in the app, and it honours reduced motion. */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(2px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+  }
+}

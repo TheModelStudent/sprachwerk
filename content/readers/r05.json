@@ -1,0 +1,305 @@
+{
+ "id": "r05",
+ "title": "Warum deutsche Wörter so lang sind",
+ "cefr": "B1",
+ "subtitle": "Über Komposita, Behörden und ein berühmtes Rindfleischgesetz",
+ "paragraphs": [
+  "Es gibt einen Witz über die deutsche Sprache, den fast jeder Lernende kennt. Ein Deutscher wird gefragt, wie das Wort für eine bestimmte Sache heißt, denkt kurz nach und antwortet mit einem Wort, das dreißig Buchstaben lang ist. Der Witz funktioniert, weil er stimmt. Und er verschweigt, wie einfach die Sache eigentlich ist.",
+  "Deutsch baut Wörter zusammen. Wo das Englische drei einzelne Wörter nebeneinanderstellt, schiebt das Deutsche sie aneinander und schreibt sie als eines. Aus einer Begrenzung der Geschwindigkeit wird eine Geschwindigkeitsbegrenzung. Das Prinzip ist immer dasselbe, und es kennt keine Obergrenze. Man kann jederzeit ein neues Wort erfinden, und jeder Muttersprachler versteht es sofort.",
+  "Entscheidend ist dabei die Reihenfolge. Das letzte Element bestimmt, worum es geht. Ein Gartenhaus ist ein Haus, ein Hausgarten ist ein Garten. Die Wörter bestehen aus denselben Teilen, aber sie bedeuten etwas völlig Verschiedenes. Wer diese Regel einmal verstanden hat, muss lange Wörter nicht mehr auswendig lernen. Er kann sie lesen wie einen kurzen Satz, von hinten nach vorn.",
+  "Dasselbe gilt für das Geschlecht. Der Artikel eines zusammengesetzten Wortes richtet sich immer nach dem letzten Teil. Die Tür bleibt weiblich, also heißt es auch die Haustür, die Autotür und die Kühlschranktür. Man muss das Geschlecht eines langen Wortes also nie lernen, sondern nur das des letzten Bestandteils.",
+  "Zwischen den Teilen steht manchmal ein zusätzlicher Buchstabe, meistens ein s. Sprachwissenschaftler nennen ihn Fugenelement. Er bedeutet nichts, er verbindet nur. Warum es Arbeitsplatz heißt, aber Arbeitszimmer und Handschuh, lässt sich nicht aus einer Regel ableiten. Diesen kleinen Buchstaben lernt man tatsächlich mit dem Wort.",
+  "Berühmt geworden ist ein Gesetz aus Mecklenburg-Vorpommern, dessen Kurzname aus dreiundsechzig Buchstaben bestand. Es ging darum, wie Rindfleisch gekennzeichnet werden muss. Zeitungen in aller Welt druckten das Wort ab, und die Verwaltung schaffte das Gesetz einige Jahre später wieder ab. Das Wort verschwand mit ihm.",
+  "Im Alltag sind solche Ungeheuer allerdings selten. Die meisten Komposita, die man wirklich hört, haben zwei Teile: Fahrkarte, Schreibtisch, Krankenhaus. Sie wirken nur deshalb schwer, weil sie ohne Leerzeichen geschrieben werden. Auf Englisch sagt man ebenfalls ticket for travelling, man setzt eben Lücken dazwischen.",
+  "Für Lernende ist das eine gute Nachricht. Lange Wörter sind kein Beweis dafür, dass Deutsch schwer ist. Sie sind ein Beweis dafür, dass Deutsch systematisch ist. Wer die Teile kennt, kennt das Ganze, auch wenn er dem Wort nie zuvor begegnet ist."
+ ],
+ "questions": [
+  {
+   "question": "Wie bildet das Deutsche lange Wörter?",
+   "answers": [
+    "es setzt mehrere Wörter zusammen",
+    "durch Zusammensetzung",
+    "es schiebt Wörter aneinander"
+   ]
+  },
+  {
+   "question": "Welcher Teil eines Kompositums bestimmt die Bedeutung?",
+   "answers": [
+    "der letzte Teil",
+    "das letzte Element",
+    "der hintere Teil"
+   ]
+  },
+  {
+   "question": "Warum heißt es die Haustür?",
+   "answers": [
+    "weil Tür weiblich ist",
+    "das letzte Element bestimmt den Artikel",
+    "weil die Tür weiblich ist"
+   ]
+  },
+  {
+   "question": "Was ist ein Fugenelement?",
+   "answers": [
+    "ein Buchstabe der die Teile verbindet",
+    "ein Verbindungsbuchstabe ohne Bedeutung",
+    "ein zusätzlicher Buchstabe zwischen den Teilen"
+   ]
+  },
+  {
+   "question": "Warum ist die Wortbildung für Lernende eine gute Nachricht?",
+   "answers": [
+    "weil Deutsch systematisch ist",
+    "man kann unbekannte Wörter verstehen",
+    "wer die Teile kennt versteht das Ganze"
+   ]
+  }
+ ],
+ "summary": "Das Deutsche bildet neue Wörter, indem es vorhandene Wörter aneinanderhängt. Der letzte Teil eines Kompositums bestimmt sowohl die Bedeutung als auch den Artikel, während das Fugenelement dazwischen nur verbindet. Lange Wörter sind deshalb kein Zeichen von Schwierigkeit, sondern von System.",
+ "glossary": [
+  {
+   "lemma": "Lernende",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "learner"
+  },
+  {
+   "lemma": "verschweigen",
+   "pos": "verb",
+   "gloss": "to keep quiet about, to withhold"
+  },
+  {
+   "lemma": "englisch",
+   "pos": "adj",
+   "gloss": "English"
+  },
+  {
+   "lemma": "Englisch",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "English (the language)"
+  },
+  {
+   "lemma": "nebeneinanderstellen",
+   "pos": "verb",
+   "gloss": "to place side by side"
+  },
+  {
+   "lemma": "aneinander",
+   "pos": "adv",
+   "gloss": "to one another, together"
+  },
+  {
+   "lemma": "Begrenzung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "limit, restriction"
+  },
+  {
+   "lemma": "Geschwindigkeit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "speed"
+  },
+  {
+   "lemma": "Geschwindigkeitsbegrenzung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "speed limit"
+  },
+  {
+   "lemma": "Obergrenze",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "upper limit, cap"
+  },
+  {
+   "lemma": "Muttersprachler",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "native speaker"
+  },
+  {
+   "lemma": "entscheidend",
+   "pos": "adj",
+   "gloss": "decisive, crucial"
+  },
+  {
+   "lemma": "worum",
+   "pos": "adv",
+   "gloss": "about what"
+  },
+  {
+   "lemma": "Gartenhaus",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "garden house, summerhouse"
+  },
+  {
+   "lemma": "Hausgarten",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "house garden"
+  },
+  {
+   "lemma": "zusammensetzen",
+   "pos": "verb",
+   "gloss": "to put together, to compose"
+  },
+  {
+   "lemma": "Haustür",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "front door"
+  },
+  {
+   "lemma": "Autotür",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "car door"
+  },
+  {
+   "lemma": "Kühlschranktür",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "fridge door"
+  },
+  {
+   "lemma": "Bestandteil",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "component, constituent"
+  },
+  {
+   "lemma": "Sprachwissenschaftler",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "linguist"
+  },
+  {
+   "lemma": "Fugenelement",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "linking element (in a compound)"
+  },
+  {
+   "lemma": "Arbeitszimmer",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "study, home office"
+  },
+  {
+   "lemma": "Handschuh",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "glove"
+  },
+  {
+   "lemma": "Mecklenburg-Vorpommern",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Mecklenburg-Vorpommern (federal state)"
+  },
+  {
+   "lemma": "Kurzname",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "short name, abbreviation"
+  },
+  {
+   "lemma": "dreiundsechzig",
+   "pos": "num",
+   "gloss": "sixty-three"
+  },
+  {
+   "lemma": "darum",
+   "pos": "adv",
+   "gloss": "therefore, for that reason"
+  },
+  {
+   "lemma": "Rindfleisch",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "beef"
+  },
+  {
+   "lemma": "kennzeichnen",
+   "pos": "verb",
+   "gloss": "to mark, to characterise"
+  },
+  {
+   "lemma": "all",
+   "pos": "pron",
+   "gloss": "all"
+  },
+  {
+   "lemma": "Verwaltung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "administration"
+  },
+  {
+   "lemma": "schaffen",
+   "pos": "verb",
+   "gloss": "to manage, to create"
+  },
+  {
+   "lemma": "Ungeheuer",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "monster"
+  },
+  {
+   "lemma": "Komposita",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "compounds (plural of Kompositum)"
+  },
+  {
+   "lemma": "Schreibtisch",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "desk"
+  },
+  {
+   "lemma": "Krankenhaus",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "hospital"
+  },
+  {
+   "lemma": "Leerzeichen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "space (character)"
+  },
+  {
+   "lemma": "Lücke",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "gap"
+  },
+  {
+   "lemma": "dazwischen",
+   "pos": "adv",
+   "gloss": "in between"
+  },
+  {
+   "lemma": "Nachricht",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "message, news item"
+  },
+  {
+   "lemma": "zuvor",
+   "pos": "adv",
+   "gloss": "before, previously"
+  },
+  {
+   "lemma": "begegnen",
+   "pos": "verb",
+   "gloss": "to meet, to encounter"
+  }
+ ],
+ "wordCount": 389
+}

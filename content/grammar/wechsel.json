@@ -1,0 +1,443 @@
+{
+ "version": "2026-07-26.1",
+ "description": "Config for the Wechselpräposition sandbox (SPEC §3.4a). The whole topic is ONE question — wohin? (motion into a new place) takes the accusative, wo? (already there) takes the dative — and the sandbox exists so the learner discovers that by moving things rather than by reading it.",
+ "rule": {
+  "question": "wohin? oder wo?",
+  "accusative": "wohin? — something moves INTO a new place. The preposition takes the accusative.",
+  "dative": "wo? — something is already there and nothing moves. The preposition takes the dative.",
+  "why": "The case is not a property of the preposition; it is a property of what is happening. The same preposition takes both cases, and which one you get is decided by whether there is a change of place. That is why a table cannot teach this and a room can."
+ },
+ "prepositions": [
+  {
+   "id": "in",
+   "prep": "in",
+   "gloss": "in, into",
+   "accContraction": "ins",
+   "datContraction": "im",
+   "relation": "inside"
+  },
+  {
+   "id": "auf",
+   "prep": "auf",
+   "gloss": "on, onto (horizontal surface)",
+   "accContraction": "aufs",
+   "relation": "on-top"
+  },
+  {
+   "id": "an",
+   "prep": "an",
+   "gloss": "at, on (vertical surface), to",
+   "accContraction": "ans",
+   "datContraction": "am",
+   "relation": "against"
+  },
+  {
+   "id": "unter",
+   "prep": "unter",
+   "gloss": "under",
+   "relation": "below"
+  },
+  {
+   "id": "über",
+   "prep": "über",
+   "gloss": "over, above",
+   "relation": "above"
+  },
+  {
+   "id": "vor",
+   "prep": "vor",
+   "gloss": "in front of",
+   "relation": "front"
+  },
+  {
+   "id": "hinter",
+   "prep": "hinter",
+   "gloss": "behind",
+   "relation": "behind"
+  },
+  {
+   "id": "neben",
+   "prep": "neben",
+   "gloss": "next to",
+   "relation": "beside"
+  },
+  {
+   "id": "zwischen",
+   "prep": "zwischen",
+   "gloss": "between",
+   "relation": "between",
+   "note": "The only one that normally takes two objects: zwischen den Stühlen."
+  }
+ ],
+ "verbPairs": [
+  {
+   "id": "legen-liegen",
+   "motion": "legen",
+   "rest": "liegen",
+   "motionParts": "legte / gelegt",
+   "restParts": "lag / gelegen",
+   "gloss": "to lay (down) / to lie",
+   "use": "flat things, or anything you put down horizontally",
+   "why": "legen is weak and takes an object — you lay SOMETHING somewhere. liegen is strong and takes none — the thing just lies there."
+  },
+  {
+   "id": "stellen-stehen",
+   "motion": "stellen",
+   "rest": "stehen",
+   "motionParts": "stellte / gestellt",
+   "restParts": "stand / gestanden",
+   "gloss": "to stand (something) up / to stand",
+   "use": "upright things: bottles, glasses, lamps, people"
+  },
+  {
+   "id": "setzen-sitzen",
+   "motion": "setzen",
+   "rest": "sitzen",
+   "motionParts": "setzte / gesetzt",
+   "restParts": "saß / gesessen",
+   "gloss": "to set, to seat / to sit",
+   "use": "people and animals being seated"
+  },
+  {
+   "id": "hängen-hängen",
+   "motion": "hängen",
+   "rest": "hängen",
+   "motionParts": "hängte / gehängt",
+   "restParts": "hing / gehangen",
+   "gloss": "to hang (something) / to hang",
+   "use": "pictures, coats, anything suspended",
+   "why": "Same spelling, two different verbs. The transitive one is WEAK (hängte), the intransitive one is STRONG (hing). The forms are how you tell them apart."
+  },
+  {
+   "id": "stecken-stecken",
+   "motion": "stecken",
+   "rest": "stecken",
+   "motionParts": "steckte / gesteckt",
+   "restParts": "steckte / gesteckt",
+   "gloss": "to put/stick (into) / to be stuck (in)",
+   "use": "keys in locks, hands in pockets, things pushed into tight places",
+   "why": "Both forms are weak and identical. Only the case tells you which one is meant — which makes it the purest demonstration of the rule in the language."
+  }
+ ],
+ "objects": [
+  {
+   "id": "buch",
+   "noun": "Buch",
+   "gender": "n",
+   "plural": "Bücher",
+   "gloss": "book",
+   "verbPair": "legen-liegen",
+   "icon": "book"
+  },
+  {
+   "id": "flasche",
+   "noun": "Flasche",
+   "gender": "f",
+   "plural": "Flaschen",
+   "gloss": "bottle",
+   "verbPair": "stellen-stehen",
+   "icon": "bottle"
+  },
+  {
+   "id": "lampe",
+   "noun": "Lampe",
+   "gender": "f",
+   "plural": "Lampen",
+   "gloss": "lamp",
+   "verbPair": "stellen-stehen",
+   "icon": "lamp"
+  },
+  {
+   "id": "katze",
+   "noun": "Katze",
+   "gender": "f",
+   "plural": "Katzen",
+   "gloss": "cat",
+   "verbPair": "setzen-sitzen",
+   "icon": "cat"
+  },
+  {
+   "id": "bild",
+   "noun": "Bild",
+   "gender": "n",
+   "plural": "Bilder",
+   "gloss": "picture",
+   "verbPair": "hängen-hängen",
+   "icon": "picture"
+  },
+  {
+   "id": "mantel",
+   "noun": "Mantel",
+   "gender": "m",
+   "plural": "Mäntel",
+   "gloss": "coat",
+   "verbPair": "hängen-hängen",
+   "icon": "coat"
+  },
+  {
+   "id": "schluessel",
+   "noun": "Schlüssel",
+   "gender": "m",
+   "plural": "Schlüssel",
+   "gloss": "key",
+   "verbPair": "stecken-stecken",
+   "icon": "key"
+  },
+  {
+   "id": "teller",
+   "noun": "Teller",
+   "gender": "m",
+   "plural": "Teller",
+   "gloss": "plate",
+   "verbPair": "stellen-stehen",
+   "icon": "plate"
+  },
+  {
+   "id": "brief",
+   "noun": "Brief",
+   "gender": "m",
+   "plural": "Briefe",
+   "gloss": "letter",
+   "verbPair": "stecken-stecken",
+   "icon": "letter"
+  },
+  {
+   "id": "handy",
+   "noun": "Handy",
+   "gender": "n",
+   "plural": "Handys",
+   "gloss": "mobile phone",
+   "verbPair": "legen-liegen",
+   "icon": "phone"
+  }
+ ],
+ "containers": [
+  {
+   "id": "schachtel",
+   "noun": "Schachtel",
+   "gender": "f",
+   "plural": "Schachteln",
+   "gloss": "box",
+   "prepositions": [
+    "in",
+    "auf",
+    "unter",
+    "neben",
+    "hinter",
+    "vor"
+   ],
+   "icon": "box"
+  },
+  {
+   "id": "tisch",
+   "noun": "Tisch",
+   "gender": "m",
+   "plural": "Tische",
+   "gloss": "table",
+   "prepositions": [
+    "auf",
+    "unter",
+    "an",
+    "neben",
+    "hinter",
+    "vor"
+   ],
+   "icon": "table"
+  },
+  {
+   "id": "regal",
+   "noun": "Regal",
+   "gender": "n",
+   "plural": "Regale",
+   "gloss": "shelf",
+   "prepositions": [
+    "in",
+    "auf",
+    "unter",
+    "neben",
+    "hinter",
+    "über",
+    "zwischen"
+   ],
+   "icon": "shelf"
+  },
+  {
+   "id": "wand",
+   "noun": "Wand",
+   "gender": "f",
+   "plural": "Wände",
+   "gloss": "wall",
+   "prepositions": [
+    "an",
+    "vor",
+    "hinter",
+    "neben"
+   ],
+   "icon": "wall"
+  },
+  {
+   "id": "stuhl",
+   "noun": "Stuhl",
+   "gender": "m",
+   "plural": "Stühle",
+   "gloss": "chair",
+   "prepositions": [
+    "auf",
+    "unter",
+    "neben",
+    "hinter",
+    "vor",
+    "zwischen"
+   ],
+   "icon": "chair"
+  },
+  {
+   "id": "tasche",
+   "noun": "Tasche",
+   "gender": "f",
+   "plural": "Taschen",
+   "gloss": "bag, pocket",
+   "prepositions": [
+    "in",
+    "auf",
+    "unter",
+    "neben"
+   ],
+   "icon": "bag"
+  },
+  {
+   "id": "schrank",
+   "noun": "Schrank",
+   "gender": "m",
+   "plural": "Schränke",
+   "gloss": "cupboard",
+   "prepositions": [
+    "in",
+    "auf",
+    "unter",
+    "neben",
+    "hinter",
+    "vor",
+    "über",
+    "zwischen"
+   ],
+   "icon": "cupboard"
+  },
+  {
+   "id": "fenster",
+   "noun": "Fenster",
+   "gender": "n",
+   "plural": "Fenster",
+   "gloss": "window",
+   "prepositions": [
+    "an",
+    "vor",
+    "hinter",
+    "unter",
+    "über",
+    "neben"
+   ],
+   "icon": "window"
+  }
+ ],
+ "fixedAccusative": {
+  "label": "Always accusative",
+  "mnemonic": "durch, für, gegen, ohne, um — and bis, entlang",
+  "why": "These never ask wohin/wo. The case is fixed, so there is nothing to decide.",
+  "prepositions": [
+   {
+    "prep": "durch",
+    "gloss": "through",
+    "example": "Wir gehen durch den Park."
+   },
+   {
+    "prep": "für",
+    "gloss": "for",
+    "example": "Das ist für dich."
+   },
+   {
+    "prep": "gegen",
+    "gloss": "against",
+    "example": "Er fährt gegen den Baum."
+   },
+   {
+    "prep": "ohne",
+    "gloss": "without",
+    "example": "Ohne dich geht es nicht."
+   },
+   {
+    "prep": "um",
+    "gloss": "around, at (time)",
+    "example": "Wir sitzen um den Tisch."
+   },
+   {
+    "prep": "bis",
+    "gloss": "until, as far as",
+    "example": "Bis nächsten Montag!"
+   },
+   {
+    "prep": "entlang",
+    "gloss": "along",
+    "example": "Wir gehen die Straße entlang.",
+    "note": "Follows its noun when it means 'along'."
+   }
+  ]
+ },
+ "fixedDative": {
+  "label": "Always dative",
+  "mnemonic": "aus, außer, bei, mit, nach, seit, von, zu — and gegenüber, ab",
+  "why": "Same again: no wohin/wo question, so no choice to make. Learn them as a block and the two-way prepositions become the only ones you have to think about.",
+  "prepositions": [
+   {
+    "prep": "aus",
+    "gloss": "out of, from",
+    "example": "Sie kommt aus der Schweiz."
+   },
+   {
+    "prep": "außer",
+    "gloss": "except",
+    "example": "Außer mir war niemand da."
+   },
+   {
+    "prep": "bei",
+    "gloss": "at, near, with",
+    "example": "Ich wohne bei meinen Eltern."
+   },
+   {
+    "prep": "mit",
+    "gloss": "with",
+    "example": "Wir fahren mit dem Zug."
+   },
+   {
+    "prep": "nach",
+    "gloss": "after, to (places)",
+    "example": "Nach dem Essen gehen wir."
+   },
+   {
+    "prep": "seit",
+    "gloss": "since, for",
+    "example": "Seit einem Jahr lerne ich Deutsch."
+   },
+   {
+    "prep": "von",
+    "gloss": "from, of",
+    "example": "Das ist ein Brief von meiner Schwester."
+   },
+   {
+    "prep": "zu",
+    "gloss": "to (people, places)",
+    "example": "Ich gehe zum Arzt."
+   },
+   {
+    "prep": "gegenüber",
+    "gloss": "opposite",
+    "example": "Die Bank liegt gegenüber dem Bahnhof."
+   },
+   {
+    "prep": "ab",
+    "gloss": "from (time)",
+    "example": "Ab nächster Woche arbeite ich hier."
+   }
+  ]
+ }
+}

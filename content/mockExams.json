@@ -1,0 +1,940 @@
+{
+ "version": "2026-07-27.1",
+ "description": "Mock exam sets (SPEC §3.9), shaped like Goethe/telc B1 and B2. These are ORIGINAL items written to the same task types and timings as the real exams — they are not reproductions of any published paper. Reading and listening are multiple choice because that is what the real exam does; this is the one place in the app where recognition is the honest format, since the skill being tested is comprehension under time pressure.",
+ "sets": [
+  {
+   "id": "b1-1",
+   "level": "B1",
+   "title": "Modellsatz B1 · 1",
+   "minutes": {
+    "lesen": 65,
+    "hoeren": 40,
+    "schreiben": 60,
+    "sprechen": 15
+   },
+   "lesen": [
+    {
+     "id": "l1",
+     "title": "Anzeigen",
+     "text": "Sie lesen Anzeigen in einer Lokalzeitung.\n\nA) Fahrradwerkstatt sucht Aushilfe, 10 Stunden pro Woche, keine Vorkenntnisse nötig, Einarbeitung im Betrieb. Bewerbung nur per E-Mail.\n\nB) Nachhilfe Mathematik für die Klassen 5 bis 10. Erfahrene Lehrerin, Hausbesuche möglich, erste Stunde kostenlos.\n\nC) Wir vermieten ab September ein möbliertes Zimmer in einer Dreier-WG, nur an Studierende, Nichtraucher bevorzugt.\n\nD) Umzugshelfer gesucht für einen Samstag im Oktober. Barzahlung, ca. sechs Stunden, kräftige Personen willkommen.",
+     "questions": [
+      {
+       "prompt": "Sie studieren und suchen ab Herbst eine günstige Unterkunft. Welche Anzeige passt?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 2,
+       "why": "C is the only one offering accommodation, and it is explicitly for students from September."
+      },
+      {
+       "prompt": "Sie möchten einmalig Geld verdienen und haben nur an einem Wochenende Zeit.",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 3,
+       "why": "D is a one-off Saturday job. A is a regular ten-hour week."
+      },
+      {
+       "prompt": "Welche Anzeige richtet sich an Eltern?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 1,
+       "why": "Tutoring for school years 5–10 is addressed to the parents who book it."
+      }
+     ]
+    },
+    {
+     "id": "l2",
+     "title": "Ein Blogeintrag",
+     "text": "Seit drei Jahren wohne ich ohne Auto. Am Anfang war das eine Entscheidung aus Geldnot: Nach dem Studium konnte ich mir schlicht keines leisten. Inzwischen ist daraus eine Überzeugung geworden, allerdings eine mit Grenzen.\n\nIn der Stadt vermisse ich nichts. Ich fahre Rad, im Winter nehme ich die Bahn, und für die zwei oder drei Fahrten im Jahr, bei denen ich wirklich einen Kofferraum brauche, gibt es Carsharing. Was mich überrascht hat, ist der Zeitgewinn. Ich hatte erwartet, dass alles länger dauert. Tatsächlich dauert es länger — aber ich lese dabei, und diese Zeit fehlt mir nicht.\n\nSchwierig wird es bei Besuchen auf dem Land. Meine Eltern wohnen in einem Dorf, in das zweimal täglich ein Bus fährt. Wer dort ohne Auto lebt, ist nicht umweltbewusst, sondern eingesperrt. Deshalb ärgert es mich, wenn Städter das Autofahren pauschal verurteilen. Meine Entscheidung funktioniert, weil ich in einer Stadt mit gutem Nahverkehr wohne. Sie ist ein Privileg, keine Leistung.",
+     "questions": [
+      {
+       "prompt": "Warum hat der Autor zuerst auf ein Auto verzichtet?",
+       "options": [
+        "Aus Umweltgründen",
+        "Weil das Geld fehlte",
+        "Weil er gern Rad fährt",
+        "Weil er in der Stadt wohnt"
+       ],
+       "answer": 1,
+       "why": "„eine Entscheidung aus Geldnot“ — the conviction came later."
+      },
+      {
+       "prompt": "Was hat den Autor überrascht?",
+       "options": [
+        "Dass es billiger ist",
+        "Dass er Zeit gewinnt",
+        "Dass Carsharing teuer ist",
+        "Dass Freunde ihn kritisieren"
+       ],
+       "answer": 1,
+       "why": "He expected everything to take longer; it does, but reading on the train means the time is not lost."
+      },
+      {
+       "prompt": "Wie beurteilt der Autor Menschen auf dem Land ohne Auto?",
+       "options": [
+        "Sie sind Vorbilder",
+        "Sie sind eingesperrt",
+        "Sie sind umweltbewusst",
+        "Sie sind selbst schuld"
+       ],
+       "answer": 1,
+       "why": "„nicht umweltbewusst, sondern eingesperrt“ — the sentence says it directly."
+      },
+      {
+       "prompt": "Wie bezeichnet der Autor seine eigene Entscheidung am Ende?",
+       "options": [
+        "Als Leistung",
+        "Als Privileg",
+        "Als Fehler",
+        "Als Vorbild"
+       ],
+       "answer": 1,
+       "why": "„Sie ist ein Privileg, keine Leistung.“"
+      }
+     ]
+    },
+    {
+     "id": "l3",
+     "title": "Kurznachrichten",
+     "text": "Ab dem 1. April gelten in der Innenstadt neue Parkgebühren. Die erste halbe Stunde bleibt kostenlos, danach steigt der Tarif deutlich schneller als bisher. Die Stadt begründet die Änderung mit dem Ziel, Kurzbesuche zu erleichtern und Dauerparken zu verteuern. Anwohner mit Parkausweis sind nicht betroffen. Wer sein Auto länger als vier Stunden abstellen möchte, wird auf die Parkhäuser am Rand verwiesen, deren Tagestarif unverändert bleibt.",
+     "questions": [
+      {
+       "prompt": "Wer zahlt nach der Änderung mehr?",
+       "options": [
+        "Alle Autofahrer",
+        "Wer kurz parkt",
+        "Wer lange parkt",
+        "Anwohner"
+       ],
+       "answer": 2,
+       "why": "Short visits stay cheap (first half hour free); the tariff rises faster for long stays."
+      },
+      {
+       "prompt": "Was ändert sich für Anwohner mit Parkausweis?",
+       "options": [
+        "Sie zahlen mehr",
+        "Sie zahlen weniger",
+        "Nichts",
+        "Sie müssen ins Parkhaus"
+       ],
+       "answer": 2,
+       "why": "„Anwohner mit Parkausweis sind nicht betroffen.“"
+      }
+     ]
+    }
+   ],
+   "hoeren": [
+    {
+     "id": "h1",
+     "title": "Ansage am Bahnhof",
+     "transcript": "Sehr geehrte Fahrgäste am Gleis 7. Der Regionalexpress nach Kassel, planmäßige Abfahrt 14 Uhr 22, verspätet sich um voraussichtlich 25 Minuten. Grund dafür ist eine Signalstörung bei Marburg. Reisende nach Gießen nutzen bitte den Zug auf Gleis 3, der um 14 Uhr 30 abfährt und in Gießen Anschluss hat. Wir bitten die Verspätung zu entschuldigen.",
+     "questions": [
+      {
+       "prompt": "Wie lange verspätet sich der Zug nach Kassel?",
+       "options": [
+        "12 Minuten",
+        "22 Minuten",
+        "25 Minuten",
+        "30 Minuten"
+       ],
+       "answer": 2,
+       "why": "„um voraussichtlich 25 Minuten“."
+      },
+      {
+       "prompt": "Was sollen Reisende nach Gießen tun?",
+       "options": [
+        "Warten",
+        "Gleis 3 nehmen",
+        "Einen Bus nehmen",
+        "Am Schalter fragen"
+       ],
+       "answer": 1,
+       "why": "They are told to take the train on platform 3 at 14:30."
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "title": "Zwei Kollegen",
+     "transcript": "— Du, hast du eigentlich schon die Schulung nächste Woche eingetragen?\n— Welche Schulung denn?\n— Die zum neuen Abrechnungssystem. Dienstag und Mittwoch, jeweils von neun bis eins.\n— Oh nein, Dienstag geht bei mir gar nicht, da bin ich beim Kunden in Stuttgart. Kann man das nachholen?\n— Ich glaube schon. Frag mal bei Frau Berger nach, die organisiert das. Sie hat gesagt, im Juni gibt es noch einen zweiten Termin.\n— Gut, dann schreibe ich ihr gleich. Danke dir.",
+     "questions": [
+      {
+       "prompt": "Worum geht es in dem Gespräch?",
+       "options": [
+        "Um einen Kundenbesuch",
+        "Um eine Schulung",
+        "Um einen Urlaub",
+        "Um eine Abrechnung"
+       ],
+       "answer": 1,
+       "why": "The whole exchange is about signing up for the training course."
+      },
+      {
+       "prompt": "Warum kann der Kollege am Dienstag nicht?",
+       "options": [
+        "Er ist krank",
+        "Er hat Urlaub",
+        "Er ist beim Kunden",
+        "Er hat eine andere Schulung"
+       ],
+       "answer": 2,
+       "why": "„da bin ich beim Kunden in Stuttgart“."
+      },
+      {
+       "prompt": "Was soll er tun?",
+       "options": [
+        "Frau Berger fragen",
+        "Absagen",
+        "Früher kommen",
+        "Einen Kollegen schicken"
+       ],
+       "answer": 0,
+       "why": "He is told to ask Frau Berger, who organises it."
+      }
+     ]
+    }
+   ],
+   "schreiben": [
+    {
+     "id": "s1",
+     "task": "Ein Freund aus Österreich möchte für ein halbes Jahr in Ihre Stadt ziehen und fragt Sie um Rat. Schreiben Sie ihm eine E-Mail (mindestens 80 Wörter). Gehen Sie auf drei Punkte ein: wie man eine Wohnung findet, was das Leben ungefähr kostet, und was er auf keinen Fall verpassen sollte.",
+     "minWords": 80,
+     "model": "Hallo Lukas,\n\nschön, dass du wirklich herkommst! Ich freue mich schon darauf.\n\nZur Wohnung: Schau am besten in den lokalen Facebook-Gruppen, nicht nur auf den großen Portalen. Die guten WG-Zimmer werden hier fast nie öffentlich ausgeschrieben, sondern über Bekannte weitergegeben. Ich frage auch mal herum.\n\nWas die Kosten angeht: Für ein Zimmer in einer WG zahlst du zwischen 400 und 500 Euro warm. Essen und Nahverkehr sind günstiger als bei euch, Restaurants dafür ungefähr gleich teuer. Mit 900 Euro im Monat kommst du gut zurecht.\n\nUnbedingt machen musst du eine Wanderung am Fluss entlang, am besten im Oktober, wenn die Bäume sich färben. Und der Wochenmarkt am Samstag ist besser als jeder Supermarkt.\n\nSag Bescheid, wann du kommst — ich hole dich vom Bahnhof ab.\n\nLiebe Grüße\nAnna",
+     "structures": [
+      "Alle drei Punkte werden getrennt und vollständig behandelt.",
+      "Angemessene Anrede und Grußformel für einen Freund (du, Liebe Grüße).",
+      "Nebensätze mit dass, wenn, wann statt nur Hauptsätzen.",
+      "Konkrete Zahlen statt vager Angaben — das erwarten die Prüfer."
+     ]
+    }
+   ],
+   "sprechen": [
+    {
+     "id": "sp1",
+     "task": "Teil 1 — Gemeinsam planen: Ein Freund kommt für ein Wochenende zu Besuch. Planen Sie zusammen, was Sie unternehmen. Sprechen Sie über Vorschläge, Kosten und Zeiten und einigen Sie sich.",
+     "minutes": 3
+    },
+    {
+     "id": "sp2",
+     "task": "Teil 2 — Präsentation: Stellen Sie ein Thema vor, das Ihnen wichtig ist (z. B. ein Hobby, eine Veränderung in Ihrem Leben, eine Nachricht, die Sie beschäftigt hat). Beschreiben Sie die Situation, berichten Sie von Ihren eigenen Erfahrungen und geben Sie Ihre Meinung.",
+     "minutes": 4
+    }
+   ]
+  },
+  {
+   "id": "b1-2",
+   "level": "B1",
+   "title": "Modellsatz B1 · 2",
+   "minutes": {
+    "lesen": 65,
+    "hoeren": 40,
+    "schreiben": 60,
+    "sprechen": 15
+   },
+   "lesen": [
+    {
+     "id": "l1",
+     "title": "Anzeigen",
+     "text": "A) Volkshochschule: Kurs „Deutsch für den Beruf“, dienstags 18–20 Uhr, ab Februar, 12 Termine, Anmeldung bis Ende Januar.\n\nB) Sportverein sucht ehrenamtliche Trainerinnen für die Kinderabteilung. Erfahrung erwünscht, Ausbildung wird bezahlt.\n\nC) Privater Deutschunterricht, Muttersprachlerin, flexible Zeiten, auch online, Schwerpunkt Aussprache und freies Sprechen.\n\nD) Lerngruppe sucht Mitglieder: Wir treffen uns samstags in der Bibliothek und bereiten uns gemeinsam auf die B2-Prüfung vor. Kostenlos.",
+     "questions": [
+      {
+       "prompt": "Sie arbeiten unregelmäßig und können sich nicht auf einen festen Abend festlegen.",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 2,
+       "why": "C offers flexible times; A is fixed to Tuesday evenings."
+      },
+      {
+       "prompt": "Sie möchten kostenlos üben und andere Lernende treffen.",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 3,
+       "why": "D is free and explicitly a study group."
+      },
+      {
+       "prompt": "Sie möchten Ihre Aussprache verbessern.",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 2,
+       "why": "Only C names pronunciation as a focus."
+      }
+     ]
+    },
+    {
+     "id": "l2",
+     "title": "Ein Leserbrief",
+     "text": "Ihr Artikel über das Homeoffice hat mich geärgert, und zwar aus einem Grund, den Sie gar nicht erwähnen. Sie schreiben ausführlich über gesparte Fahrzeit und über Kinderbetreuung. Beides stimmt. Was fehlt, ist die Wohnung.\n\nIch bin Softwareentwicklerin und arbeite seit vier Jahren überwiegend zu Hause. Mein Arbeitsplatz ist die Ecke im Schlafzimmer, weil ich mir in dieser Stadt kein Arbeitszimmer leisten kann. Das war anfangs eine Notlösung und ist längst ein Dauerzustand. Abends sitze ich zwei Meter von dem Schreibtisch entfernt, an dem ich acht Stunden gearbeitet habe.\n\nWer über Homeoffice diskutiert, diskutiert deshalb immer auch über Quadratmeter. Kolleginnen mit Haus und Garten schwärmen; Kolleginnen in Zweizimmerwohnungen schweigen meistens. Solange das so bleibt, ist Homeoffice keine Freiheit, sondern eine Verlagerung von Kosten vom Unternehmen zu den Beschäftigten.",
+     "questions": [
+      {
+       "prompt": "Was kritisiert die Schreiberin am Artikel?",
+       "options": [
+        "Er sei zu lang",
+        "Er ignoriere die Wohnsituation",
+        "Er sei technisch falsch",
+        "Er sei zu negativ"
+       ],
+       "answer": 1,
+       "why": "Her whole point is that the article never mentions the flat."
+      },
+      {
+       "prompt": "Wo arbeitet sie?",
+       "options": [
+        "In einem Arbeitszimmer",
+        "In der Küche",
+        "Im Schlafzimmer",
+        "Im Büro"
+       ],
+       "answer": 2,
+       "why": "„die Ecke im Schlafzimmer“."
+      },
+      {
+       "prompt": "Was meint sie mit „Verlagerung von Kosten“?",
+       "options": [
+        "Die Firma spart Bürofläche auf Kosten der Angestellten",
+        "Die Angestellten sparen Fahrtkosten",
+        "Die Stadt spart Verkehrskosten",
+        "Die Mieten sinken"
+       ],
+       "answer": 0,
+       "why": "The company saves office space; the employee pays for the square metres at home."
+      },
+      {
+       "prompt": "Wer schwärmt laut Text vom Homeoffice?",
+       "options": [
+        "Alle Kollegen",
+        "Kollegen mit viel Platz",
+        "Junge Kollegen",
+        "Vorgesetzte"
+       ],
+       "answer": 1,
+       "why": "„Kolleginnen mit Haus und Garten schwärmen“."
+      }
+     ]
+    }
+   ],
+   "hoeren": [
+    {
+     "id": "h1",
+     "title": "Nachricht auf der Mailbox",
+     "transcript": "Hallo Sabine, hier ist Tom. Du, es hat sich was geändert: Der Tisch für Samstag ist erst ab halb neun frei, nicht schon um sieben. Ich habe trotzdem reserviert, weil das Restaurant sonst komplett ausgebucht war. Wenn dir das zu spät ist, sag Bescheid, dann suche ich was anderes. Ansonsten treffen wir uns um Viertel nach acht direkt davor. Ruf mich bitte bis morgen Mittag zurück.",
+     "questions": [
+      {
+       "prompt": "Wann ist der Tisch frei?",
+       "options": [
+        "Um sieben",
+        "Um acht",
+        "Um halb neun",
+        "Um neun"
+       ],
+       "answer": 2,
+       "why": "„erst ab halb neun frei“."
+      },
+      {
+       "prompt": "Warum hat Tom trotzdem reserviert?",
+       "options": [
+        "Es war günstiger",
+        "Es war sonst ausgebucht",
+        "Sabine wollte es so",
+        "Es war näher"
+       ],
+       "answer": 1,
+       "why": "„weil das Restaurant sonst komplett ausgebucht war“."
+      },
+      {
+       "prompt": "Bis wann soll Sabine zurückrufen?",
+       "options": [
+        "Bis heute Abend",
+        "Bis morgen Mittag",
+        "Bis Samstag",
+        "Bis Freitag"
+       ],
+       "answer": 1,
+       "why": "„bis morgen Mittag“."
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "title": "Radiobeitrag",
+     "transcript": "Zum Schluss noch eine Meldung für alle Gartenbesitzer in der Region. Wegen der anhaltenden Trockenheit gilt ab Montag ein Bewässerungsverbot zwischen zehn und achtzehn Uhr. Wer gießen möchte, darf das nur früh morgens oder spät abends tun. Ausgenommen sind Gemüsebeete und junge Bäume, die weiterhin jederzeit gegossen werden dürfen. Wer sich nicht daran hält, muss mit einem Bußgeld von bis zu fünfhundert Euro rechnen. Die Regel gilt zunächst bis Ende August.",
+     "questions": [
+      {
+       "prompt": "Wann darf man nicht gießen?",
+       "options": [
+        "Morgens",
+        "Zwischen zehn und achtzehn Uhr",
+        "Abends",
+        "Am Wochenende"
+       ],
+       "answer": 1,
+       "why": "The ban runs from ten to six."
+      },
+      {
+       "prompt": "Was ist ausgenommen?",
+       "options": [
+        "Rasen",
+        "Blumen",
+        "Gemüse und junge Bäume",
+        "Nichts"
+       ],
+       "answer": 2,
+       "why": "„Ausgenommen sind Gemüsebeete und junge Bäume“."
+      },
+      {
+       "prompt": "Wie lange gilt die Regel?",
+       "options": [
+        "Bis Ende Juli",
+        "Bis Ende August",
+        "Bis Ende September",
+        "Unbefristet"
+       ],
+       "answer": 1,
+       "why": "„zunächst bis Ende August“."
+      }
+     ]
+    }
+   ],
+   "schreiben": [
+    {
+     "id": "s1",
+     "task": "Sie haben online ein Gerät gekauft, das nach zwei Wochen nicht mehr funktioniert. Schreiben Sie eine E-Mail an den Kundenservice (mindestens 80 Wörter): beschreiben Sie das Problem, sagen Sie, was Sie bereits versucht haben, und fordern Sie eine konkrete Lösung.",
+     "minWords": 80,
+     "model": "Sehr geehrte Damen und Herren,\n\nam 3. April habe ich bei Ihnen einen Wasserkocher bestellt (Bestellnummer 48-2291). Seit vorgestern schaltet sich das Gerät nach etwa dreißig Sekunden von selbst ab, ohne dass das Wasser kocht.\n\nIch habe bereits alles versucht, was in der Anleitung steht: Ich habe das Gerät entkalkt, an einer anderen Steckdose getestet und den Deckel auf festen Sitz geprüft. Am Problem hat sich dadurch nichts geändert.\n\nDa das Gerät erst zwei Wochen alt ist, bitte ich Sie um einen Austausch. Sollte das nicht möglich sein, möchte ich vom Kauf zurücktreten und den Kaufpreis erstattet bekommen.\n\nBitte teilen Sie mir bis zum 20. April mit, wie Sie weiter vorgehen möchten.\n\nMit freundlichen Grüßen\nMarek Adamczyk",
+     "structures": [
+      "Formelle Anrede und Grußformel, durchgehend Sie.",
+      "Konkrete Angaben: Datum, Bestellnummer, Frist. Prüfer achten darauf.",
+      "Alle drei geforderten Punkte klar getrennt.",
+      "Konjunktiv II für die höfliche Forderung: „bitte ich Sie“, „möchte ich“, „Sollte das nicht möglich sein“."
+     ]
+    }
+   ],
+   "sprechen": [
+    {
+     "id": "sp1",
+     "task": "Teil 1 — Gemeinsam planen: Ihre Abteilung verabschiedet eine Kollegin. Planen Sie zu zweit die Feier: Ort, Zeitpunkt, Geschenk und wer was übernimmt.",
+     "minutes": 3
+    },
+    {
+     "id": "sp2",
+     "task": "Teil 2 — Präsentation: Berichten Sie über eine Entscheidung, die Sie im letzten Jahr getroffen haben. Beschreiben Sie die Situation, erklären Sie Ihre Gründe und sagen Sie, ob Sie sie heute wieder so treffen würden.",
+     "minutes": 4
+    }
+   ]
+  },
+  {
+   "id": "b2-1",
+   "level": "B2",
+   "title": "Modellsatz B2 · 1",
+   "minutes": {
+    "lesen": 65,
+    "hoeren": 40,
+    "schreiben": 75,
+    "sprechen": 15
+   },
+   "lesen": [
+    {
+     "id": "l1",
+     "title": "Kommentar: Die Vier-Tage-Woche",
+     "text": "Kaum eine arbeitspolitische Forderung wird derzeit so einhellig begrüßt wie die Vier-Tage-Woche — und kaum eine wird so selten zu Ende gedacht. Die Studienlage ist dabei durchaus ermutigend: In mehreren Pilotprojekten blieb die Produktivität konstant, während Krankheitstage zurückgingen. Wer daraus jedoch ableitet, das Modell sei branchenübergreifend übertragbar, verwechselt eine Stichprobe mit einem Beweis.\n\nAuffällig ist nämlich, welche Betriebe an solchen Versuchen teilnehmen. Es sind fast ausnahmslos Unternehmen aus dem Dienstleistungs- und IT-Bereich, in denen Arbeit ohnehin projektförmig organisiert ist und in denen sich Leerlauf verdichten lässt. Wo hingegen eine Maschine bedient oder ein Patient versorgt werden muss, lässt sich Arbeitszeit nicht verdichten, sondern nur verteilen — und dafür braucht es Personal, das auf dem Arbeitsmarkt schlicht nicht vorhanden ist.\n\nDamit ist die Vier-Tage-Woche keineswegs erledigt. Sie ist nur kein allgemeines Rezept, sondern eine Option, deren Voraussetzungen man benennen sollte, statt sie zu verschweigen. Wer sie als universelle Lösung verkauft, riskiert, dass sie am ersten Krankenhaus scheitert und danach als gescheitert gilt.",
+     "questions": [
+      {
+       "prompt": "Wie beurteilt der Autor die vorliegenden Studien?",
+       "options": [
+        "Als methodisch wertlos",
+        "Als ermutigend, aber nicht verallgemeinerbar",
+        "Als eindeutigen Beweis",
+        "Als bewusst manipuliert"
+       ],
+       "answer": 1,
+       "why": "„durchaus ermutigend“ but he warns against mistaking a sample for proof."
+      },
+      {
+       "prompt": "Was ist an den teilnehmenden Betrieben auffällig?",
+       "options": [
+        "Sie sind besonders groß",
+        "Sie kommen fast nur aus Dienstleistung und IT",
+        "Sie zahlen überdurchschnittlich",
+        "Sie sind staatlich"
+       ],
+       "answer": 1,
+       "why": "„fast ausnahmslos Unternehmen aus dem Dienstleistungs- und IT-Bereich“."
+      },
+      {
+       "prompt": "Warum funktioniert das Modell in der Pflege schlechter?",
+       "options": [
+        "Die Löhne sind zu niedrig",
+        "Arbeitszeit lässt sich dort nicht verdichten",
+        "Die Beschäftigten wollen es nicht",
+        "Es ist gesetzlich verboten"
+       ],
+       "answer": 1,
+       "why": "Work there can only be redistributed, not compressed — and that needs staff who do not exist."
+      },
+      {
+       "prompt": "Was befürchtet der Autor am Ende?",
+       "options": [
+        "Dass das Modell zu teuer wird",
+        "Dass es als gescheitert gilt, wenn es überall versprochen wird",
+        "Dass niemand es ausprobiert",
+        "Dass die Gewerkschaften es blockieren"
+       ],
+       "answer": 1,
+       "why": "Overselling it risks a single failure discrediting the whole idea."
+      },
+      {
+       "prompt": "Welche Haltung nimmt der Autor insgesamt ein?",
+       "options": [
+        "Ablehnend",
+        "Differenziert befürwortend",
+        "Uneingeschränkt begeistert",
+        "Gleichgültig"
+       ],
+       "answer": 1,
+       "why": "„keineswegs erledigt … nur kein allgemeines Rezept“ — supportive with stated conditions."
+      }
+     ]
+    },
+    {
+     "id": "l2",
+     "title": "Meinungen zum Thema Ehrenamt",
+     "text": "A) Frau Kessler: Ohne Ehrenamt bräche in diesem Land die Hälfte des kulturellen Lebens zusammen. Das ist keine Schwäche, sondern ein Zeichen von Stärke. Menschen tun freiwillig, was kein Markt organisieren könnte.\n\nB) Herr Doblinger: Ich engagiere mich seit zwanzig Jahren, aber ich beobachte mit Sorge, dass der Staat sich zunehmend auf uns verlässt. Was Pflichtaufgabe sein müsste, wird als bürgerschaftliches Engagement gelobt und dann nicht mehr finanziert.\n\nC) Frau Otu: Man muss es sich leisten können. Ehrenamt setzt Zeit voraus, und Zeit ist ungleich verteilt. Dass in den Vereinsvorständen fast nur Menschen mit sicheren Einkommen sitzen, ist kein Zufall.\n\nD) Herr Bremer: Mir hat das Ehrenamt beruflich mehr gebracht als jede Weiterbildung. Ich habe dort Verantwortung übernommen, lange bevor mir jemand im Betrieb welche zugetraut hätte.",
+     "questions": [
+      {
+       "prompt": "Wer warnt davor, dass der Staat sich zurückzieht?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 1,
+       "why": "Doblinger's concern is exactly that."
+      },
+      {
+       "prompt": "Wer thematisiert soziale Ungleichheit?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 2,
+       "why": "Otu: time is unequally distributed."
+      },
+      {
+       "prompt": "Wer nennt einen persönlichen Nutzen?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 3,
+       "why": "Bremer gained responsibility and career benefit."
+      },
+      {
+       "prompt": "Wer bewertet das Ehrenamt uneingeschränkt positiv?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 0,
+       "why": "Kessler alone frames it as strength with no reservation."
+      }
+     ]
+    }
+   ],
+   "hoeren": [
+    {
+     "id": "h1",
+     "title": "Interview mit einer Verkehrsplanerin",
+     "transcript": "— Frau Reinhardt, Sie haben die Umgestaltung der Innenstadt begleitet. Was war die größte Überraschung?\n— Ehrlich gesagt: wie wenig der Widerstand mit den tatsächlichen Zahlen zu tun hatte. Die Geschäftsleute waren überzeugt, dass achtzig Prozent ihrer Kunden mit dem Auto kommen. Wir haben nachgezählt: Es waren zweiundzwanzig.\n— Und hat sich die Haltung dann geändert?\n— Nur teilweise. Zahlen überzeugen selten jemanden, der eine Erfahrung gemacht hat. Was geholfen hat, war der Probebetrieb. Wir haben die Sperrung für sechs Monate befristet, und danach wollte kaum jemand zurück.\n— Würden Sie das anderen Städten empfehlen?\n— Unbedingt, aber mit einer Einschränkung: Ein Provisorium muss auch wirklich reversibel sein. Wenn man alles aufreißt und neu pflastert, ist es kein Versuch mehr, sondern eine vollendete Tatsache — und dann ist der Ärger berechtigt.",
+     "questions": [
+      {
+       "prompt": "Was hat Frau Reinhardt überrascht?",
+       "options": [
+        "Wie teuer der Umbau war",
+        "Wie stark Annahmen von den Zahlen abwichen",
+        "Wie schnell es ging",
+        "Wie wenige Kunden kamen"
+       ],
+       "answer": 1,
+       "why": "Traders assumed 80% came by car; the count was 22%."
+      },
+      {
+       "prompt": "Was hat die Meinung am ehesten geändert?",
+       "options": [
+        "Die Zahlen",
+        "Der Probebetrieb",
+        "Die Presse",
+        "Ein Gerichtsurteil"
+       ],
+       "answer": 1,
+       "why": "„Was geholfen hat, war der Probebetrieb.“"
+      },
+      {
+       "prompt": "Welche Einschränkung nennt sie?",
+       "options": [
+        "Es muss billig sein",
+        "Es muss schnell gehen",
+        "Ein Provisorium muss reversibel sein",
+        "Es braucht Fördergeld"
+       ],
+       "answer": 2,
+       "why": "A trial that cannot be undone is not a trial."
+      },
+      {
+       "prompt": "Wie steht sie zu einer Empfehlung an andere Städte?",
+       "options": [
+        "Ablehnend",
+        "Unbedingt, aber mit Bedingung",
+        "Unentschieden",
+        "Nur für Großstädte"
+       ],
+       "answer": 1,
+       "why": "„Unbedingt, aber mit einer Einschränkung“."
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "title": "Vortrag: Schlaf und Lernen",
+     "transcript": "Was im Gedächtnis bleibt, entscheidet sich nicht beim Lernen, sondern danach. Im Tiefschlaf werden die am Tag gebildeten Spuren wiederholt und von einer kurzfristigen in eine langfristige Ablage überführt. Das ist inzwischen gut belegt.\n\nWeniger bekannt ist, dass dieser Prozess selektiv arbeitet. Wer vor dem Schlafen weiß, dass er am nächsten Morgen geprüft wird, behält deutlich mehr — offenbar markiert das Gehirn Inhalte, die es für relevant hält. Die Erwartung selbst beeinflusst also, was konsolidiert wird.\n\nDaraus folgt allerdings nicht, dass Schlaf das Lernen ersetzt. In allen Studien mussten die Teilnehmenden wach gelernt haben, bevor irgendetwas gefestigt werden konnte. Wer die Nacht vor der Prüfung durcharbeitet, spart die Konsolidierung ein und verliert dadurch mehr, als die zusätzlichen Stunden einbringen. Das ist der praktisch wichtigste Befund, und er wird am zuverlässigsten ignoriert.",
+     "questions": [
+      {
+       "prompt": "Wann entscheidet sich laut Vortrag, was behalten wird?",
+       "options": [
+        "Beim Lernen",
+        "Nach dem Lernen im Schlaf",
+        "Bei der Prüfung",
+        "Am Vortag"
+       ],
+       "answer": 1,
+       "why": "„nicht beim Lernen, sondern danach“."
+      },
+      {
+       "prompt": "Was beeinflusst, welche Inhalte konsolidiert werden?",
+       "options": [
+        "Die Uhrzeit",
+        "Die Erwartung einer Prüfung",
+        "Die Raumtemperatur",
+        "Das Alter"
+       ],
+       "answer": 1,
+       "why": "Expecting a test the next morning increases retention."
+      },
+      {
+       "prompt": "Welche Schlussfolgerung zieht der Vortragende?",
+       "options": [
+        "Schlaf ersetzt das Lernen",
+        "Durcharbeiten lohnt sich nicht",
+        "Man sollte vor der Prüfung nicht lernen",
+        "Schlaf ist unwichtig"
+       ],
+       "answer": 1,
+       "why": "Working through the night costs more than the extra hours gain."
+      }
+     ]
+    }
+   ],
+   "schreiben": [
+    {
+     "id": "s1",
+     "task": "In einem Online-Forum wird diskutiert, ob Universitäten Anwesenheitspflicht einführen sollten. Schreiben Sie einen Forumsbeitrag (mindestens 180 Wörter): Nehmen Sie Stellung, führen Sie mindestens zwei Argumente aus und gehen Sie auf einen Gegeneinwand ein.",
+     "minWords": 180,
+     "model": "Die Forderung nach einer Anwesenheitspflicht wird meist mit sinkenden Prüfungsergebnissen begründet. Dieser Zusammenhang ist plausibel, aber er verwechselt Ursache und Wirkung.\n\nDagegen spricht zunächst, dass Anwesenheit und Aufmerksamkeit zweierlei sind. Wer gezwungen wird zu erscheinen, sitzt im Zweifel mit dem Laptop in der letzten Reihe und arbeitet an etwas anderem. Gewonnen ist damit nichts außer einer Statistik. Hinzu kommt, dass eine Pflicht diejenigen am härtesten trifft, die ohnehin am wenigsten Spielraum haben: Studierende mit Nebenjob oder Kind können nicht jede Veranstaltung besuchen, und ihnen fehlt anschließend nicht das Verständnis, sondern die Unterschrift.\n\nNun wird eingewendet, dass ohne Pflicht vor allem schwächere Studierende wegblieben und dadurch weiter zurückfielen. Das ist nicht von der Hand zu weisen. Allerdings lässt sich daraus eher ableiten, dass die Betreuung verbessert werden müsste, als dass die Tür verschlossen gehört. Eine Veranstaltung, die freiwillig gut besucht ist, hat das Problem gar nicht.\n\nMeiner Ansicht nach sollte man deshalb auf Qualität statt auf Kontrolle setzen. Sinnvoll wäre eine Anwesenheitspflicht allenfalls dort, wo sie inhaltlich zwingend ist — im Labor oder im Praktikum. Überall sonst behandelt sie Erwachsene wie Schulkinder und löst kein einziges der Probleme, mit denen sie begründet wird.",
+     "structures": [
+      "Klare Position, zwei ausgeführte Argumente, ein Gegeneinwand, der ernst genommen und dann entkräftet wird — genau die geforderte Struktur.",
+      "Position-1-Konnektoren mit Inversion: „Dagegen spricht“, „Hinzu kommt“, „Allerdings“.",
+      "Passiv und man-Alternative: „wird eingewendet“, „gewonnen ist“, „lässt sich ableiten“.",
+      "Konjunktiv II für die Empfehlung: „müsste“, „wäre“, „sollte“.",
+      "Nominalstil an den richtigen Stellen: „die Forderung nach“, „ohne Pflicht“, „auf Qualität statt auf Kontrolle“."
+     ]
+    }
+   ],
+   "sprechen": [
+    {
+     "id": "sp1",
+     "task": "Teil 1 — Vortrag (ca. 4 Minuten): „Sollten Arbeitgeber die Weiterbildung ihrer Beschäftigten bezahlen?“ Führen Sie in das Thema ein, nennen Sie Vor- und Nachteile, berichten Sie von der Situation in Ihrem Land und schließen Sie mit Ihrer eigenen Meinung.",
+     "minutes": 4
+    },
+    {
+     "id": "sp2",
+     "task": "Teil 2 — Diskussion (ca. 5 Minuten): Reagieren Sie auf Nachfragen zu Ihrem Vortrag, begründen Sie Ihre Position genauer und gehen Sie auf mindestens einen Einwand ein.",
+     "minutes": 5
+    }
+   ]
+  },
+  {
+   "id": "b2-2",
+   "level": "B2",
+   "title": "Modellsatz B2 · 2",
+   "minutes": {
+    "lesen": 65,
+    "hoeren": 40,
+    "schreiben": 75,
+    "sprechen": 15
+   },
+   "lesen": [
+    {
+     "id": "l1",
+     "title": "Essay: Über das Vergessen von Sprachen",
+     "text": "Dass man eine Sprache lernen kann, überrascht niemanden. Dass man sie ebenso zuverlässig wieder verliert, wird selten mitgedacht — obwohl es derselbe Mechanismus ist, nur mit umgekehrtem Vorzeichen.\n\nDer Sprachverlust folgt dabei einer erstaunlich festen Reihenfolge. Zuerst geht die Produktion, dann erst das Verstehen. Wer eine Sprache jahrelang nicht spricht, versteht sie meist noch gut, findet aber die Wörter nicht mehr, wenn er sie braucht. Am längsten hält sich die Aussprache. Es kommt durchaus vor, dass jemand mit tadellosem Akzent radebrecht.\n\nBesonders aufschlussreich sind Fälle von Erstsprachverlust bei Menschen, die als Kinder ausgewandert sind. Ihre Muttersprache ist nicht einfach verschwunden; sie ist überschrieben worden. Setzt man sie unter Hypnose oder in Stresssituationen, tauchen Strukturen wieder auf, von denen die Betroffenen nichts mehr wussten. Vergessen ist demnach seltener eine Löschung als eine Frage des Zugriffs.\n\nFür Lernende folgt daraus eine unbequeme Konsequenz: Der Aufwand endet nicht mit dem Erreichen eines Niveaus. Eine Sprache ist kein Besitz, sondern ein Verhältnis, das gepflegt sein will — was tröstlich klingt, aber bedeutet, dass es nie ganz aufhört.",
+     "questions": [
+      {
+       "prompt": "In welcher Reihenfolge geht Sprache verloren?",
+       "options": [
+        "Aussprache, dann Verstehen",
+        "Produktion, dann Verstehen",
+        "Verstehen, dann Produktion",
+        "Alles gleichzeitig"
+       ],
+       "answer": 1,
+       "why": "„Zuerst geht die Produktion, dann erst das Verstehen.“"
+      },
+      {
+       "prompt": "Was hält sich am längsten?",
+       "options": [
+        "Der Wortschatz",
+        "Die Grammatik",
+        "Die Aussprache",
+        "Das Lesen"
+       ],
+       "answer": 2,
+       "why": "„Am längsten hält sich die Aussprache.“"
+      },
+      {
+       "prompt": "Was zeigen die Fälle von Erstsprachverlust?",
+       "options": [
+        "Die Sprache ist gelöscht",
+        "Die Sprache ist überschrieben, aber zugänglich",
+        "Kinder lernen schneller",
+        "Hypnose hilft beim Lernen"
+       ],
+       "answer": 1,
+       "why": "Structures resurface under stress — a question of access, not deletion."
+      },
+      {
+       "prompt": "Welche Konsequenz zieht der Autor für Lernende?",
+       "options": [
+        "Man sollte früh anfangen",
+        "Der Aufwand hört nie ganz auf",
+        "Man sollte nur eine Sprache lernen",
+        "Niveaus sind unwichtig"
+       ],
+       "answer": 1,
+       "why": "„Eine Sprache ist kein Besitz, sondern ein Verhältnis, das gepflegt sein will.“"
+      },
+      {
+       "prompt": "Wie ist der Ton des letzten Absatzes?",
+       "options": [
+        "Triumphierend",
+        "Nüchtern-ernüchternd",
+        "Zynisch",
+        "Belustigt"
+       ],
+       "answer": 1,
+       "why": "„eine unbequeme Konsequenz“ … „was tröstlich klingt, aber bedeutet“ — sober, slightly deflating."
+      }
+     ]
+    },
+    {
+     "id": "l2",
+     "title": "Vier Stimmen zum Thema Streaming",
+     "text": "A) Ein Musiker: Für mich hat sich nichts verbessert. Ich habe heute mehr Hörer als je zuvor und verdiene weniger als mit dreihundert verkauften CDs. Reichweite ist keine Währung.\n\nB) Eine Hörerin: Ich habe durch Streaming Musik entdeckt, an die ich vorher nie gekommen wäre. Dass ich dafür weniger bezahle als früher für zwei Alben im Jahr, finde ich ehrlich gesagt absurd — im positiven wie im negativen Sinn.\n\nC) Ein Labelbetreiber: Das Problem ist nicht die Technik, sondern der Verteilungsschlüssel. Es wäre ohne Weiteres möglich, das Geld eines Abos an die Künstler auszuschütten, die diese Person tatsächlich gehört hat. Dass es anders läuft, ist eine Entscheidung, keine Naturgesetzlichkeit.\n\nD) Eine Musikwissenschaftlerin: Interessanter als die Vergütung finde ich, was mit dem Hören selbst passiert. Alben werden seltener am Stück gehört, Intros werden kürzer, Songs beginnen sofort mit dem Refrain. Die Form folgt der Abrechnung.",
+     "questions": [
+      {
+       "prompt": "Wer beschreibt eine Veränderung der Musik selbst?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 3,
+       "why": "D: intros shorten, songs open on the chorus."
+      },
+      {
+       "prompt": "Wer hält das Problem für lösbar?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 2,
+       "why": "C: the distribution key is a decision, not a law of nature."
+      },
+      {
+       "prompt": "Wer nennt einen Widerspruch in der eigenen Position?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 1,
+       "why": "B finds paying less absurd „im positiven wie im negativen Sinn“."
+      },
+      {
+       "prompt": "Wer widerspricht der Gleichsetzung von Reichweite und Erfolg?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": 0,
+       "why": "„Reichweite ist keine Währung.“"
+      }
+     ]
+    }
+   ],
+   "hoeren": [
+    {
+     "id": "h1",
+     "title": "Diskussion: Handys an Schulen",
+     "transcript": "— Herr Voss, Sie haben an Ihrer Schule ein Handyverbot eingeführt. Hat es funktioniert?\n— Ja, aber anders als erwartet. Wir hatten mit besseren Noten gerechnet. Die haben sich statistisch kaum verändert. Verändert hat sich die Lautstärke in den Pausen.\n— Wie meinen Sie das?\n— Vorher war es auf dem Hof auffällig still. Alle saßen an ihren Geräten. Nach zwei Wochen war es dort so laut, dass wir zunächst dachten, es gäbe Streit. Es war einfach wieder gesprochen worden.\n— Gab es Widerstand?\n— Von den Eltern, ja, und der war ernst zu nehmen. Viele wollten erreichbar sein. Wir haben deshalb ein Schultelefon eingerichtet, über das jederzeit Kontakt möglich ist. Danach war die Debatte im Wesentlichen beendet.\n— Was würden Sie anderen Schulen raten?\n— Nicht mit Noten zu argumentieren. Diese Erwartung hält der Überprüfung nicht stand, und wenn sie enttäuscht wird, kippt die Stimmung. Argumentieren Sie mit dem, was Sie tatsächlich beobachten.",
+     "questions": [
+      {
+       "prompt": "Was hat sich nach dem Verbot am deutlichsten verändert?",
+       "options": [
+        "Die Noten",
+        "Die Lautstärke in den Pausen",
+        "Die Anwesenheit",
+        "Die Ausstattung"
+       ],
+       "answer": 1,
+       "why": "The playground got noticeably louder — pupils talked again."
+      },
+      {
+       "prompt": "Warum gab es Widerstand von Eltern?",
+       "options": [
+        "Kosten",
+        "Erreichbarkeit",
+        "Datenschutz",
+        "Notendruck"
+       ],
+       "answer": 1,
+       "why": "„Viele wollten erreichbar sein.“"
+      },
+      {
+       "prompt": "Wie wurde der Konflikt gelöst?",
+       "options": [
+        "Ausnahmen für Ältere",
+        "Ein Schultelefon",
+        "Eine Abstimmung",
+        "Gar nicht"
+       ],
+       "answer": 1,
+       "why": "A school phone made contact possible at any time."
+      },
+      {
+       "prompt": "Wovon rät Herr Voss ab?",
+       "options": [
+        "Von einem Verbot",
+        "Davon, mit Noten zu argumentieren",
+        "Von Elternabenden",
+        "Von Ausnahmen"
+       ],
+       "answer": 1,
+       "why": "That expectation does not survive scrutiny and sours the mood when disappointed."
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "title": "Kurzvortrag: Warum Prognosen scheitern",
+     "transcript": "Wenn Prognosen scheitern, liegt das selten an fehlenden Daten. Es liegt fast immer daran, dass ein System auf die Prognose reagiert. Sobald eine Vorhersage bekannt wird, verändert sie das Verhalten der Beteiligten und damit die Bedingungen, unter denen sie erstellt wurde.\n\nDas klassische Beispiel ist der Stau. Eine Verkehrsmeldung, die vor einer Strecke warnt, führt dazu, dass viele ausweichen. Der angekündigte Stau löst sich auf, dafür entsteht ein neuer auf der Ausweichstrecke. Die Meldung war korrekt und wurde gerade dadurch falsch.\n\nDaraus zu folgern, Prognosen seien nutzlos, wäre allerdings voreilig. Sie sind nur keine Beschreibungen der Zukunft, sondern Beschreibungen der Gegenwart unter der Annahme, dass sich nichts ändert. Wer sie so liest, wird selten enttäuscht. Wer sie als Fahrplan liest, regelmäßig.",
+     "questions": [
+      {
+       "prompt": "Woran scheitern Prognosen laut Vortrag meistens?",
+       "options": [
+        "An fehlenden Daten",
+        "Daran, dass das System reagiert",
+        "An schlechten Modellen",
+        "An zu kurzen Zeiträumen"
+       ],
+       "answer": 1,
+       "why": "„dass ein System auf die Prognose reagiert“."
+      },
+      {
+       "prompt": "Was passiert im Stau-Beispiel?",
+       "options": [
+        "Der Stau wird größer",
+        "Der Stau verlagert sich",
+        "Nichts ändert sich",
+        "Die Meldung war falsch"
+       ],
+       "answer": 1,
+       "why": "The predicted jam dissolves and a new one forms on the diversion."
+      },
+      {
+       "prompt": "Wie sollte man Prognosen laut Vortrag lesen?",
+       "options": [
+        "Als Fahrplan",
+        "Als Beschreibung der Gegenwart unter Annahmen",
+        "Als Unterhaltung",
+        "Gar nicht"
+       ],
+       "answer": 1,
+       "why": "„Beschreibungen der Gegenwart unter der Annahme, dass sich nichts ändert“."
+      }
+     ]
+    }
+   ],
+   "schreiben": [
+    {
+     "id": "s1",
+     "task": "Ihre Stadt erwägt, das Zentrum vollständig autofrei zu machen. Schreiben Sie einen Leserbrief an die Lokalzeitung (mindestens 180 Wörter): Nehmen Sie Stellung, führen Sie mindestens zwei Argumente aus und machen Sie einen konkreten Vorschlag.",
+     "minWords": 180,
+     "model": "Mit Interesse habe ich Ihren Bericht über die geplante autofreie Innenstadt gelesen. Die Debatte wird derzeit so geführt, als stünde eine Grundsatzentscheidung an — dabei geht es um Ausgestaltung.\n\nFür das Vorhaben spricht in erster Linie der gewonnene Raum. Wer einmal gesehen hat, wie viel Fläche parkende Autos beanspruchen, versteht sofort, dass es hier nicht um Verzicht geht, sondern um Verteilung. Hinzu kommt, dass die Erreichbarkeit für den Einzelhandel regelmäßig überschätzt wird: Erhebungen aus vergleichbaren Städten zeigen, dass die große Mehrheit der Kundschaft zu Fuß, mit dem Rad oder mit dem Bus kommt.\n\nZu Recht wird allerdings eingewandt, dass nicht alle gleichermaßen mobil sind. Wer schlecht zu Fuß ist oder schwer trägt, kann nicht auf das Rad verwiesen werden. Eine Regelung, die das ignoriert, wird zu Recht scheitern.\n\nIch schlage deshalb vor, das Zentrum nicht vollständig zu sperren, sondern für den Durchgangsverkehr zu schließen und zugleich Liefer-, Anwohner- und Behindertenverkehr ausdrücklich zuzulassen. Ergänzend sollten die Buslinien vor der Umstellung verdichtet werden, nicht danach. Würde man in dieser Reihenfolge vorgehen, ließe sich der größte Teil des Widerstands vermeiden, ohne das Ziel aufzugeben.",
+     "structures": [
+      "Leserbrief-Register: sachlich, ohne Anrede an eine Einzelperson, mit Bezug auf den Artikel im ersten Satz.",
+      "Zwei ausgeführte Argumente plus ein ernst genommener Gegeneinwand.",
+      "Konkreter Vorschlag am Schluss, wie die Aufgabe es verlangt.",
+      "Konjunktiv II für Vorschlag und Hypothese: „sollten“, „Würde man … ließe sich“.",
+      "Passiv und unpersönliche Formen: „wird eingewandt“, „überschätzt wird“, „gesehen hat“."
+     ]
+    }
+   ],
+   "sprechen": [
+    {
+     "id": "sp1",
+     "task": "Teil 1 — Vortrag (ca. 4 Minuten): „Ist es sinnvoll, Kindern schon in der Grundschule eine zweite Fremdsprache beizubringen?“ Führen Sie ein, nennen Sie Vor- und Nachteile, berichten Sie über Ihr eigenes Land und schließen Sie mit einer begründeten Meinung.",
+     "minutes": 4
+    },
+    {
+     "id": "sp2",
+     "task": "Teil 2 — Diskussion (ca. 5 Minuten): Verteidigen Sie Ihre Position gegen Nachfragen, räumen Sie ein, wo Ihr Argument schwach ist, und formulieren Sie einen Kompromiss.",
+     "minutes": 5
+    }
+   ]
+  }
+ ]
+}

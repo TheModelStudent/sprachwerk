@@ -1,0 +1,896 @@
+{
+ "version": "2026-07-26.1",
+ "description": "The Sentence Transform Gym (SPEC §3.7). Every item is one sentence and one OPERATION applied to it. Transformations are the exam-shaped drill because they isolate a single structural change while holding the content fixed — you cannot pass by knowing the vocabulary. The seventh operation, Nominalstil → Verbalstil, is drawn from the 60 pairs already in nominalisation.json rather than duplicated here — 141 authored items plus those 60 is 201 in the gym.",
+ "operations": [
+  {
+   "id": "aktiv-passiv",
+   "label": "Aktiv → Passiv",
+   "instruction": "Schreib den Satz im Passiv.",
+   "why": "The accusative object becomes the subject and the agent drops away unless you keep it with von + Dativ. B2 exams test this constantly because formal German prefers the passive wherever the agent is obvious or irrelevant.",
+   "tag": "verb.passive"
+  },
+  {
+   "id": "passiv-aktiv",
+   "label": "Passiv → Aktiv mit man",
+   "instruction": "Schreib den Satz aktiv mit „man“.",
+   "why": "The reverse direction, and the one that matters in speech: spoken German reaches for man far more often than for a full passive. Being able to go both ways is what makes the passive a choice rather than a hurdle.",
+   "tag": "verb.passive"
+  },
+  {
+   "id": "weil-deshalb",
+   "label": "weil → deshalb",
+   "instruction": "Schreib denselben Inhalt mit „deshalb“.",
+   "why": "Same meaning, opposite word order. weil sends the verb to the end of its clause; deshalb fills the Vorfeld and pushes the subject behind the verb. Swapping the two is the cheapest possible drill for the difference between a conjunction and an adverb.",
+   "tag": "connector.adverbial"
+  },
+  {
+   "id": "praeteritum-perfekt",
+   "label": "Präteritum → Perfekt",
+   "instruction": "Schreib den Satz im Perfekt.",
+   "why": "Spoken German uses the Perfekt where written German uses the Präteritum, so this is a register transformation as much as a tense one. It also forces the auxiliary choice on every single item, which is the fastest way to make haben/sein automatic.",
+   "tag": "verb.perfekt-aux"
+  },
+  {
+   "id": "konjunktiv-hoeflich",
+   "label": "Direkt → höflich (Konjunktiv II)",
+   "instruction": "Formuliere den Satz höflicher.",
+   "why": "Konjunktiv II is the politeness system, not a grammar curiosity. A direct request in German lands harder than the same words in English, and this is the single structure that fixes it.",
+   "tag": "verb.konjunktiv2"
+  },
+  {
+   "id": "direkt-indirekt",
+   "label": "Direkte → indirekte Rede",
+   "instruction": "Gib den Satz in indirekter Rede wieder (Konjunktiv I).",
+   "why": "Recognition-level for B2 and unavoidable in journalism: German news reports what was said in Konjunktiv I precisely to signal that the paper is not vouching for it. Reading a Zeit article without this is guesswork.",
+   "tag": "verb.konjunktiv2"
+  }
+ ],
+ "items": [
+  {
+   "id": "tf001",
+   "operation": "aktiv-passiv",
+   "from": "Der Techniker repariert die Maschine.",
+   "to": "Die Maschine wird repariert."
+  },
+  {
+   "id": "tf002",
+   "operation": "aktiv-passiv",
+   "from": "Man schließt die Tür um sechs.",
+   "to": "Die Tür wird um sechs geschlossen."
+  },
+  {
+   "id": "tf003",
+   "operation": "aktiv-passiv",
+   "from": "Die Firma stellt zehn Leute ein.",
+   "to": "Zehn Leute werden eingestellt."
+  },
+  {
+   "id": "tf004",
+   "operation": "aktiv-passiv",
+   "from": "Der Arzt untersucht den Patienten.",
+   "to": "Der Patient wird untersucht."
+  },
+  {
+   "id": "tf005",
+   "operation": "aktiv-passiv",
+   "from": "Man renoviert das Gebäude.",
+   "to": "Das Gebäude wird renoviert."
+  },
+  {
+   "id": "tf006",
+   "operation": "aktiv-passiv",
+   "from": "Die Stadt baut eine neue Brücke.",
+   "to": "Eine neue Brücke wird gebaut."
+  },
+  {
+   "id": "tf007",
+   "operation": "aktiv-passiv",
+   "from": "Der Lehrer korrigiert die Arbeiten.",
+   "to": "Die Arbeiten werden korrigiert."
+  },
+  {
+   "id": "tf008",
+   "operation": "aktiv-passiv",
+   "from": "Man verkauft hier frisches Brot.",
+   "to": "Hier wird frisches Brot verkauft."
+  },
+  {
+   "id": "tf009",
+   "operation": "aktiv-passiv",
+   "from": "Die Regierung beschließt das Gesetz.",
+   "to": "Das Gesetz wird beschlossen."
+  },
+  {
+   "id": "tf010",
+   "operation": "aktiv-passiv",
+   "from": "Der Kellner bringt die Rechnung.",
+   "to": "Die Rechnung wird gebracht."
+  },
+  {
+   "id": "tf011",
+   "operation": "aktiv-passiv",
+   "from": "Man informiert die Kunden per Mail.",
+   "to": "Die Kunden werden per Mail informiert."
+  },
+  {
+   "id": "tf012",
+   "operation": "aktiv-passiv",
+   "from": "Die Polizei sperrt die Straße.",
+   "to": "Die Straße wird gesperrt."
+  },
+  {
+   "id": "tf013",
+   "operation": "aktiv-passiv",
+   "from": "Der Autor schrieb das Buch 1998.",
+   "to": "Das Buch wurde 1998 geschrieben."
+  },
+  {
+   "id": "tf014",
+   "operation": "aktiv-passiv",
+   "from": "Man hat den Antrag abgelehnt.",
+   "to": "Der Antrag ist abgelehnt worden."
+  },
+  {
+   "id": "tf015",
+   "operation": "aktiv-passiv",
+   "from": "Die Kollegen haben das Problem gelöst.",
+   "to": "Das Problem ist gelöst worden."
+  },
+  {
+   "id": "tf016",
+   "operation": "aktiv-passiv",
+   "from": "Man muss das Formular unterschreiben.",
+   "to": "Das Formular muss unterschrieben werden."
+  },
+  {
+   "id": "tf017",
+   "operation": "aktiv-passiv",
+   "from": "Man kann den Fehler leicht beheben.",
+   "to": "Der Fehler kann leicht behoben werden."
+  },
+  {
+   "id": "tf018",
+   "operation": "aktiv-passiv",
+   "from": "Man sollte die Regeln ändern.",
+   "to": "Die Regeln sollten geändert werden."
+  },
+  {
+   "id": "tf019",
+   "operation": "aktiv-passiv",
+   "from": "Man darf hier nicht parken.",
+   "to": "Hier darf nicht geparkt werden."
+  },
+  {
+   "id": "tf020",
+   "operation": "aktiv-passiv",
+   "from": "Der Chef hat die Entscheidung getroffen.",
+   "to": "Die Entscheidung ist vom Chef getroffen worden."
+  },
+  {
+   "id": "tf021",
+   "operation": "aktiv-passiv",
+   "from": "Die Studenten diskutieren das Thema.",
+   "to": "Das Thema wird diskutiert."
+  },
+  {
+   "id": "tf022",
+   "operation": "aktiv-passiv",
+   "from": "Man serviert das Essen um acht.",
+   "to": "Das Essen wird um acht serviert."
+  },
+  {
+   "id": "tf023",
+   "operation": "aktiv-passiv",
+   "from": "Der Verlag veröffentlicht den Roman.",
+   "to": "Der Roman wird veröffentlicht."
+  },
+  {
+   "id": "tf024",
+   "operation": "aktiv-passiv",
+   "from": "Man prüft alle Unterlagen sorgfältig.",
+   "to": "Alle Unterlagen werden sorgfältig geprüft."
+  },
+  {
+   "id": "tf025",
+   "operation": "aktiv-passiv",
+   "from": "Die Werkstatt wechselt die Reifen.",
+   "to": "Die Reifen werden gewechselt."
+  },
+  {
+   "id": "tf026",
+   "operation": "aktiv-passiv",
+   "from": "Man begrüßte die Gäste herzlich.",
+   "to": "Die Gäste wurden herzlich begrüßt."
+  },
+  {
+   "id": "tf027",
+   "operation": "aktiv-passiv",
+   "from": "Die Kommission lehnte den Vorschlag ab.",
+   "to": "Der Vorschlag wurde abgelehnt."
+  },
+  {
+   "id": "tf028",
+   "operation": "aktiv-passiv",
+   "from": "Man hat die Ergebnisse veröffentlicht.",
+   "to": "Die Ergebnisse sind veröffentlicht worden."
+  },
+  {
+   "id": "tf029",
+   "operation": "aktiv-passiv",
+   "from": "Die Universität vergibt zehn Stipendien.",
+   "to": "Zehn Stipendien werden vergeben."
+  },
+  {
+   "id": "tf030",
+   "operation": "aktiv-passiv",
+   "from": "Man repariert das Dach im Frühling.",
+   "to": "Das Dach wird im Frühling repariert."
+  },
+  {
+   "id": "tf031",
+   "operation": "aktiv-passiv",
+   "from": "Die Bank überweist das Geld morgen.",
+   "to": "Das Geld wird morgen überwiesen."
+  },
+  {
+   "id": "tf032",
+   "operation": "aktiv-passiv",
+   "from": "Man sammelt den Müll dienstags.",
+   "to": "Der Müll wird dienstags gesammelt."
+  },
+  {
+   "id": "tf033",
+   "operation": "aktiv-passiv",
+   "from": "Der Verein organisiert das Fest.",
+   "to": "Das Fest wird organisiert."
+  },
+  {
+   "id": "tf034",
+   "operation": "aktiv-passiv",
+   "from": "Man hat die Preise erhöht.",
+   "to": "Die Preise sind erhöht worden."
+  },
+  {
+   "id": "tf035",
+   "operation": "passiv-aktiv",
+   "from": "Die Rechnung wird bezahlt.",
+   "to": "Man bezahlt die Rechnung."
+  },
+  {
+   "id": "tf036",
+   "operation": "passiv-aktiv",
+   "from": "Das Formular wird geprüft.",
+   "to": "Man prüft das Formular."
+  },
+  {
+   "id": "tf037",
+   "operation": "passiv-aktiv",
+   "from": "Hier wird nicht geraucht.",
+   "to": "Hier raucht man nicht."
+  },
+  {
+   "id": "tf038",
+   "operation": "passiv-aktiv",
+   "from": "Die Tür wird um zehn geschlossen.",
+   "to": "Man schließt die Tür um zehn."
+  },
+  {
+   "id": "tf039",
+   "operation": "passiv-aktiv",
+   "from": "Deutsch wird in Österreich gesprochen.",
+   "to": "In Österreich spricht man Deutsch."
+  },
+  {
+   "id": "tf040",
+   "operation": "passiv-aktiv",
+   "from": "Das Paket wurde gestern geliefert.",
+   "to": "Man lieferte das Paket gestern."
+  },
+  {
+   "id": "tf041",
+   "operation": "passiv-aktiv",
+   "from": "Die Fenster werden jeden Monat geputzt.",
+   "to": "Man putzt die Fenster jeden Monat."
+  },
+  {
+   "id": "tf042",
+   "operation": "passiv-aktiv",
+   "from": "Der Termin ist verschoben worden.",
+   "to": "Man hat den Termin verschoben."
+  },
+  {
+   "id": "tf043",
+   "operation": "passiv-aktiv",
+   "from": "Das Gerät muss ausgeschaltet werden.",
+   "to": "Man muss das Gerät ausschalten."
+  },
+  {
+   "id": "tf044",
+   "operation": "passiv-aktiv",
+   "from": "Die Karten können online gekauft werden.",
+   "to": "Man kann die Karten online kaufen."
+  },
+  {
+   "id": "tf045",
+   "operation": "passiv-aktiv",
+   "from": "Das Problem wird oft unterschätzt.",
+   "to": "Man unterschätzt das Problem oft."
+  },
+  {
+   "id": "tf046",
+   "operation": "passiv-aktiv",
+   "from": "Die Straße wird im Sommer repariert.",
+   "to": "Man repariert die Straße im Sommer."
+  },
+  {
+   "id": "tf047",
+   "operation": "passiv-aktiv",
+   "from": "Hier wird viel gearbeitet.",
+   "to": "Hier arbeitet man viel."
+  },
+  {
+   "id": "tf048",
+   "operation": "passiv-aktiv",
+   "from": "Die Ergebnisse werden nächste Woche bekannt gegeben.",
+   "to": "Man gibt die Ergebnisse nächste Woche bekannt."
+  },
+  {
+   "id": "tf049",
+   "operation": "passiv-aktiv",
+   "from": "Der Antrag wurde zu spät eingereicht.",
+   "to": "Man reichte den Antrag zu spät ein."
+  },
+  {
+   "id": "tf050",
+   "operation": "passiv-aktiv",
+   "from": "Das Buch wird in zehn Sprachen übersetzt.",
+   "to": "Man übersetzt das Buch in zehn Sprachen."
+  },
+  {
+   "id": "tf051",
+   "operation": "passiv-aktiv",
+   "from": "Die Regeln werden selten befolgt.",
+   "to": "Man befolgt die Regeln selten."
+  },
+  {
+   "id": "tf052",
+   "operation": "passiv-aktiv",
+   "from": "Das Museum wird renoviert.",
+   "to": "Man renoviert das Museum."
+  },
+  {
+   "id": "tf053",
+   "operation": "passiv-aktiv",
+   "from": "Die Kosten werden geteilt.",
+   "to": "Man teilt die Kosten."
+  },
+  {
+   "id": "tf054",
+   "operation": "passiv-aktiv",
+   "from": "Der Fehler ist schnell gefunden worden.",
+   "to": "Man hat den Fehler schnell gefunden."
+  },
+  {
+   "id": "tf055",
+   "operation": "passiv-aktiv",
+   "from": "Die Wohnung wird nächsten Monat vermietet.",
+   "to": "Man vermietet die Wohnung nächsten Monat."
+  },
+  {
+   "id": "tf056",
+   "operation": "passiv-aktiv",
+   "from": "Über das Thema wird viel diskutiert.",
+   "to": "Über das Thema diskutiert man viel."
+  },
+  {
+   "id": "tf057",
+   "operation": "weil-deshalb",
+   "from": "Ich bleibe zu Hause, weil ich krank bin.",
+   "to": "Ich bin krank. Deshalb bleibe ich zu Hause."
+  },
+  {
+   "id": "tf058",
+   "operation": "weil-deshalb",
+   "from": "Wir nehmen den Zug, weil das Auto kaputt ist.",
+   "to": "Das Auto ist kaputt. Deshalb nehmen wir den Zug."
+  },
+  {
+   "id": "tf059",
+   "operation": "weil-deshalb",
+   "from": "Sie lernt viel, weil die Prüfung schwer ist.",
+   "to": "Die Prüfung ist schwer. Deshalb lernt sie viel."
+  },
+  {
+   "id": "tf060",
+   "operation": "weil-deshalb",
+   "from": "Er kommt später, weil er noch arbeiten muss.",
+   "to": "Er muss noch arbeiten. Deshalb kommt er später."
+  },
+  {
+   "id": "tf061",
+   "operation": "weil-deshalb",
+   "from": "Das Spiel fiel aus, weil es stark regnete.",
+   "to": "Es regnete stark. Deshalb fiel das Spiel aus."
+  },
+  {
+   "id": "tf062",
+   "operation": "weil-deshalb",
+   "from": "Ich rufe dich an, weil ich eine Frage habe.",
+   "to": "Ich habe eine Frage. Deshalb rufe ich dich an."
+  },
+  {
+   "id": "tf063",
+   "operation": "weil-deshalb",
+   "from": "Wir gehen früher, weil der Zug um acht fährt.",
+   "to": "Der Zug fährt um acht. Deshalb gehen wir früher."
+  },
+  {
+   "id": "tf064",
+   "operation": "weil-deshalb",
+   "from": "Sie zieht um, weil die Miete zu hoch ist.",
+   "to": "Die Miete ist zu hoch. Deshalb zieht sie um."
+  },
+  {
+   "id": "tf065",
+   "operation": "weil-deshalb",
+   "from": "Er isst nichts, weil ihm schlecht ist.",
+   "to": "Ihm ist schlecht. Deshalb isst er nichts."
+  },
+  {
+   "id": "tf066",
+   "operation": "weil-deshalb",
+   "from": "Ich kaufe das Ticket, weil es billiger ist.",
+   "to": "Es ist billiger. Deshalb kaufe ich das Ticket."
+  },
+  {
+   "id": "tf067",
+   "operation": "weil-deshalb",
+   "from": "Wir warten hier, weil es draußen kalt ist.",
+   "to": "Es ist draußen kalt. Deshalb warten wir hier."
+  },
+  {
+   "id": "tf068",
+   "operation": "weil-deshalb",
+   "from": "Sie spricht gut Deutsch, weil sie lange hier lebt.",
+   "to": "Sie lebt lange hier. Deshalb spricht sie gut Deutsch."
+  },
+  {
+   "id": "tf069",
+   "operation": "weil-deshalb",
+   "from": "Der Laden schließt, weil zu wenige Kunden kommen.",
+   "to": "Zu wenige Kunden kommen. Deshalb schließt der Laden."
+  },
+  {
+   "id": "tf070",
+   "operation": "weil-deshalb",
+   "from": "Ich nehme das Rad, weil der Bus streikt.",
+   "to": "Der Bus streikt. Deshalb nehme ich das Rad."
+  },
+  {
+   "id": "tf071",
+   "operation": "weil-deshalb",
+   "from": "Er hat abgesagt, weil er keine Zeit hatte.",
+   "to": "Er hatte keine Zeit. Deshalb hat er abgesagt."
+  },
+  {
+   "id": "tf072",
+   "operation": "weil-deshalb",
+   "from": "Wir bleiben länger, weil das Wetter schön ist.",
+   "to": "Das Wetter ist schön. Deshalb bleiben wir länger."
+  },
+  {
+   "id": "tf073",
+   "operation": "weil-deshalb",
+   "from": "Sie schreibt eine Mail, weil niemand ans Telefon geht.",
+   "to": "Niemand geht ans Telefon. Deshalb schreibt sie eine Mail."
+  },
+  {
+   "id": "tf074",
+   "operation": "weil-deshalb",
+   "from": "Ich verstehe das nicht, weil die Erklärung fehlt.",
+   "to": "Die Erklärung fehlt. Deshalb verstehe ich das nicht."
+  },
+  {
+   "id": "tf075",
+   "operation": "praeteritum-perfekt",
+   "from": "Ich fuhr nach Berlin.",
+   "to": "Ich bin nach Berlin gefahren."
+  },
+  {
+   "id": "tf076",
+   "operation": "praeteritum-perfekt",
+   "from": "Sie las das ganze Buch.",
+   "to": "Sie hat das ganze Buch gelesen."
+  },
+  {
+   "id": "tf077",
+   "operation": "praeteritum-perfekt",
+   "from": "Wir blieben zwei Wochen.",
+   "to": "Wir sind zwei Wochen geblieben."
+  },
+  {
+   "id": "tf078",
+   "operation": "praeteritum-perfekt",
+   "from": "Er schrieb einen langen Brief.",
+   "to": "Er hat einen langen Brief geschrieben."
+  },
+  {
+   "id": "tf079",
+   "operation": "praeteritum-perfekt",
+   "from": "Das Kind schlief sofort ein.",
+   "to": "Das Kind ist sofort eingeschlafen."
+  },
+  {
+   "id": "tf080",
+   "operation": "praeteritum-perfekt",
+   "from": "Ich traf ihn am Bahnhof.",
+   "to": "Ich habe ihn am Bahnhof getroffen."
+  },
+  {
+   "id": "tf081",
+   "operation": "praeteritum-perfekt",
+   "from": "Sie ging früh nach Hause.",
+   "to": "Sie ist früh nach Hause gegangen."
+  },
+  {
+   "id": "tf082",
+   "operation": "praeteritum-perfekt",
+   "from": "Wir sprachen lange über das Thema.",
+   "to": "Wir haben lange über das Thema gesprochen."
+  },
+  {
+   "id": "tf083",
+   "operation": "praeteritum-perfekt",
+   "from": "Der Zug kam pünktlich an.",
+   "to": "Der Zug ist pünktlich angekommen."
+  },
+  {
+   "id": "tf084",
+   "operation": "praeteritum-perfekt",
+   "from": "Ich vergaß den Termin.",
+   "to": "Ich habe den Termin vergessen."
+  },
+  {
+   "id": "tf085",
+   "operation": "praeteritum-perfekt",
+   "from": "Er half mir bei der Arbeit.",
+   "to": "Er hat mir bei der Arbeit geholfen."
+  },
+  {
+   "id": "tf086",
+   "operation": "praeteritum-perfekt",
+   "from": "Sie stand um sechs Uhr auf.",
+   "to": "Sie ist um sechs Uhr aufgestanden."
+  },
+  {
+   "id": "tf087",
+   "operation": "praeteritum-perfekt",
+   "from": "Wir aßen im Restaurant.",
+   "to": "Wir haben im Restaurant gegessen."
+  },
+  {
+   "id": "tf088",
+   "operation": "praeteritum-perfekt",
+   "from": "Das Wasser gefror über Nacht.",
+   "to": "Das Wasser ist über Nacht gefroren."
+  },
+  {
+   "id": "tf089",
+   "operation": "praeteritum-perfekt",
+   "from": "Ich nahm den falschen Bus.",
+   "to": "Ich habe den falschen Bus genommen."
+  },
+  {
+   "id": "tf090",
+   "operation": "praeteritum-perfekt",
+   "from": "Er wurde Ingenieur.",
+   "to": "Er ist Ingenieur geworden."
+  },
+  {
+   "id": "tf091",
+   "operation": "praeteritum-perfekt",
+   "from": "Sie brachte mir einen Kaffee.",
+   "to": "Sie hat mir einen Kaffee gebracht."
+  },
+  {
+   "id": "tf092",
+   "operation": "praeteritum-perfekt",
+   "from": "Wir liefen durch den Park.",
+   "to": "Wir sind durch den Park gelaufen."
+  },
+  {
+   "id": "tf093",
+   "operation": "praeteritum-perfekt",
+   "from": "Ich dachte oft an dich.",
+   "to": "Ich habe oft an dich gedacht."
+  },
+  {
+   "id": "tf094",
+   "operation": "praeteritum-perfekt",
+   "from": "Der Preis stieg deutlich.",
+   "to": "Der Preis ist deutlich gestiegen."
+  },
+  {
+   "id": "tf095",
+   "operation": "praeteritum-perfekt",
+   "from": "Sie rief mich gestern an.",
+   "to": "Sie hat mich gestern angerufen."
+  },
+  {
+   "id": "tf096",
+   "operation": "praeteritum-perfekt",
+   "from": "Er verlor seinen Schlüssel.",
+   "to": "Er hat seinen Schlüssel verloren."
+  },
+  {
+   "id": "tf097",
+   "operation": "praeteritum-perfekt",
+   "from": "Wir zogen nach Hamburg um.",
+   "to": "Wir sind nach Hamburg umgezogen."
+  },
+  {
+   "id": "tf098",
+   "operation": "praeteritum-perfekt",
+   "from": "Ich wusste die Antwort nicht.",
+   "to": "Ich habe die Antwort nicht gewusst."
+  },
+  {
+   "id": "tf099",
+   "operation": "praeteritum-perfekt",
+   "from": "Das Konzert begann um acht.",
+   "to": "Das Konzert hat um acht begonnen."
+  },
+  {
+   "id": "tf100",
+   "operation": "praeteritum-perfekt",
+   "from": "Sie schwamm jeden Morgen.",
+   "to": "Sie ist jeden Morgen geschwommen."
+  },
+  {
+   "id": "tf101",
+   "operation": "praeteritum-perfekt",
+   "from": "Er saß am Fenster.",
+   "to": "Er hat am Fenster gesessen."
+  },
+  {
+   "id": "tf102",
+   "operation": "praeteritum-perfekt",
+   "from": "Wir fanden endlich eine Wohnung.",
+   "to": "Wir haben endlich eine Wohnung gefunden."
+  },
+  {
+   "id": "tf103",
+   "operation": "praeteritum-perfekt",
+   "from": "Ich lud sie zum Essen ein.",
+   "to": "Ich habe sie zum Essen eingeladen."
+  },
+  {
+   "id": "tf104",
+   "operation": "praeteritum-perfekt",
+   "from": "Der Hund lief weg.",
+   "to": "Der Hund ist weggelaufen."
+  },
+  {
+   "id": "tf105",
+   "operation": "praeteritum-perfekt",
+   "from": "Sie gab mir das Buch zurück.",
+   "to": "Sie hat mir das Buch zurückgegeben."
+  },
+  {
+   "id": "tf106",
+   "operation": "praeteritum-perfekt",
+   "from": "Er starb im Jahr 1980.",
+   "to": "Er ist im Jahr 1980 gestorben."
+  },
+  {
+   "id": "tf107",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Kannst du mir helfen?",
+   "to": "Könntest du mir helfen?"
+  },
+  {
+   "id": "tf108",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Ich will einen Kaffee.",
+   "to": "Ich hätte gern einen Kaffee."
+  },
+  {
+   "id": "tf109",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Haben Sie kurz Zeit?",
+   "to": "Hätten Sie kurz Zeit?"
+  },
+  {
+   "id": "tf110",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Ich habe eine Frage.",
+   "to": "Ich hätte eine Frage."
+  },
+  {
+   "id": "tf111",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Kann ich Sie kurz stören?",
+   "to": "Dürfte ich Sie kurz stören?"
+  },
+  {
+   "id": "tf112",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Machst du das Fenster zu?",
+   "to": "Würdest du das Fenster zumachen?"
+  },
+  {
+   "id": "tf113",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Ich brauche noch zehn Minuten.",
+   "to": "Ich bräuchte noch zehn Minuten."
+  },
+  {
+   "id": "tf114",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Gibst du mir das Salz?",
+   "to": "Würdest du mir das Salz geben?"
+  },
+  {
+   "id": "tf115",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Ist das auch morgen möglich?",
+   "to": "Wäre das auch morgen möglich?"
+  },
+  {
+   "id": "tf116",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Sie müssen früher kommen.",
+   "to": "Sie sollten früher kommen."
+  },
+  {
+   "id": "tf117",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Ich will mit dem Chef sprechen.",
+   "to": "Ich würde gern mit dem Chef sprechen."
+  },
+  {
+   "id": "tf118",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Können Sie das wiederholen?",
+   "to": "Könnten Sie das wiederholen?"
+  },
+  {
+   "id": "tf119",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Das ist keine gute Idee.",
+   "to": "Das wäre keine gute Idee."
+  },
+  {
+   "id": "tf120",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Ich komme gern mit.",
+   "to": "Ich würde gern mitkommen."
+  },
+  {
+   "id": "tf121",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Wir müssen das noch besprechen.",
+   "to": "Wir müssten das noch besprechen."
+  },
+  {
+   "id": "tf122",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Hast du Lust mitzukommen?",
+   "to": "Hättest du Lust mitzukommen?"
+  },
+  {
+   "id": "tf123",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Ich weiß gern mehr darüber.",
+   "to": "Ich wüsste gern mehr darüber."
+  },
+  {
+   "id": "tf124",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Passt Ihnen der Termin?",
+   "to": "Würde Ihnen der Termin passen?"
+  },
+  {
+   "id": "tf125",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Können Sie mir die Unterlagen schicken?",
+   "to": "Könnten Sie mir die Unterlagen schicken?"
+  },
+  {
+   "id": "tf126",
+   "operation": "konjunktiv-hoeflich",
+   "from": "Ich finde das gut.",
+   "to": "Ich fände das gut."
+  },
+  {
+   "id": "tf127",
+   "operation": "direkt-indirekt",
+   "from": "Er sagt: „Ich habe keine Zeit.“",
+   "to": "Er sagt, er habe keine Zeit."
+  },
+  {
+   "id": "tf128",
+   "operation": "direkt-indirekt",
+   "from": "Sie sagt: „Ich komme später.“",
+   "to": "Sie sagt, sie komme später."
+  },
+  {
+   "id": "tf129",
+   "operation": "direkt-indirekt",
+   "from": "Der Minister sagt: „Die Lage ist ernst.“",
+   "to": "Der Minister sagt, die Lage sei ernst."
+  },
+  {
+   "id": "tf130",
+   "operation": "direkt-indirekt",
+   "from": "Sie erklärt: „Wir haben alles geprüft.“",
+   "to": "Sie erklärt, sie hätten alles geprüft."
+  },
+  {
+   "id": "tf131",
+   "operation": "direkt-indirekt",
+   "from": "Er behauptet: „Ich war nicht dort.“",
+   "to": "Er behauptet, er sei nicht dort gewesen."
+  },
+  {
+   "id": "tf132",
+   "operation": "direkt-indirekt",
+   "from": "Die Firma teilt mit: „Wir stellen ein.“",
+   "to": "Die Firma teilt mit, sie stelle ein."
+  },
+  {
+   "id": "tf133",
+   "operation": "direkt-indirekt",
+   "from": "Sie sagt: „Ich kann das nicht.“",
+   "to": "Sie sagt, sie könne das nicht."
+  },
+  {
+   "id": "tf134",
+   "operation": "direkt-indirekt",
+   "from": "Er meint: „Das wird teuer.“",
+   "to": "Er meint, das werde teuer."
+  },
+  {
+   "id": "tf135",
+   "operation": "direkt-indirekt",
+   "from": "Der Sprecher sagt: „Es gibt keine Probleme.“",
+   "to": "Der Sprecher sagt, es gebe keine Probleme."
+  },
+  {
+   "id": "tf136",
+   "operation": "direkt-indirekt",
+   "from": "Sie berichtet: „Die Zahlen steigen.“",
+   "to": "Sie berichtet, die Zahlen stiegen."
+  },
+  {
+   "id": "tf137",
+   "operation": "direkt-indirekt",
+   "from": "Er sagt: „Ich muss noch arbeiten.“",
+   "to": "Er sagt, er müsse noch arbeiten."
+  },
+  {
+   "id": "tf138",
+   "operation": "direkt-indirekt",
+   "from": "Sie schreibt: „Ich bin zufrieden.“",
+   "to": "Sie schreibt, sie sei zufrieden."
+  },
+  {
+   "id": "tf139",
+   "operation": "direkt-indirekt",
+   "from": "Der Arzt sagt: „Der Patient braucht Ruhe.“",
+   "to": "Der Arzt sagt, der Patient brauche Ruhe."
+  },
+  {
+   "id": "tf140",
+   "operation": "direkt-indirekt",
+   "from": "Er erklärt: „Wir wissen es nicht.“",
+   "to": "Er erklärt, sie wüssten es nicht."
+  },
+  {
+   "id": "tf141",
+   "operation": "direkt-indirekt",
+   "from": "Sie sagt: „Ich habe ihn gesehen.“",
+   "to": "Sie sagt, sie habe ihn gesehen."
+  }
+ ]
+}

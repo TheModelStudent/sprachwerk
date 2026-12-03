@@ -1,0 +1,403 @@
+{
+ "id": "r07",
+ "title": "Ein Garten, den man nicht besitzt",
+ "cefr": "B1",
+ "subtitle": "Über Schrebergärten und ihre erstaunlichen Regeln",
+ "paragraphs": [
+  "Am Rand fast jeder deutschen Stadt liegt eine seltsame Landschaft. Hunderte winziger Grundstücke, jedes mit einer kleinen Hütte, einem Zaun und einer Hecke. Dazwischen laufen schmale Wege mit Namen wie Fliederweg oder Am Rosenhang. Diese Anlagen heißen Kleingartenkolonien, und im Volksmund nennt man sie Schrebergärten.",
+  "Der Name geht auf einen Leipziger Arzt zurück, der im neunzehnten Jahrhundert dafür warb, dass Stadtkinder mehr Bewegung an der frischen Luft brauchen. Die Gärten entstanden dann aus einem praktischeren Grund: Arbeiterfamilien in den wachsenden Industriestädten hatten zu wenig zu essen. Ein Stück Land bedeutete Kartoffeln, Bohnen und im besten Fall ein paar Hühner.",
+  "Diese Herkunft erklärt eine Regel, über die sich Neulinge regelmäßig wundern. Ein Drittel der Fläche muss bis heute für Obst und Gemüse genutzt werden. Wer seinen Garten komplett in einen Rasen mit Grill verwandelt, verstößt gegen das Bundeskleingartengesetz und bekommt Post vom Verein. Der Garten ist rechtlich kein Freizeitgrundstück, sondern eine Anbaufläche.",
+  "Auch sonst ist erstaunlich viel geregelt. Die Laube darf eine bestimmte Größe nicht überschreiten. Darin wohnen darf man nicht, übernachten meistens schon. Hecken haben eine vorgeschriebene Höhe. In vielen Vereinen gibt es Gemeinschaftsarbeit: Jedes Mitglied muss im Jahr eine feste Zahl von Stunden für die Anlage arbeiten, sonst wird eine Gebühr fällig.",
+  "Wer von außen darauf schaut, sieht schnell nur die Vorschriften. Wer drinnen ist, sieht etwas anderes. Die Pacht kostet oft weniger als vierhundert Euro im Jahr, und dafür bekommt man in einer teuren Stadt ein Stück Erde. Für Familien ohne Balkon ist das der einzige Ort, an dem Kinder draußen spielen können, ohne dass jemand aufpassen muss.",
+  "In den letzten Jahren hat sich die Nachfrage stark verändert. Lange galten Schrebergärten als etwas für ältere Leute mit Vorliebe für ordentliche Beete. Inzwischen stehen junge Familien und Menschen ohne deutschen Pass auf den Wartelisten, in großen Städten teilweise jahrelang. In Berlin und Hamburg kommen auf einen frei werdenden Garten dutzende Bewerbungen.",
+  "Gleichzeitig geraten die Anlagen unter Druck. Sie liegen auf Flächen, auf denen man auch Wohnungen bauen könnte, und Wohnraum ist knapp. Wer die Gärten verteidigt, verweist auf das Klima in der Stadt: Bäume kühlen, Boden nimmt Regen auf, und Insekten finden zwischen den Beeten mehr als auf jedem Rasen.",
+  "So steht eine über hundert Jahre alte Idee plötzlich wieder mitten in einer aktuellen Debatte. Sie war nie nur Freizeit, sondern immer auch eine Antwort auf die Frage, wie viel Platz eine Stadt ihren Bewohnern lässt."
+ ],
+ "questions": [
+  {
+   "question": "Woher kommt der Name Schrebergarten?",
+   "answers": [
+    "von einem Leipziger Arzt",
+    "von einem Arzt namens Schreber",
+    "er geht auf einen Arzt zurück"
+   ]
+  },
+  {
+   "question": "Warum entstanden die Gärten ursprünglich?",
+   "answers": [
+    "Arbeiterfamilien brauchten Lebensmittel",
+    "die Familien hatten zu wenig zu essen",
+    "um Gemüse anzubauen"
+   ]
+  },
+  {
+   "question": "Welche Regel überrascht Neulinge oft?",
+   "answers": [
+    "ein Drittel muss für Obst und Gemüse genutzt werden",
+    "man muss Gemüse anbauen",
+    "die Anbaupflicht"
+   ]
+  },
+  {
+   "question": "Wer bewirbt sich heute um einen Garten?",
+   "answers": [
+    "junge Familien und Menschen ohne deutschen Pass",
+    "vor allem junge Familien",
+    "viele verschiedene Leute nicht nur ältere"
+   ]
+  },
+  {
+   "question": "Welches Argument nennen die Verteidiger der Anlagen?",
+   "answers": [
+    "sie sind gut für das Klima in der Stadt",
+    "Bäume kühlen und Boden nimmt Regen auf",
+    "wegen des Stadtklimas und der Insekten"
+   ]
+  }
+ ],
+ "summary": "Schrebergärten sind kleine gepachtete Parzellen am Rand deutscher Städte, die einst der Ernährung von Arbeiterfamilien dienten. Bis heute schreibt das Gesetz vor, dass ein Teil der Fläche dem Anbau von Obst und Gemüse dient. Heute sind sie sehr begehrt, geraten aber durch den Bedarf an Wohnraum unter Druck.",
+ "glossary": [
+  {
+   "lemma": "Anlage",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "site, facility, plot"
+  },
+  {
+   "lemma": "Schrebergarten",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "allotment garden"
+  },
+  {
+   "lemma": "Landschaft",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "landscape"
+  },
+  {
+   "lemma": "dazwischen",
+   "pos": "adv",
+   "gloss": "in between"
+  },
+  {
+   "lemma": "Fliederweg",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "Lilac Lane (a path name)"
+  },
+  {
+   "lemma": "Rosenhang",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "Rose Slope (a path name)"
+  },
+  {
+   "lemma": "Kleingartenkolonie",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "allotment colony"
+  },
+  {
+   "lemma": "Volksmund",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "popular speech, vernacular"
+  },
+  {
+   "lemma": "Leipziger",
+   "pos": "adj",
+   "gloss": "of Leipzig"
+  },
+  {
+   "lemma": "neunzehnt",
+   "pos": "adj",
+   "gloss": "nineteenth"
+  },
+  {
+   "lemma": "Stadtkind",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "city child"
+  },
+  {
+   "lemma": "Arbeiterfamilie",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "working-class family"
+  },
+  {
+   "lemma": "wachsend",
+   "pos": "adj",
+   "gloss": "growing"
+  },
+  {
+   "lemma": "Industriestadt",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "industrial city"
+  },
+  {
+   "lemma": "Bohne",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "bean"
+  },
+  {
+   "lemma": "Fall",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "case"
+  },
+  {
+   "lemma": "Huhn",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "chicken, hen"
+  },
+  {
+   "lemma": "Neuling",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "newcomer, novice"
+  },
+  {
+   "lemma": "Grill",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "barbecue, grill"
+  },
+  {
+   "lemma": "verwandeln",
+   "pos": "verb",
+   "gloss": "to transform"
+  },
+  {
+   "lemma": "verstoßen",
+   "pos": "verb",
+   "gloss": "to violate, to breach"
+  },
+  {
+   "lemma": "Bundeskleingartengesetz",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Federal Allotment Gardens Act"
+  },
+  {
+   "lemma": "Freizeitgrundstück",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "leisure plot"
+  },
+  {
+   "lemma": "Anbaufläche",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "growing area, cultivated area"
+  },
+  {
+   "lemma": "regeln",
+   "pos": "verb",
+   "gloss": "to regulate, to settle"
+  },
+  {
+   "lemma": "Laube",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "arbour, garden hut"
+  },
+  {
+   "lemma": "überschreiten",
+   "pos": "verb",
+   "gloss": "to exceed, to cross"
+  },
+  {
+   "lemma": "übernachten",
+   "pos": "verb",
+   "gloss": "to stay overnight"
+  },
+  {
+   "lemma": "vorschreiben",
+   "pos": "verb",
+   "gloss": "to prescribe, to stipulate"
+  },
+  {
+   "lemma": "Höhe",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "height, amount"
+  },
+  {
+   "lemma": "Gemeinschaftsarbeit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "communal work"
+  },
+  {
+   "lemma": "fest",
+   "pos": "adj",
+   "gloss": "fixed, firm"
+  },
+  {
+   "lemma": "Gebühr",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "fee, charge"
+  },
+  {
+   "lemma": "fällig",
+   "pos": "adj",
+   "gloss": "due, payable"
+  },
+  {
+   "lemma": "schauen",
+   "pos": "verb",
+   "gloss": "to look"
+  },
+  {
+   "lemma": "Pacht",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "lease, rent"
+  },
+  {
+   "lemma": "vierhundert",
+   "pos": "num",
+   "gloss": "four hundred"
+  },
+  {
+   "lemma": "Erde",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "earth, soil"
+  },
+  {
+   "lemma": "Balkon",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "balcony"
+  },
+  {
+   "lemma": "spielen",
+   "pos": "verb",
+   "gloss": "to play"
+  },
+  {
+   "lemma": "aufpassen",
+   "pos": "verb",
+   "gloss": "to watch out, to look after"
+  },
+  {
+   "lemma": "Nachfrage",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "demand"
+  },
+  {
+   "lemma": "alt",
+   "pos": "adj",
+   "gloss": "old"
+  },
+  {
+   "lemma": "Vorliebe",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "preference, fondness"
+  },
+  {
+   "lemma": "ordentlich",
+   "pos": "adj",
+   "gloss": "tidy, proper"
+  },
+  {
+   "lemma": "Beet",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "flower bed, vegetable bed"
+  },
+  {
+   "lemma": "Pass",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "passport, pass"
+  },
+  {
+   "lemma": "Warteliste",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "waiting list"
+  },
+  {
+   "lemma": "jahrelang",
+   "pos": "adj",
+   "gloss": "for years, years-long"
+  },
+  {
+   "lemma": "Berlin",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Berlin"
+  },
+  {
+   "lemma": "Hamburg",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Hamburg"
+  },
+  {
+   "lemma": "werdend",
+   "pos": "adj",
+   "gloss": "becoming, prospective"
+  },
+  {
+   "lemma": "dutzend",
+   "pos": "num",
+   "gloss": "dozens of"
+  },
+  {
+   "lemma": "Bewerbung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "application"
+  },
+  {
+   "lemma": "gleichzeitig",
+   "pos": "adj",
+   "gloss": "at the same time"
+  },
+  {
+   "lemma": "Wohnraum",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "living space, housing"
+  },
+  {
+   "lemma": "kühlen",
+   "pos": "verb",
+   "gloss": "to cool"
+  },
+  {
+   "lemma": "Idee",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "idea"
+  },
+  {
+   "lemma": "mitten",
+   "pos": "adv",
+   "gloss": "in the middle"
+  },
+  {
+   "lemma": "aktuell",
+   "pos": "adj",
+   "gloss": "current, up-to-date"
+  },
+  {
+   "lemma": "Freizeit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "free time, leisure"
+  }
+ ],
+ "wordCount": 397
+}

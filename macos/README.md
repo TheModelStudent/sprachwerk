@@ -1,0 +1,132 @@
+# Sprachwerk.app — the macOS wrapper
+
+```bash
+npm run app
+open dist-mac/Sprachwerk.app
+```
+
+A native window around the same web build. It adds no features and removes
+none: `Contents/Resources/web` is exactly what `vite build` produces.
+
+```
+macos/Sprachwerk.swift   the whole wrapper (one file)
+macos/makeicon.swift     draws the icon with Core Graphics
+scripts/build-app.sh     npm run app
+```
+
+Build inputs are macOS and the Xcode Command Line Tools. No Rust, no Electron,
+no extra npm packages. The result is ~1.8 MB.
+
+---
+
+## Two things that must never change
+
+IndexedDB is partitioned by origin, and the origin here is the custom URL
+scheme. **Everything the learner owns lives in IndexedDB.**
+
+| Constant | Where | What breaks if it changes |
+|---|---|---|
+| `sprachwerk://app` | `Scheme` in `Sprachwerk.swift` | Every card, review, recording and piece of writing becomes unreachable — orphaned under an origin nothing loads. |
+| `com.sprachwerk.app` | `BUNDLE_ID` in `scripts/build-app.sh` | The data container moves. Same outcome. |
+
+Treat both as a file format. Changing either is a silent, total data loss that
+looks exactly like a fresh install.
+
+Data survives a rebuild — measured: a marker written before `npm run app` was
+read back by the rebuilt app. It is the bundle id and the scheme that carry it,
+not the signature, which is ad-hoc and therefore different on every build.
+
+Your data lives under `~/Library/WebKit/com.sprachwerk.app/WebsiteData` (confirmed on disk). Back that up, or
+better, use Export — which is the format-stable copy.
+
+**The signing step must not use `--options runtime`.** The hardened runtime
+revokes microphone access unless the binary carries
+`com.apple.security.device.audio-input`, which an ad-hoc signature cannot. With
+it, `getUserMedia` never settles: no prompt, no error, no recording. That was
+measured, and it is why the flag is gone.
+
+## Why a custom scheme rather than `file://`
+
+`file://` gets an **opaque origin** in WebKit, and IndexedDB is unavailable on
+one. The app would launch and store nothing.
+
+A scheme registered through `setURLSchemeHandler` gets a real, stable origin.
+Measured inside the built bundle:
+
+| | |
+|---|---|
+| `location.origin` | `sprachwerk://app` |
+| `isSecureContext` | ✅ — so `crypto.subtle` and the media APIs stay available |
+| IndexedDB + Blob round trip | ✅, and survives quit/relaunch |
+| `history.pushState` / `replaceState` | ✅ — HashRouter works unchanged |
+
+## What the delegates are for
+
+A bare `WKWebView` silently drops things a browser does for free. Each delegate
+restores exactly one, and each is load-bearing — remove one and a feature
+disappears with no error message.
+
+| Delegate | Restores |
+|---|---|
+| `runOpenPanelWith` | `<input type="file">` — the only path for **import** |
+| `WKDownloadDelegate` | `<a download>` — the only path for **export** |
+| `runJavaScriptConfirmPanel` | `window.confirm` before a destructive import |
+| `requestMediaCapturePermissionFor` | the microphone |
+| the Edit menu | Cmd-V, without which the Reader cannot be pasted into |
+
+`Content-Security-Policy` is set on every response, so "no network at runtime"
+is a property of the container rather than a promise made by the code inside it.
+Note that a scheme source has to be bare: `'sprachwerk:'` in quotes is invalid
+and silently drops the whole directive. Everything here is same-origin, so
+`'self'` carries it. `--probe` reports `securitypolicyviolation` events, which
+is the only way a broken policy shows up — a blocked request raises no error.
+
+## The probes
+
+The only way to check what survives inside a WKWebView is from inside it.
+
+```bash
+APP=dist-mac/Sprachwerk.app/Contents/MacOS/Sprachwerk
+
+$APP --probe              # APIs, voices, every route, CSP violations, persistence
+$APP --probe-export       # drives a real <a download>, reports bytes on disk
+$APP --probe-mic          # records ~1s, round-trips it through IndexedDB; also TTS
+$APP --probe-shot out.png # renders the window to a PNG
+```
+
+What they reported on the shipped build:
+
+| | |
+|---|---|
+| all 8 lazy routes | render real content; 0 CSP violations, 0 console errors |
+| export | 33 bytes on disk through the full `WKDownload` path |
+| microphone | `audio/mp4`, 31,706 bytes, stored and read back byte-identical |
+| speech synthesis | `de-DE` utterance fires `start` and `boundary` |
+| persistence | marker survives quit, relaunch, and a full rebuild |
+
+`--probe` writes a marker on its first run and reports it on every later run, so
+running it twice is the persistence proof.
+
+`--probe-mic` runs in the foreground on purpose. Run as a background
+(`.accessory`) process it timed out with no prompt and no rejection; in the
+foreground it returned audio. The permission dialog needing an active app is the
+likely reason rather than a demonstrated one — what is certain is that the
+foreground run is the one that works.
+
+## Updating
+
+Content is compiled into the JS bundle, so after editing anything in `/content`:
+
+```bash
+npm run app
+```
+
+The learner's data is untouched by a rebuild — it belongs to the origin, not to
+the bundle.
+
+## Known one-time step
+
+The first time a recording drill runs, macOS asks for microphone access. That
+dialog is the OS's and has to be accepted by hand, once. Until it is answered
+`getUserMedia` neither resolves nor rejects — which is why the probe time-boxes
+it rather than hanging, and why `--probe-mic` runs in the foreground.

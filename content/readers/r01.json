@@ -1,0 +1,164 @@
+{
+ "id": "r01",
+ "title": "Das Deutschlandticket",
+ "cefr": "A2",
+ "subtitle": "Wie ein Ticket für neunundvierzig Euro das Pendeln verändert hat",
+ "paragraphs": [
+  "Im Mai 2023 hat Deutschland etwas Neues probiert. Für neunundvierzig Euro im Monat konnte man plötzlich jeden Bus, jede Straßenbahn und jeden Regionalzug im ganzen Land benutzen. Das Ticket heißt Deutschlandticket, und viele Leute nennen es einfach das Neunundvierzig-Euro-Ticket.",
+  "Vorher war das Fahren mit Bus und Bahn kompliziert. Jede Region hatte eigene Preise und eigene Regeln. Wer von einer Stadt in die nächste fuhr, brauchte oft zwei oder drei verschiedene Fahrkarten. Wer sich nicht auskannte, zahlte zu viel oder stieg aus Angst vor einer Strafe gar nicht erst ein.",
+  "Mit dem neuen Ticket ist das anders. Man kauft es einmal im Monat, und dann fährt man einfach los. Für viele Pendler bedeutet das jeden Monat mehrere hundert Euro weniger. Eine Lehrerin aus Brandenburg erzählte einer Zeitung, dass sie jetzt statt mit dem Auto mit dem Zug zur Arbeit fährt. Die Fahrt dauert zwanzig Minuten länger, aber sie kann im Zug lesen.",
+  "Nicht alle sind zufrieden. Auf dem Land fahren viele Busse nur zweimal am Tag. Ein billiges Ticket hilft wenig, wenn kein Bus kommt. Manche sagen deshalb, der Staat sollte lieber neue Strecken bauen, statt Fahrkarten billiger zu machen. Andere antworten, dass beides nötig ist.",
+  "Auch der Preis bleibt ein Thema. Neunundvierzig Euro waren am Anfang gedacht, aber die Kosten steigen, und inzwischen ist das Ticket teurer geworden. Trotzdem kaufen es jeden Monat mehr als zehn Millionen Menschen. Für ein Land, in dem das Auto lange fast heilig war, ist das eine kleine Revolution.",
+  "Ob das Ticket wirklich hilft, weiß man noch nicht genau. Manche Forscher sagen, viele Käufer sind Leute, die vorher schon Bahn gefahren sind. Andere zeigen auf die Zahlen und sagen, in den Städten stehen weniger Autos im Stau. Sicher ist nur: Wer heute in Deutschland eine Fahrkarte kauft, denkt anders über Entfernungen als noch vor wenigen Jahren."
+ ],
+ "questions": [
+  {
+   "question": "Wie viel kostete das Deutschlandticket am Anfang pro Monat?",
+   "answers": [
+    "neunundvierzig Euro",
+    "49 Euro",
+    "neunundvierzig"
+   ]
+  },
+  {
+   "question": "Was war vor dem Deutschlandticket kompliziert?",
+   "answers": [
+    "jede Region hatte eigene Preise",
+    "man brauchte mehrere Fahrkarten",
+    "die Preise und Regeln waren verschieden"
+   ]
+  },
+  {
+   "question": "Warum fährt die Lehrerin aus Brandenburg jetzt mit dem Zug?",
+   "answers": [
+    "sie spart Geld",
+    "es ist billiger",
+    "sie kann im Zug lesen"
+   ]
+  },
+  {
+   "question": "Welches Problem gibt es auf dem Land?",
+   "answers": [
+    "es fahren zu wenige Busse",
+    "die Busse fahren nur zweimal am Tag",
+    "es gibt kaum Verbindungen"
+   ]
+  },
+  {
+   "question": "Wie viele Menschen kaufen das Ticket jeden Monat?",
+   "answers": [
+    "mehr als zehn Millionen",
+    "über zehn Millionen",
+    "zehn Millionen"
+   ]
+  }
+ ],
+ "summary": "Seit 2023 gibt es in Deutschland ein Monatsticket für den ganzen Nahverkehr. Es macht das Reisen einfacher und für viele Pendler deutlich billiger. Auf dem Land bleibt das Problem, dass ein billiges Ticket ohne gute Verbindungen wenig nützt.",
+ "glossary": [
+  {
+   "lemma": "Mai",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "May"
+  },
+  {
+   "lemma": "neunundvierzig",
+   "pos": "num",
+   "gloss": "forty-nine"
+  },
+  {
+   "lemma": "Neunundvierzig",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "forty-nine"
+  },
+  {
+   "lemma": "Straßenbahn",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "tram, streetcar"
+  },
+  {
+   "lemma": "Regionalzug",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "regional train"
+  },
+  {
+   "lemma": "Deutschlandticket",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "the Deutschlandticket, nationwide monthly transit pass"
+  },
+  {
+   "lemma": "Neunundvierzig-Euro-Ticket",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "forty-nine-euro ticket"
+  },
+  {
+   "lemma": "auskennen",
+   "pos": "verb",
+   "gloss": "to know one’s way around"
+  },
+  {
+   "lemma": "Strafe",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "penalty, fine"
+  },
+  {
+   "lemma": "Lehrerin",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "teacher (female)"
+  },
+  {
+   "lemma": "Brandenburg",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Brandenburg (federal state)"
+  },
+  {
+   "lemma": "lieber",
+   "pos": "adv",
+   "gloss": "rather, preferably"
+  },
+  {
+   "lemma": "Thema",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "topic, subject"
+  },
+  {
+   "lemma": "heilig",
+   "pos": "adj",
+   "gloss": "holy, sacred"
+  },
+  {
+   "lemma": "Revolution",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "revolution"
+  },
+  {
+   "lemma": "Käufer",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "buyer, purchaser"
+  },
+  {
+   "lemma": "Stau",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "traffic jam"
+  },
+  {
+   "lemma": "Entfernung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "distance"
+  }
+ ],
+ "wordCount": 302
+}

@@ -1,0 +1,111 @@
+{
+ "version": "2026-07-26.1",
+ "description": "Speak-a-Minute prompts (SPEC §3.7). Sixty seconds, no preparation, no notes — the point is to force production at speed rather than composition. Self-scored against the four Goethe speaking descriptors.",
+ "rubric": [
+  {
+   "id": "fluency",
+   "label": "Flüssigkeit",
+   "descriptor": "Can keep going without long pauses; hesitation does not break the thread.",
+   "band5": "Speaks at a natural pace, self-corrects without stopping.",
+   "band1": "Long silences; sentences abandoned halfway."
+  },
+  {
+   "id": "accuracy",
+   "label": "Korrektheit",
+   "descriptor": "Grammar and word forms are controlled; errors do not obscure meaning.",
+   "band5": "Cases, endings and word order mostly right; mistakes are slips.",
+   "band1": "Errors in nearly every clause; meaning often unclear."
+  },
+  {
+   "id": "range",
+   "label": "Wortschatz",
+   "descriptor": "Vocabulary is varied enough to say what is meant, not just what is easy.",
+   "band5": "Reaches for precise words and connectors; paraphrases when stuck.",
+   "band1": "Same handful of words repeated; falls back on English."
+  },
+  {
+   "id": "coherence",
+   "label": "Kohärenz",
+   "descriptor": "The answer has a shape: a beginning, a development, an end.",
+   "band5": "Signposted with connectors; the listener always knows where they are.",
+   "band1": "Disconnected sentences with no visible structure."
+  }
+ ],
+ "prompts": [
+  {
+   "id": "sp001",
+   "cefr": "A2",
+   "prompt": "Stell dich vor: Wer bist du, was machst du, und warum lernst du Deutsch?"
+  },
+  {
+   "id": "sp002",
+   "cefr": "A2",
+   "prompt": "Beschreib deinen typischen Arbeitstag von morgens bis abends."
+  },
+  {
+   "id": "sp003",
+   "cefr": "A2",
+   "prompt": "Was machst du am liebsten in deiner Freizeit? Warum?"
+  },
+  {
+   "id": "sp004",
+   "cefr": "A2",
+   "prompt": "Beschreib einen Menschen, der dir wichtig ist."
+  },
+  {
+   "id": "sp005",
+   "cefr": "B1",
+   "prompt": "Erzähl von einer Reise, die nicht wie geplant verlaufen ist."
+  },
+  {
+   "id": "sp006",
+   "cefr": "B1",
+   "prompt": "Was würdest du ändern, wenn du einen Tag lang Bürgermeister deiner Stadt wärst?"
+  },
+  {
+   "id": "sp007",
+   "cefr": "B1",
+   "prompt": "Lieber Stadt oder Land? Begründe deine Wahl."
+  },
+  {
+   "id": "sp008",
+   "cefr": "B1",
+   "prompt": "Beschreib eine Entscheidung, die du bereust — oder eine, auf die du stolz bist."
+  },
+  {
+   "id": "sp009",
+   "cefr": "B1",
+   "prompt": "Wie hat sich deine Arbeit oder dein Studium in den letzten fünf Jahren verändert?"
+  },
+  {
+   "id": "sp010",
+   "cefr": "B2",
+   "prompt": "Sollte man Fleischkonsum stärker besteuern? Nimm Stellung."
+  },
+  {
+   "id": "sp011",
+   "cefr": "B2",
+   "prompt": "Brauchen Kinder Smartphones? Diskutiere beide Seiten und komm zu einem Urteil."
+  },
+  {
+   "id": "sp012",
+   "cefr": "B2",
+   "prompt": "Ist lebenslanges Lernen eine Chance oder ein Zwang?"
+  },
+  {
+   "id": "sp013",
+   "cefr": "B2",
+   "prompt": "Welche Rolle sollte der Staat beim Wohnungsbau spielen?"
+  },
+  {
+   "id": "sp014",
+   "cefr": "B2",
+   "prompt": "Beschreib ein gesellschaftliches Problem in deinem Land und schlag eine Lösung vor."
+  },
+  {
+   "id": "sp015",
+   "cefr": "B2",
+   "prompt": "Reisen bildet — stimmt das noch? Begründe."
+  }
+ ]
+}

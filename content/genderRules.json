@@ -1,0 +1,1325 @@
+{
+  "version": "2026-07-25.1",
+  "description": "SPEC §3.3(c), the Suffix→Gender Machine, as data. `reliability` is a rounded conventional teaching figure, not a measured corpus count — see content/SCHEMA.md. Higher `priority` wins; within equal priority the longer pattern wins. Diminutives sit at 100 because they override everything, including the compound head.",
+  "rules": [
+    {
+      "id": "dim-chen",
+      "kind": "suffix",
+      "pattern": "-chen",
+      "gender": "n",
+      "reliability": 100,
+      "priority": 100,
+      "statement": "Every -chen diminutive is neuter, whatever the base noun was.",
+      "why": "The diminutive suffix replaces the noun's own gender outright, which is why das Mädchen is neuter — the rule is about -chen, not about girls.",
+      "examples": [
+        "das Mädchen",
+        "das Brötchen",
+        "das Häuschen",
+        "das Märchen",
+        "das Kaninchen"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "dim-lein",
+      "kind": "suffix",
+      "pattern": "-lein",
+      "gender": "n",
+      "reliability": 100,
+      "priority": 100,
+      "statement": "Every -lein diminutive is neuter, exactly like -chen.",
+      "why": "Southern German's version of -chen; same effect, same override.",
+      "examples": [
+        "das Fräulein",
+        "das Büchlein",
+        "das Vöglein",
+        "das Tischlein"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-ung",
+      "kind": "suffix",
+      "pattern": "-ung",
+      "gender": "f",
+      "reliability": 99,
+      "priority": 70,
+      "statement": "Nouns ending in -ung are feminine.",
+      "why": "-ung turns a verb into the noun for its action or result: wohnen → die Wohnung.",
+      "examples": [
+        "die Wohnung",
+        "die Zeitung",
+        "die Rechnung",
+        "die Übung",
+        "die Prüfung",
+        "die Meinung"
+      ],
+      "exceptions": [
+        {
+          "word": "der Sprung",
+          "gender": "m",
+          "why": "not the -ung suffix at all; the stem is spring-"
+        },
+        {
+          "word": "der Schwung",
+          "gender": "m",
+          "why": "stem is schwing-, not a suffix"
+        },
+        {
+          "word": "der Ursprung",
+          "gender": "m",
+          "why": "a compound of Sprung, so it inherits the masculine head"
+        }
+      ]
+    },
+    {
+      "id": "suf-heit",
+      "kind": "suffix",
+      "pattern": "-heit",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 70,
+      "statement": "Nouns ending in -heit are feminine, no exceptions.",
+      "why": "-heit makes an abstract noun out of an adjective: frei → die Freiheit.",
+      "examples": [
+        "die Freiheit",
+        "die Gesundheit",
+        "die Wahrheit",
+        "die Krankheit",
+        "die Schönheit"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-keit",
+      "kind": "suffix",
+      "pattern": "-keit",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 75,
+      "statement": "Nouns ending in -keit are feminine, no exceptions.",
+      "why": "The same suffix as -heit, used after -ig, -lich and -bar: möglich → die Möglichkeit.",
+      "examples": [
+        "die Möglichkeit",
+        "die Schwierigkeit",
+        "die Geschwindigkeit",
+        "die Einsamkeit"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-schaft",
+      "kind": "suffix",
+      "pattern": "-schaft",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 70,
+      "statement": "Nouns ending in -schaft are feminine, no exceptions.",
+      "why": "Cognate with English -ship: Freund → die Freundschaft, friend → friendship.",
+      "examples": [
+        "die Freundschaft",
+        "die Wirtschaft",
+        "die Mannschaft",
+        "die Landschaft"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-tion",
+      "kind": "suffix",
+      "pattern": "-tion",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 75,
+      "statement": "Nouns ending in -tion are feminine, and identical to their English twin.",
+      "why": "Straight from Latin, feminine gender included. The stress lands on the last syllable.",
+      "examples": [
+        "die Nation",
+        "die Situation",
+        "die Information",
+        "die Funktion"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-sion",
+      "kind": "suffix",
+      "pattern": "-sion",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 75,
+      "statement": "Nouns ending in -sion are feminine.",
+      "examples": [
+        "die Explosion",
+        "die Version",
+        "die Diskussion",
+        "die Dimension"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-taet",
+      "kind": "suffix",
+      "pattern": "-tät",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 75,
+      "statement": "Nouns ending in -tät are feminine — the German form of English -ity.",
+      "examples": [
+        "die Universität",
+        "die Qualität",
+        "die Realität",
+        "die Aktivität"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-ik",
+      "kind": "suffix",
+      "pattern": "-ik",
+      "gender": "f",
+      "reliability": 95,
+      "priority": 65,
+      "statement": "Nouns ending in -ik are feminine.",
+      "examples": [
+        "die Musik",
+        "die Politik",
+        "die Technik",
+        "die Kritik",
+        "die Fabrik"
+      ],
+      "exceptions": [
+        {
+          "word": "der Atlantik",
+          "gender": "m",
+          "why": "a proper name, not the -ik suffix"
+        },
+        {
+          "word": "das Mosaik",
+          "gender": "n",
+          "why": "borrowed with neuter gender"
+        }
+      ]
+    },
+    {
+      "id": "suf-ie",
+      "kind": "suffix",
+      "pattern": "-ie",
+      "gender": "f",
+      "reliability": 95,
+      "priority": 68,
+      "statement": "Abstract and academic nouns ending in -ie are feminine.",
+      "examples": [
+        "die Biologie",
+        "die Energie",
+        "die Familie",
+        "die Industrie",
+        "die Theorie"
+      ],
+      "exceptions": [
+        {
+          "word": "das Genie",
+          "gender": "n",
+          "why": "French loan, pronounced differently"
+        },
+        {
+          "word": "das Knie",
+          "gender": "n",
+          "why": "native word, not the -ie suffix"
+        }
+      ]
+    },
+    {
+      "id": "suf-ei",
+      "kind": "suffix",
+      "pattern": "-ei",
+      "gender": "f",
+      "reliability": 95,
+      "priority": 65,
+      "statement": "Nouns ending in -ei are feminine — often a place of business or a repeated activity.",
+      "examples": [
+        "die Bäckerei",
+        "die Polizei",
+        "die Metzgerei",
+        "die Schweinerei"
+      ],
+      "exceptions": [
+        {
+          "word": "das Ei",
+          "gender": "n",
+          "why": "the whole word, not a suffix"
+        },
+        {
+          "word": "der Papagei",
+          "gender": "m",
+          "why": "loanword, not the -ei suffix"
+        }
+      ]
+    },
+    {
+      "id": "suf-enz",
+      "kind": "suffix",
+      "pattern": "-enz",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 70,
+      "statement": "Nouns ending in -enz are feminine.",
+      "examples": [
+        "die Konferenz",
+        "die Existenz",
+        "die Konkurrenz",
+        "die Tendenz"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-anz",
+      "kind": "suffix",
+      "pattern": "-anz",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 70,
+      "statement": "Nouns ending in -anz are feminine.",
+      "examples": [
+        "die Distanz",
+        "die Toleranz",
+        "die Bilanz",
+        "die Eleganz"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-ur",
+      "kind": "suffix",
+      "pattern": "-ur",
+      "gender": "f",
+      "reliability": 90,
+      "priority": 60,
+      "statement": "Nouns ending in -ur are usually feminine.",
+      "examples": [
+        "die Natur",
+        "die Kultur",
+        "die Temperatur",
+        "die Figur",
+        "die Reparatur"
+      ],
+      "exceptions": [
+        {
+          "word": "das Abitur",
+          "gender": "n",
+          "why": "school-leaving exam; neuter despite the ending"
+        },
+        {
+          "word": "der Flur",
+          "gender": "m",
+          "why": "native word, not the Latin -ur suffix"
+        }
+      ]
+    },
+    {
+      "id": "suf-age",
+      "kind": "suffix",
+      "pattern": "-age",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 80,
+      "statement": "Nouns ending in -age are feminine, and pronounced the French way: -ahsch.",
+      "examples": [
+        "die Garage",
+        "die Passage",
+        "die Etage",
+        "die Massage"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-in",
+      "kind": "suffix",
+      "pattern": "-in",
+      "gender": "f",
+      "reliability": 90,
+      "priority": 62,
+      "statement": "The -in that makes a female agent noun is always feminine.",
+      "why": "Add -in to a masculine agent noun and you get its feminine counterpart: der Lehrer → die Lehrerin.",
+      "examples": [
+        "die Lehrerin",
+        "die Ärztin",
+        "die Freundin",
+        "die Studentin"
+      ],
+      "exceptions": [
+        {
+          "word": "das Benzin",
+          "gender": "n",
+          "why": "not an agent noun; the -in is part of the stem"
+        },
+        {
+          "word": "der Termin",
+          "gender": "m",
+          "why": "Latin loan, not the -in suffix"
+        }
+      ],
+      "blockedBy": [
+        "ein",
+        "hin",
+        "sin",
+        "zin",
+        "min"
+      ]
+    },
+    {
+      "id": "end-e",
+      "kind": "suffix",
+      "pattern": "-e",
+      "gender": "f",
+      "reliability": 90,
+      "priority": 20,
+      "statement": "About nine in ten nouns ending in -e are feminine.",
+      "why": "The weakest rule on this page, but it covers an enormous number of everyday nouns — worth having, worth distrusting.",
+      "examples": [
+        "die Lampe",
+        "die Blume",
+        "die Straße",
+        "die Sprache",
+        "die Frage"
+      ],
+      "exceptions": [
+        {
+          "word": "der Name",
+          "gender": "m",
+          "why": "one of a small group of weak masculine nouns in -e"
+        },
+        {
+          "word": "der Junge",
+          "gender": "m",
+          "why": "weak masculine"
+        },
+        {
+          "word": "der Käse",
+          "gender": "m",
+          "why": "weak masculine"
+        },
+        {
+          "word": "das Auge",
+          "gender": "n",
+          "why": "one of a handful of neuter -e nouns"
+        },
+        {
+          "word": "das Ende",
+          "gender": "n",
+          "why": "neuter -e noun"
+        },
+        {
+          "word": "der Kunde",
+          "gender": "m",
+          "why": "weak masculine agent noun"
+        }
+      ]
+    },
+    {
+      "id": "suf-ment",
+      "kind": "suffix",
+      "pattern": "-ment",
+      "gender": "n",
+      "reliability": 100,
+      "priority": 70,
+      "statement": "Nouns ending in -ment are neuter.",
+      "examples": [
+        "das Dokument",
+        "das Instrument",
+        "das Argument",
+        "das Medikament"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-um",
+      "kind": "suffix",
+      "pattern": "-um",
+      "gender": "n",
+      "reliability": 95,
+      "priority": 65,
+      "statement": "Latin nouns ending in -um are neuter.",
+      "examples": [
+        "das Museum",
+        "das Zentrum",
+        "das Datum",
+        "das Publikum"
+      ],
+      "exceptions": [
+        {
+          "word": "der Reichtum",
+          "gender": "m",
+          "why": "the native German -tum on an adjective stem"
+        },
+        {
+          "word": "der Irrtum",
+          "gender": "m",
+          "why": "also native -tum"
+        }
+      ],
+      "blockedBy": [
+        "aum"
+      ]
+    },
+    {
+      "id": "suf-ium",
+      "kind": "suffix",
+      "pattern": "-ium",
+      "gender": "n",
+      "reliability": 100,
+      "priority": 78,
+      "statement": "Nouns ending in -ium are neuter.",
+      "examples": [
+        "das Studium",
+        "das Stadium",
+        "das Gymnasium",
+        "das Aquarium"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-ma",
+      "kind": "suffix",
+      "pattern": "-ma",
+      "gender": "n",
+      "reliability": 90,
+      "priority": 60,
+      "statement": "Greek nouns ending in -ma are neuter.",
+      "examples": [
+        "das Thema",
+        "das Klima",
+        "das Drama",
+        "das Schema"
+      ],
+      "exceptions": [
+        {
+          "word": "die Firma",
+          "gender": "f",
+          "why": "Italian, not Greek"
+        },
+        {
+          "word": "der Puma",
+          "gender": "m",
+          "why": "an animal, gender follows the animal convention"
+        }
+      ]
+    },
+    {
+      "id": "suf-tel",
+      "kind": "suffix",
+      "pattern": "-tel",
+      "gender": "n",
+      "reliability": 100,
+      "priority": 68,
+      "statement": "Fractions ending in -tel are neuter.",
+      "why": "Short for Teil: ein Viertel is literally 'a fourth part'.",
+      "examples": [
+        "das Viertel",
+        "das Drittel",
+        "das Fünftel",
+        "das Zehntel"
+      ],
+      "exceptions": [
+        {
+          "word": "der Mantel",
+          "gender": "m",
+          "why": "not a fraction; the -tel is part of the stem"
+        },
+        {
+          "word": "der Titel",
+          "gender": "m",
+          "why": "not a fraction"
+        },
+        {
+          "word": "der Beutel",
+          "gender": "m",
+          "why": "not a fraction"
+        }
+      ]
+    },
+    {
+      "id": "suf-nis",
+      "kind": "suffix",
+      "pattern": "-nis",
+      "gender": "n",
+      "reliability": 75,
+      "priority": 60,
+      "statement": "Nouns ending in -nis are usually neuter, but a sizeable minority are feminine.",
+      "why": "The least reliable of the neuter suffixes — worth knowing precisely because it will catch you out.",
+      "examples": [
+        "das Ergebnis",
+        "das Geheimnis",
+        "das Verhältnis",
+        "das Zeugnis"
+      ],
+      "exceptions": [
+        {
+          "word": "die Erlaubnis",
+          "gender": "f",
+          "why": "feminine -nis noun"
+        },
+        {
+          "word": "die Kenntnis",
+          "gender": "f",
+          "why": "feminine -nis noun"
+        },
+        {
+          "word": "die Erkenntnis",
+          "gender": "f",
+          "why": "feminine -nis noun"
+        },
+        {
+          "word": "die Finsternis",
+          "gender": "f",
+          "why": "feminine -nis noun"
+        }
+      ]
+    },
+    {
+      "id": "suf-sel",
+      "kind": "suffix",
+      "pattern": "-sel",
+      "gender": "n",
+      "reliability": 90,
+      "priority": 60,
+      "statement": "Nouns ending in -sel are neuter.",
+      "examples": [
+        "das Rätsel",
+        "das Überbleibsel",
+        "das Mitbringsel",
+        "das Streusel"
+      ],
+      "exceptions": [
+        {
+          "word": "der Stöpsel",
+          "gender": "m",
+          "why": "masculine despite the ending"
+        },
+        {
+          "word": "der Pinsel",
+          "gender": "m",
+          "why": "masculine despite the ending"
+        }
+      ]
+    },
+    {
+      "id": "suf-er",
+      "kind": "suffix",
+      "pattern": "-er",
+      "gender": "m",
+      "reliability": 85,
+      "priority": 40,
+      "statement": "Agent nouns in -er — the person or thing that does the verb — are masculine.",
+      "why": "Reliable when -er is doing agent work (lehren → der Lehrer). Much less reliable when -er just happens to end the word, which is where the exceptions come from.",
+      "examples": [
+        "der Lehrer",
+        "der Fahrer",
+        "der Computer",
+        "der Kellner",
+        "der Sprecher"
+      ],
+      "exceptions": [
+        {
+          "word": "die Mutter",
+          "gender": "f",
+          "why": "not an agent noun"
+        },
+        {
+          "word": "die Butter",
+          "gender": "f",
+          "why": "not an agent noun"
+        },
+        {
+          "word": "die Schwester",
+          "gender": "f",
+          "why": "not an agent noun"
+        },
+        {
+          "word": "das Fenster",
+          "gender": "n",
+          "why": "not an agent noun"
+        },
+        {
+          "word": "das Wasser",
+          "gender": "n",
+          "why": "not an agent noun"
+        },
+        {
+          "word": "das Messer",
+          "gender": "n",
+          "why": "not an agent noun"
+        },
+        {
+          "word": "das Zimmer",
+          "gender": "n",
+          "why": "not an agent noun"
+        }
+      ]
+    },
+    {
+      "id": "suf-ling",
+      "kind": "suffix",
+      "pattern": "-ling",
+      "gender": "m",
+      "reliability": 100,
+      "priority": 72,
+      "statement": "Nouns ending in -ling are masculine.",
+      "examples": [
+        "der Frühling",
+        "der Lehrling",
+        "der Schmetterling",
+        "der Zwilling"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-ismus",
+      "kind": "suffix",
+      "pattern": "-ismus",
+      "gender": "m",
+      "reliability": 100,
+      "priority": 85,
+      "statement": "Nouns ending in -ismus are masculine.",
+      "examples": [
+        "der Kapitalismus",
+        "der Tourismus",
+        "der Optimismus",
+        "der Realismus"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-ant",
+      "kind": "suffix",
+      "pattern": "-ant",
+      "gender": "m",
+      "reliability": 95,
+      "priority": 65,
+      "statement": "Nouns ending in -ant are masculine, usually a person.",
+      "examples": [
+        "der Praktikant",
+        "der Elefant",
+        "der Demonstrant",
+        "der Diamant"
+      ],
+      "exceptions": [
+        {
+          "word": "das Restaurant",
+          "gender": "n",
+          "why": "French loan, pronounced the French way"
+        }
+      ]
+    },
+    {
+      "id": "suf-ent",
+      "kind": "suffix",
+      "pattern": "-ent",
+      "gender": "m",
+      "reliability": 95,
+      "priority": 65,
+      "statement": "Nouns ending in -ent are masculine, usually a person.",
+      "examples": [
+        "der Student",
+        "der Präsident",
+        "der Patient",
+        "der Assistent"
+      ],
+      "exceptions": [
+        {
+          "word": "das Prozent",
+          "gender": "n",
+          "why": "not a person noun"
+        },
+        {
+          "word": "das Talent",
+          "gender": "n",
+          "why": "not a person noun"
+        }
+      ]
+    },
+    {
+      "id": "suf-ist",
+      "kind": "suffix",
+      "pattern": "-ist",
+      "gender": "m",
+      "reliability": 100,
+      "priority": 70,
+      "statement": "Nouns ending in -ist are masculine — the person who does the -ismus.",
+      "examples": [
+        "der Journalist",
+        "der Tourist",
+        "der Polizist",
+        "der Optimist"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-or",
+      "kind": "suffix",
+      "pattern": "-or",
+      "gender": "m",
+      "reliability": 95,
+      "priority": 62,
+      "statement": "Nouns ending in -or are masculine.",
+      "examples": [
+        "der Motor",
+        "der Doktor",
+        "der Professor",
+        "der Autor"
+      ],
+      "exceptions": [
+        {
+          "word": "das Labor",
+          "gender": "n",
+          "why": "short for Laboratorium, which is neuter"
+        },
+        {
+          "word": "das Tor",
+          "gender": "n",
+          "why": "native word, not the Latin -or suffix"
+        }
+      ]
+    },
+    {
+      "id": "suf-eur",
+      "kind": "suffix",
+      "pattern": "-eur",
+      "gender": "m",
+      "reliability": 100,
+      "priority": 80,
+      "statement": "Nouns ending in -eur are masculine — the French version of -er.",
+      "examples": [
+        "der Ingenieur",
+        "der Friseur",
+        "der Masseur",
+        "der Regisseur"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-ich",
+      "kind": "suffix",
+      "pattern": "-ich",
+      "gender": "m",
+      "reliability": 90,
+      "priority": 58,
+      "statement": "Nouns ending in -ich are masculine.",
+      "examples": [
+        "der Teppich",
+        "der Rettich",
+        "der Kranich",
+        "der Estrich"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "suf-ig",
+      "kind": "suffix",
+      "pattern": "-ig",
+      "gender": "m",
+      "reliability": 90,
+      "priority": 58,
+      "statement": "Nouns ending in -ig are masculine.",
+      "examples": [
+        "der Honig",
+        "der König",
+        "der Essig",
+        "der Käfig"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "pre-ge",
+      "kind": "prefix",
+      "pattern": "Ge-",
+      "gender": "n",
+      "reliability": 85,
+      "priority": 30,
+      "statement": "Ge- collectives — a mass or a set of something — are neuter.",
+      "why": "Ge- gathers things into one lump: Berg → das Gebirge, the whole mountain range.",
+      "examples": [
+        "das Gebäude",
+        "das Gemüse",
+        "das Gebirge",
+        "das Gepäck",
+        "das Geschenk"
+      ],
+      "exceptions": [
+        {
+          "word": "die Geschichte",
+          "gender": "f",
+          "why": "ends in -e, and the -e rule wins here"
+        },
+        {
+          "word": "der Geschmack",
+          "gender": "m",
+          "why": "masculine despite the Ge-"
+        },
+        {
+          "word": "der Gedanke",
+          "gender": "m",
+          "why": "weak masculine in -e"
+        },
+        {
+          "word": "die Gefahr",
+          "gender": "f",
+          "why": "feminine despite the Ge-"
+        },
+        {
+          "word": "der Gewinn",
+          "gender": "m",
+          "why": "masculine despite the Ge-"
+        }
+      ]
+    },
+    {
+      "id": "sem-infinitive",
+      "kind": "semantic",
+      "pattern": "infinitives used as nouns",
+      "gender": "n",
+      "reliability": 100,
+      "priority": 90,
+      "statement": "Any verb turned into a noun is neuter, with no exceptions at all.",
+      "why": "Capitalise any infinitive and it becomes a neuter noun: essen → das Essen, laufen → das Laufen. This is a rule you can apply to a verb you have only just met.",
+      "examples": [
+        "das Essen",
+        "das Laufen",
+        "das Lesen",
+        "das Rauchen",
+        "das Schwimmen"
+      ],
+      "exceptions": [],
+      "members": [
+        "Essen",
+        "Laufen",
+        "Lesen",
+        "Rauchen",
+        "Schwimmen",
+        "Lernen",
+        "Schreiben",
+        "Sprechen",
+        "Denken",
+        "Verstehen",
+        "Leben",
+        "Arbeiten",
+        "Wandern",
+        "Singen",
+        "Trinken",
+        "Kochen",
+        "Fahren",
+        "Fliegen",
+        "Warten",
+        "Treffen"
+      ]
+    },
+    {
+      "id": "sem-days",
+      "kind": "semantic",
+      "pattern": "days of the week",
+      "gender": "m",
+      "reliability": 100,
+      "priority": 95,
+      "statement": "Every day of the week is masculine.",
+      "examples": [
+        "der Montag",
+        "der Freitag",
+        "der Sonntag"
+      ],
+      "exceptions": [],
+      "members": [
+        "Montag",
+        "Dienstag",
+        "Mittwoch",
+        "Donnerstag",
+        "Freitag",
+        "Samstag",
+        "Sonnabend",
+        "Sonntag"
+      ]
+    },
+    {
+      "id": "sem-months",
+      "kind": "semantic",
+      "pattern": "months",
+      "gender": "m",
+      "reliability": 100,
+      "priority": 95,
+      "statement": "Every month is masculine.",
+      "examples": [
+        "der Januar",
+        "der Juli",
+        "der Dezember"
+      ],
+      "exceptions": [],
+      "members": [
+        "Januar",
+        "Februar",
+        "März",
+        "April",
+        "Mai",
+        "Juni",
+        "Juli",
+        "August",
+        "September",
+        "Oktober",
+        "November",
+        "Dezember"
+      ]
+    },
+    {
+      "id": "sem-seasons",
+      "kind": "semantic",
+      "pattern": "seasons",
+      "gender": "m",
+      "reliability": 100,
+      "priority": 95,
+      "statement": "Every season is masculine.",
+      "examples": [
+        "der Sommer",
+        "der Winter",
+        "der Frühling"
+      ],
+      "exceptions": [],
+      "members": [
+        "Frühling",
+        "Frühjahr",
+        "Sommer",
+        "Herbst",
+        "Winter"
+      ]
+    },
+    {
+      "id": "sem-compass",
+      "kind": "semantic",
+      "pattern": "compass points",
+      "gender": "m",
+      "reliability": 100,
+      "priority": 95,
+      "statement": "Every compass point is masculine.",
+      "examples": [
+        "der Norden",
+        "der Süden",
+        "der Westen"
+      ],
+      "exceptions": [],
+      "members": [
+        "Norden",
+        "Süden",
+        "Osten",
+        "Westen",
+        "Nordosten",
+        "Nordwesten",
+        "Südosten",
+        "Südwesten"
+      ]
+    },
+    {
+      "id": "sem-weather",
+      "kind": "semantic",
+      "pattern": "weather",
+      "gender": "m",
+      "reliability": 85,
+      "priority": 88,
+      "statement": "Weather is masculine — rain, snow, wind, fog, storm, frost.",
+      "why": "Worth remembering as \"male weather\", together with days, months and seasons: all the things the sky does are der.",
+      "examples": [
+        "der Regen",
+        "der Schnee",
+        "der Wind",
+        "der Nebel"
+      ],
+      "exceptions": [
+        {
+          "word": "das Gewitter",
+          "gender": "n",
+          "why": "a Ge- collective, and that rule wins"
+        },
+        {
+          "word": "die Sonne",
+          "gender": "f",
+          "why": "ends in -e"
+        },
+        {
+          "word": "das Eis",
+          "gender": "n",
+          "why": "neuter"
+        },
+        {
+          "word": "die Wolke",
+          "gender": "f",
+          "why": "ends in -e"
+        }
+      ],
+      "members": [
+        "Regen",
+        "Schnee",
+        "Wind",
+        "Nebel",
+        "Sturm",
+        "Frost",
+        "Hagel",
+        "Tau",
+        "Dunst",
+        "Reif",
+        "Blitz",
+        "Donner",
+        "Smog",
+        "Gewitter",
+        "Sonne",
+        "Eis",
+        "Wolke"
+      ]
+    },
+    {
+      "id": "sem-metals",
+      "kind": "semantic",
+      "pattern": "metals and elements",
+      "gender": "n",
+      "reliability": 90,
+      "priority": 85,
+      "statement": "Metals and chemical elements are neuter.",
+      "examples": [
+        "das Gold",
+        "das Silber",
+        "das Eisen",
+        "das Kupfer"
+      ],
+      "exceptions": [
+        {
+          "word": "der Stahl",
+          "gender": "m",
+          "why": "an alloy rather than an element, and masculine"
+        },
+        {
+          "word": "die Bronze",
+          "gender": "f",
+          "why": "an alloy, and ends in -e"
+        },
+        {
+          "word": "der Schwefel",
+          "gender": "m",
+          "why": "masculine despite being an element"
+        }
+      ],
+      "members": [
+        "Gold",
+        "Silber",
+        "Eisen",
+        "Kupfer",
+        "Zinn",
+        "Blei",
+        "Zink",
+        "Aluminium",
+        "Messing",
+        "Platin",
+        "Nickel",
+        "Uran",
+        "Wasserstoff",
+        "Sauerstoff",
+        "Stahl",
+        "Bronze",
+        "Schwefel"
+      ]
+    },
+    {
+      "id": "sem-colours",
+      "kind": "semantic",
+      "pattern": "colours used as nouns",
+      "gender": "n",
+      "reliability": 100,
+      "priority": 90,
+      "statement": "A colour used as a noun is neuter.",
+      "examples": [
+        "das Rot",
+        "das Blau",
+        "das Grün"
+      ],
+      "exceptions": [],
+      "members": [
+        "Rot",
+        "Blau",
+        "Grün",
+        "Gelb",
+        "Schwarz",
+        "Weiß",
+        "Braun",
+        "Grau",
+        "Orange",
+        "Violett",
+        "Rosa",
+        "Türkis"
+      ]
+    },
+    {
+      "id": "sem-letters",
+      "kind": "semantic",
+      "pattern": "letters of the alphabet",
+      "gender": "n",
+      "reliability": 100,
+      "priority": 90,
+      "statement": "A letter of the alphabet is neuter: das A, das Ypsilon.",
+      "examples": [
+        "das A",
+        "das Ypsilon",
+        "das Alpha"
+      ],
+      "exceptions": [],
+      "members": [
+        "Alpha",
+        "Beta",
+        "Gamma",
+        "Ypsilon",
+        "Zett",
+        "A",
+        "B",
+        "C",
+        "S",
+        "Z"
+      ]
+    },
+    {
+      "id": "sem-alcohol",
+      "kind": "semantic",
+      "pattern": "alcoholic drinks",
+      "gender": "m",
+      "reliability": 90,
+      "priority": 84,
+      "statement": "Alcoholic drinks are masculine — except beer.",
+      "examples": [
+        "der Wein",
+        "der Schnaps",
+        "der Wodka"
+      ],
+      "exceptions": [
+        {
+          "word": "das Bier",
+          "gender": "n",
+          "why": "the one everyday exception, and the one you will need most"
+        }
+      ],
+      "members": [
+        "Wein",
+        "Schnaps",
+        "Wodka",
+        "Whisky",
+        "Rum",
+        "Gin",
+        "Sekt",
+        "Likör",
+        "Cognac",
+        "Champagner",
+        "Bier"
+      ]
+    },
+    {
+      "id": "sem-numbers",
+      "kind": "semantic",
+      "pattern": "numbers as nouns",
+      "gender": "f",
+      "reliability": 100,
+      "priority": 90,
+      "statement": "A number used as a noun is feminine: eine Eins, eine Sechs.",
+      "why": "Which is why a school grade is feminine — sie hat eine Eins bekommen.",
+      "examples": [
+        "die Eins",
+        "die Null",
+        "die Million"
+      ],
+      "exceptions": [],
+      "members": [
+        "Null",
+        "Eins",
+        "Zwei",
+        "Drei",
+        "Vier",
+        "Fünf",
+        "Sechs",
+        "Sieben",
+        "Acht",
+        "Neun",
+        "Zehn",
+        "Million",
+        "Milliarde"
+      ]
+    },
+    {
+      "id": "sem-trees",
+      "kind": "semantic",
+      "pattern": "trees and flowers",
+      "gender": "f",
+      "reliability": 90,
+      "priority": 84,
+      "statement": "Trees and flowers are feminine.",
+      "examples": [
+        "die Eiche",
+        "die Rose",
+        "die Tanne"
+      ],
+      "exceptions": [
+        {
+          "word": "der Ahorn",
+          "gender": "m",
+          "why": "maple is masculine"
+        },
+        {
+          "word": "der Baum",
+          "gender": "m",
+          "why": "the word for tree itself is masculine"
+        },
+        {
+          "word": "das Veilchen",
+          "gender": "n",
+          "why": "a -chen diminutive, and that beats everything"
+        }
+      ],
+      "members": [
+        "Eiche",
+        "Buche",
+        "Birke",
+        "Tanne",
+        "Fichte",
+        "Linde",
+        "Weide",
+        "Pappel",
+        "Rose",
+        "Tulpe",
+        "Nelke",
+        "Lilie",
+        "Orchidee",
+        "Sonnenblume",
+        "Ahorn",
+        "Baum",
+        "Veilchen"
+      ]
+    },
+    {
+      "id": "sem-cars",
+      "kind": "semantic",
+      "pattern": "car makes",
+      "gender": "m",
+      "reliability": 100,
+      "priority": 90,
+      "statement": "Car makes are masculine — because der Wagen is.",
+      "why": "The gender comes from the implied noun: ein Audi is really ein Audi-Wagen.",
+      "examples": [
+        "der Audi",
+        "der BMW",
+        "der Golf"
+      ],
+      "exceptions": [],
+      "members": [
+        "Audi",
+        "BMW",
+        "Golf",
+        "Mercedes",
+        "Porsche",
+        "Opel",
+        "Volvo",
+        "Ford",
+        "Fiat",
+        "Renault"
+      ]
+    }
+  ]
+}

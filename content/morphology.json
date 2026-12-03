@@ -1,0 +1,5220 @@
+{
+ "version": "2026-07-25.1",
+ "description": "SPEC §3.3(a) and (b). `parts` is space separated: a token starting with + is a Fugen linker, one starting with - is a suffix, one ending with - is a prefix, everything else is a stem. `gloss` is pipe separated with one entry per non-linker part. The head is the LAST non-linker part and it decides the gender.",
+ "compounds": [
+  {
+   "word": "Handschuh",
+   "gender": "m",
+   "parts": "Hand Schuh",
+   "gloss": "hand | shoe",
+   "meaning": "glove",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Krankenhaus",
+   "gender": "n",
+   "parts": "Kranke +n Haus",
+   "gloss": "sick person | house",
+   "meaning": "hospital",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Rathaus",
+   "gender": "n",
+   "parts": "Rat Haus",
+   "gloss": "council | house",
+   "meaning": "town hall",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Kaufhaus",
+   "gender": "n",
+   "parts": "Kauf Haus",
+   "gloss": "purchase | house",
+   "meaning": "department store",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Wohnhaus",
+   "gender": "n",
+   "parts": "Wohn Haus",
+   "gloss": "dwelling | house",
+   "meaning": "residential building",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Gasthaus",
+   "gender": "n",
+   "parts": "Gast Haus",
+   "gloss": "guest | house",
+   "meaning": "inn",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Hochhaus",
+   "gender": "n",
+   "parts": "Hoch Haus",
+   "gloss": "high | house",
+   "meaning": "tower block",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Bauernhaus",
+   "gender": "n",
+   "parts": "Bauer +n Haus",
+   "gloss": "farmer | house",
+   "meaning": "farmhouse",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Elternhaus",
+   "gender": "n",
+   "parts": "Eltern Haus",
+   "gloss": "parents | house",
+   "meaning": "family home",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Treibhaus",
+   "gender": "n",
+   "parts": "Treib Haus",
+   "gloss": "driving | house",
+   "meaning": "greenhouse",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Wohnzimmer",
+   "gender": "n",
+   "parts": "Wohn Zimmer",
+   "gloss": "living | room",
+   "meaning": "living room",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Schlafzimmer",
+   "gender": "n",
+   "parts": "Schlaf Zimmer",
+   "gloss": "sleep | room",
+   "meaning": "bedroom",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Badezimmer",
+   "gender": "n",
+   "parts": "Bad +e Zimmer",
+   "gloss": "bath | room",
+   "meaning": "bathroom",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Kinderzimmer",
+   "gender": "n",
+   "parts": "Kind +er Zimmer",
+   "gloss": "child | room",
+   "meaning": "child's room",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Wartezimmer",
+   "gender": "n",
+   "parts": "Warte Zimmer",
+   "gloss": "waiting | room",
+   "meaning": "waiting room",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Esszimmer",
+   "gender": "n",
+   "parts": "Ess Zimmer",
+   "gloss": "eating | room",
+   "meaning": "dining room",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Arbeitszimmer",
+   "gender": "n",
+   "parts": "Arbeit +s Zimmer",
+   "gloss": "work | room",
+   "meaning": "study",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Gästezimmer",
+   "gender": "n",
+   "parts": "Gäste Zimmer",
+   "gloss": "guests | room",
+   "meaning": "guest room",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Hotelzimmer",
+   "gender": "n",
+   "parts": "Hotel Zimmer",
+   "gloss": "hotel | room",
+   "meaning": "hotel room",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Freizeit",
+   "gender": "f",
+   "parts": "Frei Zeit",
+   "gloss": "free | time",
+   "meaning": "free time",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Arbeitszeit",
+   "gender": "f",
+   "parts": "Arbeit +s Zeit",
+   "gloss": "work | time",
+   "meaning": "working hours",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Jahreszeit",
+   "gender": "f",
+   "parts": "Jahr +es Zeit",
+   "gloss": "year | time",
+   "meaning": "season",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Öffnungszeit",
+   "gender": "f",
+   "parts": "Öffnung +s Zeit",
+   "gloss": "opening | time",
+   "meaning": "opening hours",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Lebenszeit",
+   "gender": "f",
+   "parts": "Leben +s Zeit",
+   "gloss": "life | time",
+   "meaning": "lifetime",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Mahlzeit",
+   "gender": "f",
+   "parts": "Mahl Zeit",
+   "gloss": "meal | time",
+   "meaning": "meal",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Vorbereitungszeit",
+   "gender": "f",
+   "parts": "Vorbereitung +s Zeit",
+   "gloss": "preparation | time",
+   "meaning": "preparation time",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Geburtstag",
+   "gender": "m",
+   "parts": "Geburt +s Tag",
+   "gloss": "birth | day",
+   "meaning": "birthday",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Feiertag",
+   "gender": "m",
+   "parts": "Feier Tag",
+   "gloss": "celebration | day",
+   "meaning": "public holiday",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Werktag",
+   "gender": "m",
+   "parts": "Werk Tag",
+   "gloss": "work | day",
+   "meaning": "working day",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Alltag",
+   "gender": "m",
+   "parts": "All Tag",
+   "gloss": "all | day",
+   "meaning": "everyday life",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Wochentag",
+   "gender": "m",
+   "parts": "Woche +n Tag",
+   "gloss": "week | day",
+   "meaning": "weekday",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Urlaubstag",
+   "gender": "m",
+   "parts": "Urlaub +s Tag",
+   "gloss": "holiday | day",
+   "meaning": "day of leave",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Hausarbeit",
+   "gender": "f",
+   "parts": "Haus Arbeit",
+   "gloss": "house | work",
+   "meaning": "housework",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Zusammenarbeit",
+   "gender": "f",
+   "parts": "Zusammen Arbeit",
+   "gloss": "together | work",
+   "meaning": "cooperation",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Facharbeit",
+   "gender": "f",
+   "parts": "Fach Arbeit",
+   "gloss": "subject | work",
+   "meaning": "specialist paper",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Handarbeit",
+   "gender": "f",
+   "parts": "Hand Arbeit",
+   "gloss": "hand | work",
+   "meaning": "handicraft",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Gruppenarbeit",
+   "gender": "f",
+   "parts": "Gruppe +n Arbeit",
+   "gloss": "group | work",
+   "meaning": "group work",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Arbeitsstelle",
+   "gender": "f",
+   "parts": "Arbeit +s Stelle",
+   "gloss": "work | place",
+   "meaning": "job, position",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Baustelle",
+   "gender": "f",
+   "parts": "Bau Stelle",
+   "gloss": "building | place",
+   "meaning": "building site",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Haltestelle",
+   "gender": "f",
+   "parts": "Halte Stelle",
+   "gloss": "stopping | place",
+   "meaning": "bus stop",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Tankstelle",
+   "gender": "f",
+   "parts": "Tank Stelle",
+   "gloss": "fuel tank | place",
+   "meaning": "petrol station",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Arbeitsplatz",
+   "gender": "m",
+   "parts": "Arbeit +s Platz",
+   "gloss": "work | place",
+   "meaning": "workplace",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Parkplatz",
+   "gender": "m",
+   "parts": "Park Platz",
+   "gloss": "parking | place",
+   "meaning": "car park",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Marktplatz",
+   "gender": "m",
+   "parts": "Markt Platz",
+   "gloss": "market | square",
+   "meaning": "market square",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Spielplatz",
+   "gender": "m",
+   "parts": "Spiel Platz",
+   "gloss": "play | place",
+   "meaning": "playground",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Sitzplatz",
+   "gender": "m",
+   "parts": "Sitz Platz",
+   "gloss": "seat | place",
+   "meaning": "seat",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Eisenbahn",
+   "gender": "f",
+   "parts": "Eisen Bahn",
+   "gloss": "iron | track",
+   "meaning": "railway",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Autobahn",
+   "gender": "f",
+   "parts": "Auto Bahn",
+   "gloss": "car | track",
+   "meaning": "motorway",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Straßenbahn",
+   "gender": "f",
+   "parts": "Straße +n Bahn",
+   "gloss": "street | track",
+   "meaning": "tram",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Laufbahn",
+   "gender": "f",
+   "parts": "Lauf Bahn",
+   "gloss": "running | track",
+   "meaning": "career",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Rennbahn",
+   "gender": "f",
+   "parts": "Renn Bahn",
+   "gloss": "race | track",
+   "meaning": "racetrack",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Fußweg",
+   "gender": "m",
+   "parts": "Fuß Weg",
+   "gloss": "foot | path",
+   "meaning": "footpath",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Radweg",
+   "gender": "m",
+   "parts": "Rad Weg",
+   "gloss": "bicycle | path",
+   "meaning": "cycle path",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Ausweg",
+   "gender": "m",
+   "parts": "Aus Weg",
+   "gloss": "out | way",
+   "meaning": "way out",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Heimweg",
+   "gender": "m",
+   "parts": "Heim Weg",
+   "gloss": "home | way",
+   "meaning": "way home",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Rückweg",
+   "gender": "m",
+   "parts": "Rück Weg",
+   "gloss": "back | way",
+   "meaning": "way back",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Umweg",
+   "gender": "m",
+   "parts": "Um Weg",
+   "gloss": "around | way",
+   "meaning": "detour",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Hauptstraße",
+   "gender": "f",
+   "parts": "Haupt Straße",
+   "gloss": "main | street",
+   "meaning": "main street",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Einbahnstraße",
+   "gender": "f",
+   "parts": "Ein Bahn Straße",
+   "gloss": "one | track | street",
+   "meaning": "one-way street",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Seitenstraße",
+   "gender": "f",
+   "parts": "Seite +n Straße",
+   "gloss": "side | street",
+   "meaning": "side street",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Hauptstadt",
+   "gender": "f",
+   "parts": "Haupt Stadt",
+   "gloss": "main | city",
+   "meaning": "capital city",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Altstadt",
+   "gender": "f",
+   "parts": "Alt Stadt",
+   "gloss": "old | town",
+   "meaning": "old town",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Großstadt",
+   "gender": "f",
+   "parts": "Groß Stadt",
+   "gloss": "big | city",
+   "meaning": "city",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Heimatstadt",
+   "gender": "f",
+   "parts": "Heimat Stadt",
+   "gloss": "homeland | city",
+   "meaning": "home town",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Innenstadt",
+   "gender": "f",
+   "parts": "Innen Stadt",
+   "gloss": "inner | city",
+   "meaning": "city centre",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Ausland",
+   "gender": "n",
+   "parts": "Aus Land",
+   "gloss": "out | land",
+   "meaning": "abroad",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Inland",
+   "gender": "n",
+   "parts": "In Land",
+   "gloss": "in | land",
+   "meaning": "domestic territory",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Heimatland",
+   "gender": "n",
+   "parts": "Heimat Land",
+   "gloss": "homeland | land",
+   "meaning": "native country",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Bundesland",
+   "gender": "n",
+   "parts": "Bund +es Land",
+   "gloss": "federation | land",
+   "meaning": "federal state",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Festland",
+   "gender": "n",
+   "parts": "Fest Land",
+   "gloss": "firm | land",
+   "meaning": "mainland",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Nachbarland",
+   "gender": "n",
+   "parts": "Nachbar Land",
+   "gloss": "neighbour | land",
+   "meaning": "neighbouring country",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Kaufmann",
+   "gender": "m",
+   "parts": "Kauf Mann",
+   "gloss": "purchase | man",
+   "meaning": "merchant",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Fachmann",
+   "gender": "m",
+   "parts": "Fach Mann",
+   "gloss": "subject | man",
+   "meaning": "expert",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Feuerwehrmann",
+   "gender": "m",
+   "parts": "Feuer Wehr Mann",
+   "gloss": "fire | defence | man",
+   "meaning": "firefighter",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Ehemann",
+   "gender": "m",
+   "parts": "Ehe Mann",
+   "gloss": "marriage | man",
+   "meaning": "husband",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Geschäftsmann",
+   "gender": "m",
+   "parts": "Geschäft +s Mann",
+   "gloss": "business | man",
+   "meaning": "businessman",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Schneemann",
+   "gender": "m",
+   "parts": "Schnee Mann",
+   "gloss": "snow | man",
+   "meaning": "snowman",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Ehefrau",
+   "gender": "f",
+   "parts": "Ehe Frau",
+   "gloss": "marriage | woman",
+   "meaning": "wife",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Geschäftsfrau",
+   "gender": "f",
+   "parts": "Geschäft +s Frau",
+   "gloss": "business | woman",
+   "meaning": "businesswoman",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Hausfrau",
+   "gender": "f",
+   "parts": "Haus Frau",
+   "gloss": "house | woman",
+   "meaning": "housewife",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Putzfrau",
+   "gender": "f",
+   "parts": "Putz Frau",
+   "gloss": "cleaning | woman",
+   "meaning": "cleaner",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Enkelkind",
+   "gender": "n",
+   "parts": "Enkel Kind",
+   "gloss": "grandchild | child",
+   "meaning": "grandchild",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Einzelkind",
+   "gender": "n",
+   "parts": "Einzel Kind",
+   "gloss": "single | child",
+   "meaning": "only child",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Patenkind",
+   "gender": "n",
+   "parts": "Pate +n Kind",
+   "gloss": "godparent | child",
+   "meaning": "godchild",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Wörterbuch",
+   "gender": "n",
+   "parts": "Wört +er Buch",
+   "gloss": "word | book",
+   "meaning": "dictionary",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Kochbuch",
+   "gender": "n",
+   "parts": "Koch Buch",
+   "gloss": "cooking | book",
+   "meaning": "cookbook",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Sachbuch",
+   "gender": "n",
+   "parts": "Sach Buch",
+   "gloss": "subject matter | book",
+   "meaning": "non-fiction book",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Taschenbuch",
+   "gender": "n",
+   "parts": "Tasche +n Buch",
+   "gloss": "pocket | book",
+   "meaning": "paperback",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Tagebuch",
+   "gender": "n",
+   "parts": "Tag +e Buch",
+   "gloss": "day | book",
+   "meaning": "diary",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Handbuch",
+   "gender": "n",
+   "parts": "Hand Buch",
+   "gloss": "hand | book",
+   "meaning": "manual",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Drehbuch",
+   "gender": "n",
+   "parts": "Dreh Buch",
+   "gloss": "turning | book",
+   "meaning": "screenplay",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Handschrift",
+   "gender": "f",
+   "parts": "Hand Schrift",
+   "gloss": "hand | writing",
+   "meaning": "handwriting",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Zeitschrift",
+   "gender": "f",
+   "parts": "Zeit Schrift",
+   "gloss": "time | writing",
+   "meaning": "magazine",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Vorschrift",
+   "gender": "f",
+   "parts": "Vor Schrift",
+   "gloss": "before | writing",
+   "meaning": "regulation",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Unterschrift",
+   "gender": "f",
+   "parts": "Unter Schrift",
+   "gloss": "under | writing",
+   "meaning": "signature",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Aufschrift",
+   "gender": "f",
+   "parts": "Auf Schrift",
+   "gloss": "on | writing",
+   "meaning": "inscription, label",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Fahrkarte",
+   "gender": "f",
+   "parts": "Fahr Karte",
+   "gloss": "travel | card",
+   "meaning": "ticket",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Landkarte",
+   "gender": "f",
+   "parts": "Land Karte",
+   "gloss": "land | card",
+   "meaning": "map",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Speisekarte",
+   "gender": "f",
+   "parts": "Speise Karte",
+   "gloss": "dish | card",
+   "meaning": "menu",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Kreditkarte",
+   "gender": "f",
+   "parts": "Kredit Karte",
+   "gloss": "credit | card",
+   "meaning": "credit card",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Eintrittskarte",
+   "gender": "f",
+   "parts": "Eintritt +s Karte",
+   "gloss": "entry | card",
+   "meaning": "entrance ticket",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Postkarte",
+   "gender": "f",
+   "parts": "Post Karte",
+   "gloss": "post | card",
+   "meaning": "postcard",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Visitenkarte",
+   "gender": "f",
+   "parts": "Visite +n Karte",
+   "gloss": "visit | card",
+   "meaning": "business card",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Führerschein",
+   "gender": "m",
+   "parts": "Führer Schein",
+   "gloss": "leader | certificate",
+   "meaning": "driving licence",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Geldschein",
+   "gender": "m",
+   "parts": "Geld Schein",
+   "gloss": "money | note",
+   "meaning": "banknote",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Gutschein",
+   "gender": "m",
+   "parts": "Gut Schein",
+   "gloss": "good | certificate",
+   "meaning": "voucher",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Fahrzeug",
+   "gender": "n",
+   "parts": "Fahr Zeug",
+   "gloss": "driving | stuff",
+   "meaning": "vehicle",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Flugzeug",
+   "gender": "n",
+   "parts": "Flug Zeug",
+   "gloss": "flight | stuff",
+   "meaning": "aeroplane",
+   "transparency": "medium",
+   "cefr": "A1"
+  },
+  {
+   "word": "Werkzeug",
+   "gender": "n",
+   "parts": "Werk Zeug",
+   "gloss": "work | stuff",
+   "meaning": "tool",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Spielzeug",
+   "gender": "n",
+   "parts": "Spiel Zeug",
+   "gloss": "play | stuff",
+   "meaning": "toy",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Feuerzeug",
+   "gender": "n",
+   "parts": "Feuer Zeug",
+   "gloss": "fire | stuff",
+   "meaning": "lighter",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Schlagzeug",
+   "gender": "n",
+   "parts": "Schlag Zeug",
+   "gloss": "hitting | stuff",
+   "meaning": "drum kit",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Handwerk",
+   "gender": "n",
+   "parts": "Hand Werk",
+   "gloss": "hand | work",
+   "meaning": "craft, trade",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Kraftwerk",
+   "gender": "n",
+   "parts": "Kraft Werk",
+   "gloss": "power | works",
+   "meaning": "power station",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Netzwerk",
+   "gender": "n",
+   "parts": "Netz Werk",
+   "gloss": "net | work",
+   "meaning": "network",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Bauwerk",
+   "gender": "n",
+   "parts": "Bau Werk",
+   "gloss": "building | works",
+   "meaning": "structure",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Feuerwerk",
+   "gender": "n",
+   "parts": "Feuer Werk",
+   "gloss": "fire | works",
+   "meaning": "fireworks",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Kunstwerk",
+   "gender": "n",
+   "parts": "Kunst Werk",
+   "gloss": "art | work",
+   "meaning": "work of art",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Arbeitskraft",
+   "gender": "f",
+   "parts": "Arbeit +s Kraft",
+   "gloss": "work | force",
+   "meaning": "worker, manpower",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Fachkraft",
+   "gender": "f",
+   "parts": "Fach Kraft",
+   "gloss": "subject | force",
+   "meaning": "skilled worker",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Windkraft",
+   "gender": "f",
+   "parts": "Wind Kraft",
+   "gloss": "wind | power",
+   "meaning": "wind power",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Willenskraft",
+   "gender": "f",
+   "parts": "Wille +ns Kraft",
+   "gloss": "will | power",
+   "meaning": "willpower",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Lebensmittel",
+   "gender": "n",
+   "parts": "Leben +s Mittel",
+   "gloss": "life | means",
+   "meaning": "food, groceries",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Verkehrsmittel",
+   "gender": "n",
+   "parts": "Verkehr +s Mittel",
+   "gloss": "traffic | means",
+   "meaning": "means of transport",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Hilfsmittel",
+   "gender": "n",
+   "parts": "Hilf +s Mittel",
+   "gloss": "help | means",
+   "meaning": "aid, resource",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Waschmittel",
+   "gender": "n",
+   "parts": "Wasch Mittel",
+   "gloss": "washing | means",
+   "meaning": "detergent",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Heilmittel",
+   "gender": "n",
+   "parts": "Heil Mittel",
+   "gloss": "healing | means",
+   "meaning": "remedy",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Hintergrund",
+   "gender": "m",
+   "parts": "Hinter Grund",
+   "gloss": "behind | ground",
+   "meaning": "background",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Vordergrund",
+   "gender": "m",
+   "parts": "Vorder Grund",
+   "gloss": "front | ground",
+   "meaning": "foreground",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Untergrund",
+   "gender": "m",
+   "parts": "Unter Grund",
+   "gloss": "under | ground",
+   "meaning": "underground",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Hauptgrund",
+   "gender": "m",
+   "parts": "Haupt Grund",
+   "gloss": "main | reason",
+   "meaning": "main reason",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Nebensatz",
+   "gender": "m",
+   "parts": "Neben Satz",
+   "gloss": "beside | sentence",
+   "meaning": "subordinate clause",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Hauptsatz",
+   "gender": "m",
+   "parts": "Haupt Satz",
+   "gloss": "main | sentence",
+   "meaning": "main clause",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Wortschatz",
+   "gender": "m",
+   "parts": "Wort Schatz",
+   "gloss": "word | treasure",
+   "meaning": "vocabulary",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Standpunkt",
+   "gender": "m",
+   "parts": "Stand Punkt",
+   "gloss": "standing | point",
+   "meaning": "point of view",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Zeitpunkt",
+   "gender": "m",
+   "parts": "Zeit Punkt",
+   "gloss": "time | point",
+   "meaning": "point in time",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Höhepunkt",
+   "gender": "m",
+   "parts": "Höhe Punkt",
+   "gloss": "height | point",
+   "meaning": "climax, high point",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Gesichtspunkt",
+   "gender": "m",
+   "parts": "Gesicht +s Punkt",
+   "gloss": "face | point",
+   "meaning": "aspect, viewpoint",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Schwerpunkt",
+   "gender": "m",
+   "parts": "Schwer Punkt",
+   "gloss": "heavy | point",
+   "meaning": "focal point",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Treffpunkt",
+   "gender": "m",
+   "parts": "Treff Punkt",
+   "gloss": "meeting | point",
+   "meaning": "meeting point",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Lebensraum",
+   "gender": "m",
+   "parts": "Leben +s Raum",
+   "gloss": "life | space",
+   "meaning": "habitat",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Spielraum",
+   "gender": "m",
+   "parts": "Spiel Raum",
+   "gloss": "play | space",
+   "meaning": "leeway",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Klassenraum",
+   "gender": "m",
+   "parts": "Klasse +n Raum",
+   "gloss": "class | room",
+   "meaning": "classroom",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Zeitraum",
+   "gender": "m",
+   "parts": "Zeit Raum",
+   "gloss": "time | space",
+   "meaning": "period of time",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Weltraum",
+   "gender": "m",
+   "parts": "Welt Raum",
+   "gloss": "world | space",
+   "meaning": "outer space",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Kinderwagen",
+   "gender": "m",
+   "parts": "Kind +er Wagen",
+   "gloss": "child | cart",
+   "meaning": "pram",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Krankenwagen",
+   "gender": "m",
+   "parts": "Kranke +n Wagen",
+   "gloss": "sick person | cart",
+   "meaning": "ambulance",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Lastwagen",
+   "gender": "m",
+   "parts": "Last Wagen",
+   "gloss": "load | cart",
+   "meaning": "lorry",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Rennwagen",
+   "gender": "m",
+   "parts": "Renn Wagen",
+   "gloss": "race | car",
+   "meaning": "racing car",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Abfahrt",
+   "gender": "f",
+   "parts": "Ab Fahrt",
+   "gloss": "off | journey",
+   "meaning": "departure",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Anfahrt",
+   "gender": "f",
+   "parts": "An Fahrt",
+   "gloss": "to | journey",
+   "meaning": "journey there",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Rundfahrt",
+   "gender": "f",
+   "parts": "Rund Fahrt",
+   "gloss": "round | journey",
+   "meaning": "sightseeing tour",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Ausfahrt",
+   "gender": "f",
+   "parts": "Aus Fahrt",
+   "gloss": "out | drive",
+   "meaning": "exit (road)",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Einfahrt",
+   "gender": "f",
+   "parts": "Ein Fahrt",
+   "gloss": "in | drive",
+   "meaning": "entrance (road)",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Schnellzug",
+   "gender": "m",
+   "parts": "Schnell Zug",
+   "gloss": "fast | train",
+   "meaning": "express train",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Umzug",
+   "gender": "m",
+   "parts": "Um Zug",
+   "gloss": "around | move",
+   "meaning": "house move, parade",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Auszug",
+   "gender": "m",
+   "parts": "Aus Zug",
+   "gloss": "out | pull",
+   "meaning": "extract, moving out",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Bezug",
+   "gender": "m",
+   "parts": "be- Zug",
+   "gloss": "at | pull",
+   "meaning": "reference, cover",
+   "transparency": "opaque",
+   "cefr": "B2"
+  },
+  {
+   "word": "Anzug",
+   "gender": "m",
+   "parts": "An Zug",
+   "gloss": "on | pull",
+   "meaning": "suit",
+   "transparency": "opaque",
+   "cefr": "A2"
+  },
+  {
+   "word": "Aufenthalt",
+   "gender": "m",
+   "parts": "Auf ent- Halt",
+   "gloss": "up | away | holding",
+   "meaning": "stay, sojourn",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Inhalt",
+   "gender": "m",
+   "parts": "In Halt",
+   "gloss": "in | holding",
+   "meaning": "content",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Haushalt",
+   "gender": "m",
+   "parts": "Haus Halt",
+   "gloss": "house | holding",
+   "meaning": "household",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Unterhalt",
+   "gender": "m",
+   "parts": "Unter Halt",
+   "gloss": "under | holding",
+   "meaning": "maintenance",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Abschluss",
+   "gender": "m",
+   "parts": "Ab Schluss",
+   "gloss": "off | closing",
+   "meaning": "conclusion, degree",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Anschluss",
+   "gender": "m",
+   "parts": "An Schluss",
+   "gloss": "on | closing",
+   "meaning": "connection",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Entschluss",
+   "gender": "m",
+   "parts": "ent- Schluss",
+   "gloss": "away | closing",
+   "meaning": "decision",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Verschluss",
+   "gender": "m",
+   "parts": "ver- Schluss",
+   "gloss": "shut | closing",
+   "meaning": "fastener, seal",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Ablauf",
+   "gender": "m",
+   "parts": "Ab Lauf",
+   "gloss": "off | run",
+   "meaning": "sequence, expiry",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Verlauf",
+   "gender": "m",
+   "parts": "ver- Lauf",
+   "gloss": "along | run",
+   "meaning": "course, progression",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Wettlauf",
+   "gender": "m",
+   "parts": "Wett Lauf",
+   "gloss": "competition | run",
+   "meaning": "race",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Eingang",
+   "gender": "m",
+   "parts": "Ein Gang",
+   "gloss": "in | going",
+   "meaning": "entrance",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Ausgang",
+   "gender": "m",
+   "parts": "Aus Gang",
+   "gloss": "out | going",
+   "meaning": "exit",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Übergang",
+   "gender": "m",
+   "parts": "Über Gang",
+   "gloss": "over | going",
+   "meaning": "transition, crossing",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Rundgang",
+   "gender": "m",
+   "parts": "Rund Gang",
+   "gloss": "round | going",
+   "meaning": "tour",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Spaziergang",
+   "gender": "m",
+   "parts": "Spazier Gang",
+   "gloss": "strolling | going",
+   "meaning": "walk",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Vorgang",
+   "gender": "m",
+   "parts": "Vor Gang",
+   "gloss": "before | going",
+   "meaning": "process, event",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Zugang",
+   "gender": "m",
+   "parts": "Zu Gang",
+   "gloss": "to | going",
+   "meaning": "access",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Ausblick",
+   "gender": "m",
+   "parts": "Aus Blick",
+   "gloss": "out | look",
+   "meaning": "view, outlook",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Einblick",
+   "gender": "m",
+   "parts": "Ein Blick",
+   "gloss": "in | look",
+   "meaning": "insight",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Überblick",
+   "gender": "m",
+   "parts": "Über Blick",
+   "gloss": "over | look",
+   "meaning": "overview",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Augenblick",
+   "gender": "m",
+   "parts": "Auge +n Blick",
+   "gloss": "eye | look",
+   "meaning": "moment",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Rückblick",
+   "gender": "m",
+   "parts": "Rück Blick",
+   "gloss": "back | look",
+   "meaning": "review, retrospect",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Ausdruck",
+   "gender": "m",
+   "parts": "Aus Druck",
+   "gloss": "out | press",
+   "meaning": "expression",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Eindruck",
+   "gender": "m",
+   "parts": "Ein Druck",
+   "gloss": "in | press",
+   "meaning": "impression",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Nachdruck",
+   "gender": "m",
+   "parts": "Nach Druck",
+   "gloss": "after | press",
+   "meaning": "emphasis, reprint",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Fingerabdruck",
+   "gender": "m",
+   "parts": "Finger Ab Druck",
+   "gloss": "finger | off | press",
+   "meaning": "fingerprint",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Krankenversicherung",
+   "gender": "f",
+   "parts": "Kranke +n Versicherung",
+   "gloss": "sick person | insurance",
+   "meaning": "health insurance",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Lebensversicherung",
+   "gender": "f",
+   "parts": "Leben +s Versicherung",
+   "gloss": "life | insurance",
+   "meaning": "life insurance",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Autoversicherung",
+   "gender": "f",
+   "parts": "Auto Versicherung",
+   "gloss": "car | insurance",
+   "meaning": "car insurance",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Steuererklärung",
+   "gender": "f",
+   "parts": "Steuer Erklärung",
+   "gloss": "tax | declaration",
+   "meaning": "tax return",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Liebeserklärung",
+   "gender": "f",
+   "parts": "Liebe +s Erklärung",
+   "gloss": "love | declaration",
+   "meaning": "declaration of love",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Ausbildung",
+   "gender": "f",
+   "parts": "Aus Bildung",
+   "gloss": "out | forming",
+   "meaning": "vocational training",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Weiterbildung",
+   "gender": "f",
+   "parts": "Weiter Bildung",
+   "gloss": "further | forming",
+   "meaning": "further training",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Fortbildung",
+   "gender": "f",
+   "parts": "Fort Bildung",
+   "gloss": "onward | forming",
+   "meaning": "professional development",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Dienstleistung",
+   "gender": "f",
+   "parts": "Dienst Leistung",
+   "gloss": "service | performance",
+   "meaning": "service",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Höchstleistung",
+   "gender": "f",
+   "parts": "Höchst Leistung",
+   "gloss": "highest | performance",
+   "meaning": "peak performance",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Hausordnung",
+   "gender": "f",
+   "parts": "Haus Ordnung",
+   "gloss": "house | order",
+   "meaning": "house rules",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Tagesordnung",
+   "gender": "f",
+   "parts": "Tag +es Ordnung",
+   "gloss": "day | order",
+   "meaning": "agenda",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Nebenwirkung",
+   "gender": "f",
+   "parts": "Neben Wirkung",
+   "gloss": "beside | effect",
+   "meaning": "side effect",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Auswirkung",
+   "gender": "f",
+   "parts": "Aus Wirkung",
+   "gloss": "out | effect",
+   "meaning": "consequence",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Wechselwirkung",
+   "gender": "f",
+   "parts": "Wechsel Wirkung",
+   "gloss": "exchange | effect",
+   "meaning": "interaction",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Teilnahme",
+   "gender": "f",
+   "parts": "Teil Nahme",
+   "gloss": "part | taking",
+   "meaning": "participation",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Maßnahme",
+   "gender": "f",
+   "parts": "Maß Nahme",
+   "gloss": "measure | taking",
+   "meaning": "measure, step",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Aufnahme",
+   "gender": "f",
+   "parts": "Auf Nahme",
+   "gloss": "up | taking",
+   "meaning": "recording, admission",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Zunahme",
+   "gender": "f",
+   "parts": "Zu Nahme",
+   "gloss": "to | taking",
+   "meaning": "increase",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Abnahme",
+   "gender": "f",
+   "parts": "Ab Nahme",
+   "gloss": "off | taking",
+   "meaning": "decrease",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Aufgabe",
+   "gender": "f",
+   "parts": "Auf Gabe",
+   "gloss": "up | giving",
+   "meaning": "task",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Ausgabe",
+   "gender": "f",
+   "parts": "Aus Gabe",
+   "gloss": "out | giving",
+   "meaning": "edition, expenditure",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Angabe",
+   "gender": "f",
+   "parts": "An Gabe",
+   "gloss": "at | giving",
+   "meaning": "statement, detail",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Hausaufgabe",
+   "gender": "f",
+   "parts": "Haus Auf Gabe",
+   "gloss": "house | up | giving",
+   "meaning": "homework",
+   "transparency": "medium",
+   "cefr": "A1"
+  },
+  {
+   "word": "Vertrag",
+   "gender": "m",
+   "parts": "ver- Trag",
+   "gloss": "together | carrying",
+   "meaning": "contract",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Antrag",
+   "gender": "m",
+   "parts": "An Trag",
+   "gloss": "at | carrying",
+   "meaning": "application",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Auftrag",
+   "gender": "m",
+   "parts": "Auf Trag",
+   "gloss": "on | carrying",
+   "meaning": "order, commission",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Beitrag",
+   "gender": "m",
+   "parts": "Bei Trag",
+   "gloss": "by | carrying",
+   "meaning": "contribution",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Vortrag",
+   "gender": "m",
+   "parts": "Vor Trag",
+   "gloss": "before | carrying",
+   "meaning": "lecture, talk",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Nachricht",
+   "gender": "f",
+   "parts": "Nach Richt",
+   "gloss": "after | directing",
+   "meaning": "news, message",
+   "transparency": "opaque",
+   "cefr": "A2"
+  },
+  {
+   "word": "Unterricht",
+   "gender": "m",
+   "parts": "Unter Richt",
+   "gloss": "under | directing",
+   "meaning": "lessons, teaching",
+   "transparency": "opaque",
+   "cefr": "A2"
+  },
+  {
+   "word": "Bericht",
+   "gender": "m",
+   "parts": "be- Richt",
+   "gloss": "about | directing",
+   "meaning": "report",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Musikstück",
+   "gender": "n",
+   "parts": "Musik Stück",
+   "gloss": "music | piece",
+   "meaning": "piece of music",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Fundstück",
+   "gender": "n",
+   "parts": "Fund Stück",
+   "gloss": "find | piece",
+   "meaning": "found object",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Frühstück",
+   "gender": "n",
+   "parts": "Früh Stück",
+   "gloss": "early | piece",
+   "meaning": "breakfast",
+   "transparency": "medium",
+   "cefr": "A1"
+  },
+  {
+   "word": "Gepäckstück",
+   "gender": "n",
+   "parts": "Gepäck Stück",
+   "gloss": "luggage | piece",
+   "meaning": "item of luggage",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Vorteil",
+   "gender": "m",
+   "parts": "Vor Teil",
+   "gloss": "before | part",
+   "meaning": "advantage",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Nachteil",
+   "gender": "m",
+   "parts": "Nach Teil",
+   "gloss": "after | part",
+   "meaning": "disadvantage",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Anteil",
+   "gender": "m",
+   "parts": "An Teil",
+   "gloss": "at | part",
+   "meaning": "share, proportion",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Bestandteil",
+   "gender": "m",
+   "parts": "Bestand Teil",
+   "gloss": "stock | part",
+   "meaning": "component",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Ersatzteil",
+   "gender": "n",
+   "parts": "Ersatz Teil",
+   "gloss": "replacement | part",
+   "meaning": "spare part",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Eintrittspreis",
+   "gender": "m",
+   "parts": "Eintritt +s Preis",
+   "gloss": "entry | price",
+   "meaning": "admission price",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Kaufpreis",
+   "gender": "m",
+   "parts": "Kauf Preis",
+   "gloss": "purchase | price",
+   "meaning": "purchase price",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Taschengeld",
+   "gender": "n",
+   "parts": "Tasche +n Geld",
+   "gloss": "pocket | money",
+   "meaning": "pocket money",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Trinkgeld",
+   "gender": "n",
+   "parts": "Trink Geld",
+   "gloss": "drinking | money",
+   "meaning": "tip",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Kindergeld",
+   "gender": "n",
+   "parts": "Kind +er Geld",
+   "gloss": "child | money",
+   "meaning": "child benefit",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Bargeld",
+   "gender": "n",
+   "parts": "Bar Geld",
+   "gloss": "cash | money",
+   "meaning": "cash",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Bankkonto",
+   "gender": "n",
+   "parts": "Bank Konto",
+   "gloss": "bank | account",
+   "meaning": "bank account",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Sparkonto",
+   "gender": "n",
+   "parts": "Spar Konto",
+   "gloss": "saving | account",
+   "meaning": "savings account",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Supermarkt",
+   "gender": "m",
+   "parts": "Super Markt",
+   "gloss": "super | market",
+   "meaning": "supermarket",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Arbeitsmarkt",
+   "gender": "m",
+   "parts": "Arbeit +s Markt",
+   "gloss": "work | market",
+   "meaning": "labour market",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Weihnachtsmarkt",
+   "gender": "m",
+   "parts": "Weihnacht +s Markt",
+   "gloss": "Christmas | market",
+   "meaning": "Christmas market",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Flohmarkt",
+   "gender": "m",
+   "parts": "Floh Markt",
+   "gloss": "flea | market",
+   "meaning": "flea market",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Wochenmarkt",
+   "gender": "m",
+   "parts": "Woche +n Markt",
+   "gloss": "week | market",
+   "meaning": "weekly market",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Buchladen",
+   "gender": "m",
+   "parts": "Buch Laden",
+   "gloss": "book | shop",
+   "meaning": "bookshop",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Blumenladen",
+   "gender": "m",
+   "parts": "Blume +n Laden",
+   "gloss": "flower | shop",
+   "meaning": "flower shop",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Geschwindigkeitsbegrenzung",
+   "gender": "f",
+   "parts": "Geschwindigkeit +s Begrenzung",
+   "gloss": "speed | limitation",
+   "meaning": "speed limit",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Geschwindigkeit",
+   "gender": "f",
+   "parts": "geschwindig -keit",
+   "gloss": "swift | -ness",
+   "meaning": "speed",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Begrenzung",
+   "gender": "f",
+   "parts": "begrenz -ung",
+   "gloss": "to limit | -ing",
+   "meaning": "limit, boundary",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Krankheit",
+   "gender": "f",
+   "parts": "krank -heit",
+   "gloss": "ill | -ness",
+   "meaning": "illness",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Freiheit",
+   "gender": "f",
+   "parts": "frei -heit",
+   "gloss": "free | -dom",
+   "meaning": "freedom",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Gesundheit",
+   "gender": "f",
+   "parts": "gesund -heit",
+   "gloss": "healthy | -ness",
+   "meaning": "health",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Möglichkeit",
+   "gender": "f",
+   "parts": "möglich -keit",
+   "gloss": "possible | -ity",
+   "meaning": "possibility",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Schwierigkeit",
+   "gender": "f",
+   "parts": "schwierig -keit",
+   "gloss": "difficult | -y",
+   "meaning": "difficulty",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Freundschaft",
+   "gender": "f",
+   "parts": "Freund -schaft",
+   "gloss": "friend | -ship",
+   "meaning": "friendship",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Wirtschaft",
+   "gender": "f",
+   "parts": "Wirt -schaft",
+   "gloss": "innkeeper | -ship",
+   "meaning": "economy",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Mannschaft",
+   "gender": "f",
+   "parts": "Mann -schaft",
+   "gloss": "man | -ship",
+   "meaning": "team",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Landschaft",
+   "gender": "f",
+   "parts": "Land -schaft",
+   "gloss": "land | -scape",
+   "meaning": "landscape",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Wohnung",
+   "gender": "f",
+   "parts": "wohn -ung",
+   "gloss": "to live | -ing",
+   "meaning": "flat",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Zeitung",
+   "gender": "f",
+   "parts": "Zeit -ung",
+   "gloss": "time | -ing",
+   "meaning": "newspaper",
+   "transparency": "medium",
+   "cefr": "A1"
+  },
+  {
+   "word": "Rechnung",
+   "gender": "f",
+   "parts": "rechn -ung",
+   "gloss": "to calculate | -ing",
+   "meaning": "bill, invoice",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Prüfung",
+   "gender": "f",
+   "parts": "prüf -ung",
+   "gloss": "to test | -ing",
+   "meaning": "exam",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Erfahrung",
+   "gender": "f",
+   "parts": "erfahr -ung",
+   "gloss": "to experience | -ing",
+   "meaning": "experience",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Entscheidung",
+   "gender": "f",
+   "parts": "entscheid -ung",
+   "gloss": "to decide | -ing",
+   "meaning": "decision",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Umgebung",
+   "gender": "f",
+   "parts": "umgeb -ung",
+   "gloss": "to surround | -ing",
+   "meaning": "surroundings",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Bedeutung",
+   "gender": "f",
+   "parts": "bedeut -ung",
+   "gloss": "to mean | -ing",
+   "meaning": "meaning",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Lehrer",
+   "gender": "m",
+   "parts": "lehr -er",
+   "gloss": "to teach | -er",
+   "meaning": "teacher",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Fahrer",
+   "gender": "m",
+   "parts": "fahr -er",
+   "gloss": "to drive | -er",
+   "meaning": "driver",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Verkäufer",
+   "gender": "m",
+   "parts": "verkäuf -er",
+   "gloss": "to sell | -er",
+   "meaning": "salesperson",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Arbeitgeber",
+   "gender": "m",
+   "parts": "Arbeit Geber",
+   "gloss": "work | giver",
+   "meaning": "employer",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Arbeitnehmer",
+   "gender": "m",
+   "parts": "Arbeit Nehmer",
+   "gloss": "work | taker",
+   "meaning": "employee",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Frühling",
+   "gender": "m",
+   "parts": "früh -ling",
+   "gloss": "early | -ling",
+   "meaning": "spring",
+   "transparency": "medium",
+   "cefr": "A1"
+  },
+  {
+   "word": "Lehrling",
+   "gender": "m",
+   "parts": "lehr -ling",
+   "gloss": "to teach | -ling",
+   "meaning": "apprentice",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Bäckerei",
+   "gender": "f",
+   "parts": "Bäcker -ei",
+   "gloss": "baker | -y",
+   "meaning": "bakery",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Metzgerei",
+   "gender": "f",
+   "parts": "Metzger -ei",
+   "gloss": "butcher | -y",
+   "meaning": "butcher's shop",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Gebäude",
+   "gender": "n",
+   "parts": "Ge- bäud -e",
+   "gloss": "collective | building | -",
+   "meaning": "building",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Gemüse",
+   "gender": "n",
+   "parts": "Ge- müs -e",
+   "gloss": "collective | vegetable | -",
+   "meaning": "vegetables",
+   "transparency": "opaque",
+   "cefr": "A1"
+  },
+  {
+   "word": "Gebirge",
+   "gender": "n",
+   "parts": "Ge- birg -e",
+   "gloss": "collective | mountain | -",
+   "meaning": "mountain range",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Gepäck",
+   "gender": "n",
+   "parts": "Ge- päck",
+   "gloss": "collective | packing",
+   "meaning": "luggage",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Fußball",
+   "gender": "m",
+   "parts": "Fuß Ball",
+   "gloss": "foot | ball",
+   "meaning": "football",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Handball",
+   "gender": "m",
+   "parts": "Hand Ball",
+   "gloss": "hand | ball",
+   "meaning": "handball",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Basketballplatz",
+   "gender": "m",
+   "parts": "Basketball Platz",
+   "gloss": "basketball | place",
+   "meaning": "basketball court",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Zahnarzt",
+   "gender": "m",
+   "parts": "Zahn Arzt",
+   "gloss": "tooth | doctor",
+   "meaning": "dentist",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Hausarzt",
+   "gender": "m",
+   "parts": "Haus Arzt",
+   "gloss": "house | doctor",
+   "meaning": "family doctor",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Facharzt",
+   "gender": "m",
+   "parts": "Fach Arzt",
+   "gloss": "subject | doctor",
+   "meaning": "specialist doctor",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Kopfschmerzen",
+   "gender": "m",
+   "parts": "Kopf Schmerzen",
+   "gloss": "head | pains",
+   "meaning": "headache",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Bauchschmerzen",
+   "gender": "m",
+   "parts": "Bauch Schmerzen",
+   "gloss": "belly | pains",
+   "meaning": "stomach ache",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Halsschmerzen",
+   "gender": "m",
+   "parts": "Hals Schmerzen",
+   "gloss": "throat | pains",
+   "meaning": "sore throat",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Krankenkasse",
+   "gender": "f",
+   "parts": "Kranke +n Kasse",
+   "gloss": "sick person | fund",
+   "meaning": "health insurer",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Sparkasse",
+   "gender": "f",
+   "parts": "Spar Kasse",
+   "gloss": "saving | fund",
+   "meaning": "savings bank",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Nachtisch",
+   "gender": "m",
+   "parts": "Nach Tisch",
+   "gloss": "after | table",
+   "meaning": "dessert",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Schreibtisch",
+   "gender": "m",
+   "parts": "Schreib Tisch",
+   "gloss": "writing | table",
+   "meaning": "desk",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Kühlschrank",
+   "gender": "m",
+   "parts": "Kühl Schrank",
+   "gloss": "cool | cupboard",
+   "meaning": "fridge",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Kleiderschrank",
+   "gender": "m",
+   "parts": "Kleid +er Schrank",
+   "gloss": "garment | cupboard",
+   "meaning": "wardrobe",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Waschmaschine",
+   "gender": "f",
+   "parts": "Wasch Maschine",
+   "gloss": "washing | machine",
+   "meaning": "washing machine",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Spülmaschine",
+   "gender": "f",
+   "parts": "Spül Maschine",
+   "gloss": "rinsing | machine",
+   "meaning": "dishwasher",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Fahrrad",
+   "gender": "n",
+   "parts": "Fahr Rad",
+   "gloss": "driving | wheel",
+   "meaning": "bicycle",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Lenkrad",
+   "gender": "n",
+   "parts": "Lenk Rad",
+   "gloss": "steering | wheel",
+   "meaning": "steering wheel",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Bahnhof",
+   "gender": "m",
+   "parts": "Bahn Hof",
+   "gloss": "track | yard",
+   "meaning": "railway station",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Flughafen",
+   "gender": "m",
+   "parts": "Flug Hafen",
+   "gloss": "flight | harbour",
+   "meaning": "airport",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Bauernhof",
+   "gender": "m",
+   "parts": "Bauer +n Hof",
+   "gloss": "farmer | yard",
+   "meaning": "farm",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Wasserhahn",
+   "gender": "m",
+   "parts": "Wasser Hahn",
+   "gloss": "water | cockerel",
+   "meaning": "tap",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Handtuch",
+   "gender": "n",
+   "parts": "Hand Tuch",
+   "gloss": "hand | cloth",
+   "meaning": "towel",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Tischtuch",
+   "gender": "n",
+   "parts": "Tisch Tuch",
+   "gloss": "table | cloth",
+   "meaning": "tablecloth",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Regenschirm",
+   "gender": "m",
+   "parts": "Regen Schirm",
+   "gloss": "rain | screen",
+   "meaning": "umbrella",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Bildschirm",
+   "gender": "m",
+   "parts": "Bild Schirm",
+   "gloss": "picture | screen",
+   "meaning": "screen, monitor",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Regenmantel",
+   "gender": "m",
+   "parts": "Regen Mantel",
+   "gloss": "rain | coat",
+   "meaning": "raincoat",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Winterjacke",
+   "gender": "f",
+   "parts": "Winter Jacke",
+   "gloss": "winter | jacket",
+   "meaning": "winter jacket",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Sonnenbrille",
+   "gender": "f",
+   "parts": "Sonne +n Brille",
+   "gloss": "sun | glasses",
+   "meaning": "sunglasses",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Lesebrille",
+   "gender": "f",
+   "parts": "Lese Brille",
+   "gloss": "reading | glasses",
+   "meaning": "reading glasses",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Muttersprache",
+   "gender": "f",
+   "parts": "Mutter Sprache",
+   "gloss": "mother | language",
+   "meaning": "native language",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Fremdsprache",
+   "gender": "f",
+   "parts": "Fremd Sprache",
+   "gloss": "foreign | language",
+   "meaning": "foreign language",
+   "transparency": "high",
+   "cefr": "A2"
+  },
+  {
+   "word": "Umgangssprache",
+   "gender": "f",
+   "parts": "Umgang +s Sprache",
+   "gloss": "dealings | language",
+   "meaning": "colloquial language",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Fachsprache",
+   "gender": "f",
+   "parts": "Fach Sprache",
+   "gloss": "subject | language",
+   "meaning": "technical language",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Weltkrieg",
+   "gender": "m",
+   "parts": "Welt Krieg",
+   "gloss": "world | war",
+   "meaning": "world war",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Bürgerkrieg",
+   "gender": "m",
+   "parts": "Bürger Krieg",
+   "gloss": "citizen | war",
+   "meaning": "civil war",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Umweltschutz",
+   "gender": "m",
+   "parts": "Umwelt Schutz",
+   "gloss": "environment | protection",
+   "meaning": "environmental protection",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Sonnenschutz",
+   "gender": "m",
+   "parts": "Sonne +n Schutz",
+   "gloss": "sun | protection",
+   "meaning": "sun protection",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Klimawandel",
+   "gender": "m",
+   "parts": "Klima Wandel",
+   "gloss": "climate | change",
+   "meaning": "climate change",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Zeitverschwendung",
+   "gender": "f",
+   "parts": "Zeit Verschwendung",
+   "gloss": "time | waste",
+   "meaning": "waste of time",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Lebenslauf",
+   "gender": "m",
+   "parts": "Leben +s Lauf",
+   "gloss": "life | run",
+   "meaning": "CV, résumé",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Führerscheinprüfung",
+   "gender": "f",
+   "parts": "Führerschein Prüfung",
+   "gloss": "driving licence | exam",
+   "meaning": "driving test",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Wochenende",
+   "gender": "n",
+   "parts": "Woche +n Ende",
+   "gloss": "week | end",
+   "meaning": "weekend",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Feierabend",
+   "gender": "m",
+   "parts": "Feier Abend",
+   "gloss": "celebration | evening",
+   "meaning": "end of the working day",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Mittagessen",
+   "gender": "n",
+   "parts": "Mittag Essen",
+   "gloss": "midday | eating",
+   "meaning": "lunch",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Abendessen",
+   "gender": "n",
+   "parts": "Abend Essen",
+   "gloss": "evening | eating",
+   "meaning": "dinner",
+   "transparency": "high",
+   "cefr": "A1"
+  },
+  {
+   "word": "Frühstückstisch",
+   "gender": "m",
+   "parts": "Frühstück +s Tisch",
+   "gloss": "breakfast | table",
+   "meaning": "breakfast table",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Nachbarschaft",
+   "gender": "f",
+   "parts": "Nachbar -schaft",
+   "gloss": "neighbour | -hood",
+   "meaning": "neighbourhood",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Wissenschaft",
+   "gender": "f",
+   "parts": "Wissen -schaft",
+   "gloss": "knowing | -ship",
+   "meaning": "science",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Gesellschaft",
+   "gender": "f",
+   "parts": "Gesell -schaft",
+   "gloss": "companion | -ship",
+   "meaning": "society",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Verantwortung",
+   "gender": "f",
+   "parts": "verantwort -ung",
+   "gloss": "to answer for | -ing",
+   "meaning": "responsibility",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Versicherung",
+   "gender": "f",
+   "parts": "versicher -ung",
+   "gloss": "to insure | -ing",
+   "meaning": "insurance",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Vorstellung",
+   "gender": "f",
+   "parts": "vorstell -ung",
+   "gloss": "to present | -ing",
+   "meaning": "idea, performance",
+   "transparency": "medium",
+   "cefr": "B1"
+  },
+  {
+   "word": "Bewerbung",
+   "gender": "f",
+   "parts": "bewerb -ung",
+   "gloss": "to apply | -ing",
+   "meaning": "application",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Ausbildungsplatz",
+   "gender": "m",
+   "parts": "Ausbildung +s Platz",
+   "gloss": "training | place",
+   "meaning": "training position",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Arbeitslosigkeit",
+   "gender": "f",
+   "parts": "arbeitslosig -keit",
+   "gloss": "unemployed | -ness",
+   "meaning": "unemployment",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Selbstständigkeit",
+   "gender": "f",
+   "parts": "selbstständig -keit",
+   "gloss": "self-standing | -ness",
+   "meaning": "independence",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Aufmerksamkeit",
+   "gender": "f",
+   "parts": "aufmerksam -keit",
+   "gloss": "attentive | -ness",
+   "meaning": "attention",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Zusammenhang",
+   "gender": "m",
+   "parts": "Zusammen Hang",
+   "gloss": "together | hanging",
+   "meaning": "connection, context",
+   "transparency": "medium",
+   "cefr": "B2"
+  },
+  {
+   "word": "Zusammenfassung",
+   "gender": "f",
+   "parts": "Zusammenfass -ung",
+   "gloss": "to summarise | -ing",
+   "meaning": "summary",
+   "transparency": "high",
+   "cefr": "B2"
+  },
+  {
+   "word": "Vergangenheit",
+   "gender": "f",
+   "parts": "vergangen -heit",
+   "gloss": "past | -ness",
+   "meaning": "the past",
+   "transparency": "high",
+   "cefr": "B1"
+  },
+  {
+   "word": "Zukunft",
+   "gender": "f",
+   "parts": "Zu Kunft",
+   "gloss": "to | coming",
+   "meaning": "future",
+   "transparency": "opaque",
+   "cefr": "A2"
+  },
+  {
+   "word": "Herkunft",
+   "gender": "f",
+   "parts": "Her Kunft",
+   "gloss": "hither | coming",
+   "meaning": "origin",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Ankunft",
+   "gender": "f",
+   "parts": "An Kunft",
+   "gloss": "at | coming",
+   "meaning": "arrival",
+   "transparency": "medium",
+   "cefr": "A2"
+  },
+  {
+   "word": "Unterkunft",
+   "gender": "f",
+   "parts": "Unter Kunft",
+   "gloss": "under | coming",
+   "meaning": "accommodation",
+   "transparency": "opaque",
+   "cefr": "B1"
+  },
+  {
+   "word": "Auskunft",
+   "gender": "f",
+   "parts": "Aus Kunft",
+   "gloss": "out | coming",
+   "meaning": "information",
+   "transparency": "opaque",
+   "cefr": "B1"
+  }
+ ],
+ "prefixes": [
+  {
+   "id": "ver",
+   "prefix": "ver-",
+   "separable": "no",
+   "operator": "away / wrongly / to completion / transformation",
+   "why": "The busiest prefix in German. If a verb has drifted somewhere odd, ver- usually did it.",
+   "note": "Watch the two opposite readings: versprechen is to promise, sich versprechen is to misspeak."
+  },
+  {
+   "id": "be",
+   "prefix": "be-",
+   "separable": "no",
+   "operator": "makes an intransitive verb transitive — apply the verb TO an object",
+   "why": "be- hands the verb a direct object it did not have: auf etwas antworten becomes etwas beantworten."
+  },
+  {
+   "id": "er",
+   "prefix": "er-",
+   "separable": "no",
+   "operator": "achieve / attain / bring to a result",
+   "why": "er- is about reaching the endpoint: finden is to find, erfinden is to find what was not there — to invent."
+  },
+  {
+   "id": "ent",
+   "prefix": "ent-",
+   "separable": "no",
+   "operator": "removal / away from / origination",
+   "why": "Two jobs that look opposite: taking away (entfernen) and coming into being (entstehen)."
+  },
+  {
+   "id": "zer",
+   "prefix": "zer-",
+   "separable": "no",
+   "operator": "destruction into pieces",
+   "why": "The most single-minded prefix in the language: whatever the stem is, zer- breaks it."
+  },
+  {
+   "id": "miss",
+   "prefix": "miss-",
+   "separable": "no",
+   "operator": "wrongly / failed",
+   "why": "Cognate with English mis-, and it behaves exactly the same way."
+  },
+  {
+   "id": "auf",
+   "prefix": "auf-",
+   "separable": "yes",
+   "operator": "up / open / onto",
+   "why": "Literally up or open — with one famous exception you simply have to learn.",
+   "note": "aufhören is the trap: 'to hear up' means to stop."
+  },
+  {
+   "id": "an",
+   "prefix": "an-",
+   "separable": "yes",
+   "operator": "at / toward / begin contact",
+   "why": "an- brings the action into contact with something: rufen is to call out, anrufen is to call AT someone down a phone."
+  },
+  {
+   "id": "aus",
+   "prefix": "aus-",
+   "separable": "yes",
+   "operator": "out / off / completion",
+   "why": "Out of something, or switched off — ausmachen manages both, plus 'to matter'."
+  },
+  {
+   "id": "mit",
+   "prefix": "mit-",
+   "separable": "yes",
+   "operator": "along with",
+   "why": "The easiest prefix in German: it always means 'along too'."
+  },
+  {
+   "id": "nach",
+   "prefix": "nach-",
+   "separable": "yes",
+   "operator": "after / following / re-do",
+   "why": "Doing it after someone, or doing it again: nachmachen is to copy, nachschlagen is to look up."
+  },
+  {
+   "id": "vor",
+   "prefix": "vor-",
+   "separable": "yes",
+   "operator": "before / forward / present",
+   "why": "Putting something in front of somebody, literally or figuratively — vorstellen is to place before, hence to introduce."
+  },
+  {
+   "id": "zu",
+   "prefix": "zu-",
+   "separable": "yes",
+   "operator": "closed / toward",
+   "why": "Shut, or aimed at someone: zumachen closes, zuhören aims your ears at a person."
+  },
+  {
+   "id": "ab",
+   "prefix": "ab-",
+   "separable": "yes",
+   "operator": "off / away / down",
+   "why": "Detaching or departing: abfahren is to drive off, abnehmen is to take off — including weight."
+  },
+  {
+   "id": "über",
+   "prefix": "über-",
+   "separable": "both",
+   "operator": "over — separable is physically over, inseparable is figuratively over",
+   "why": "The stress is the only difference, and it changes the word: ÜBERsetzen ferries you across a river, überSETZen turns English into German.",
+   "note": "Separable = stress on über, and a literal physical meaning. Inseparable = stress on the stem, and a figurative one."
+  },
+  {
+   "id": "um",
+   "prefix": "um-",
+   "separable": "both",
+   "operator": "around / re-",
+   "why": "UMfahren knocks the sign down; umFAHRen drives politely around it. One stress apart, opposite outcomes.",
+   "note": "Separable = stress on um. Inseparable = stress on the stem."
+  },
+  {
+   "id": "durch",
+   "prefix": "durch-",
+   "separable": "both",
+   "operator": "through",
+   "why": "DURCHbrechen snaps a branch in two; durchBRECHen bursts through a barrier.",
+   "note": "Separable = stress on durch, breaking apart. Inseparable = stress on the stem, passing through."
+  }
+ ],
+ "stems": [
+  {
+   "id": "stehen",
+   "stem": "stehen",
+   "gloss": "to stand",
+   "axis": true
+  },
+  {
+   "id": "kommen",
+   "stem": "kommen",
+   "gloss": "to come",
+   "axis": true
+  },
+  {
+   "id": "gehen",
+   "stem": "gehen",
+   "gloss": "to go",
+   "axis": true
+  },
+  {
+   "id": "fahren",
+   "stem": "fahren",
+   "gloss": "to drive, to travel",
+   "axis": true
+  },
+  {
+   "id": "setzen",
+   "stem": "setzen",
+   "gloss": "to set, to put",
+   "axis": true
+  },
+  {
+   "id": "ziehen",
+   "stem": "ziehen",
+   "gloss": "to pull",
+   "axis": true
+  },
+  {
+   "id": "sprechen",
+   "stem": "sprechen",
+   "gloss": "to speak",
+   "axis": true
+  },
+  {
+   "id": "nehmen",
+   "stem": "nehmen",
+   "gloss": "to take",
+   "axis": true
+  },
+  {
+   "id": "halten",
+   "stem": "halten",
+   "gloss": "to hold",
+   "axis": true
+  },
+  {
+   "id": "geben",
+   "stem": "geben",
+   "gloss": "to give",
+   "axis": true
+  },
+  {
+   "id": "fallen",
+   "stem": "fallen",
+   "gloss": "to fall",
+   "axis": true
+  },
+  {
+   "id": "sehen",
+   "stem": "sehen",
+   "gloss": "to see",
+   "axis": true
+  },
+  {
+   "id": "tragen",
+   "stem": "tragen",
+   "gloss": "to carry, to wear",
+   "axis": true
+  },
+  {
+   "id": "machen",
+   "stem": "machen",
+   "gloss": "to make, to do",
+   "axis": true
+  },
+  {
+   "id": "stellen",
+   "stem": "stellen",
+   "gloss": "to place",
+   "axis": true
+  },
+  {
+   "id": "schlagen",
+   "stem": "schlagen",
+   "gloss": "to hit, to strike",
+   "axis": true
+  },
+  {
+   "id": "legen",
+   "stem": "legen",
+   "gloss": "to lay",
+   "axis": true
+  },
+  {
+   "id": "brechen",
+   "stem": "brechen",
+   "gloss": "to break",
+   "axis": true
+  },
+  {
+   "id": "denken",
+   "stem": "denken",
+   "gloss": "to think",
+   "axis": true
+  },
+  {
+   "id": "hören",
+   "stem": "hören",
+   "gloss": "to hear",
+   "axis": true
+  },
+  {
+   "id": "achten",
+   "stem": "achten",
+   "gloss": "to heed",
+   "axis": false
+  },
+  {
+   "id": "armen",
+   "stem": "armen",
+   "gloss": "to take in the arms (bound stem)",
+   "axis": false
+  },
+  {
+   "id": "brauchen",
+   "stem": "brauchen",
+   "gloss": "to need",
+   "axis": false
+  },
+  {
+   "id": "bringen",
+   "stem": "bringen",
+   "gloss": "to bring",
+   "axis": false
+  },
+  {
+   "id": "deuten",
+   "stem": "deuten",
+   "gloss": "to interpret",
+   "axis": false
+  },
+  {
+   "id": "fangen",
+   "stem": "fangen",
+   "gloss": "to catch",
+   "axis": false
+  },
+  {
+   "id": "glücken",
+   "stem": "glücken",
+   "gloss": "to turn out well",
+   "axis": false
+  },
+  {
+   "id": "holen",
+   "stem": "holen",
+   "gloss": "to fetch",
+   "axis": false
+  },
+  {
+   "id": "lingen",
+   "stem": "lingen",
+   "gloss": "to succeed (bound stem, never stands alone)",
+   "axis": false
+  },
+  {
+   "id": "reißen",
+   "stem": "reißen",
+   "gloss": "to tear",
+   "axis": false
+  },
+  {
+   "id": "rufen",
+   "stem": "rufen",
+   "gloss": "to call",
+   "axis": false
+  },
+  {
+   "id": "sagen",
+   "stem": "sagen",
+   "gloss": "to say",
+   "axis": false
+  },
+  {
+   "id": "stören",
+   "stem": "stören",
+   "gloss": "to disturb",
+   "axis": false
+  },
+  {
+   "id": "trauen",
+   "stem": "trauen",
+   "gloss": "to trust",
+   "axis": false
+  },
+  {
+   "id": "verstehen",
+   "stem": "verstehen",
+   "gloss": "to understand (itself ver- + stehen)",
+   "axis": false
+  }
+ ],
+ "prefixVerbs": [
+  {
+   "prefix": "ver",
+   "stem": "stehen",
+   "verb": "verstehen",
+   "meaning": "to understand",
+   "separable": false,
+   "example": "Ich verstehe kein Wort.",
+   "exampleEnglish": "I don't understand a word.",
+   "cefr": "A1"
+  },
+  {
+   "prefix": "ver",
+   "stem": "sprechen",
+   "verb": "versprechen",
+   "meaning": "to promise",
+   "separable": false,
+   "example": "Er verspricht mir jedes Mal dasselbe.",
+   "exampleEnglish": "He promises me the same thing every time.",
+   "cefr": "A2"
+  },
+  {
+   "prefix": "ver",
+   "stem": "geben",
+   "verb": "vergeben",
+   "meaning": "to forgive, to award",
+   "separable": false,
+   "example": "Sie vergibt ihm alles.",
+   "exampleEnglish": "She forgives him everything.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "ver",
+   "stem": "gehen",
+   "verb": "vergehen",
+   "meaning": "to pass, to elapse",
+   "separable": false,
+   "example": "Die Zeit vergeht viel zu schnell.",
+   "exampleEnglish": "Time passes far too quickly.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "ver",
+   "stem": "halten",
+   "verb": "sich verhalten",
+   "meaning": "to behave",
+   "separable": false,
+   "example": "Er verhält sich sehr merkwürdig.",
+   "exampleEnglish": "He is behaving very oddly.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "ver",
+   "stem": "tragen",
+   "verb": "vertragen",
+   "meaning": "to tolerate, to get along",
+   "separable": false,
+   "example": "Ich vertrage keinen starken Kaffee.",
+   "exampleEnglish": "I can't take strong coffee.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "ver",
+   "stem": "legen",
+   "verb": "verlegen",
+   "meaning": "to mislay, to postpone",
+   "separable": false,
+   "example": "Ich verlege ständig meine Brille.",
+   "exampleEnglish": "I'm forever mislaying my glasses.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "ver",
+   "stem": "setzen",
+   "verb": "versetzen",
+   "meaning": "to transfer, to stand somebody up",
+   "separable": false,
+   "example": "Die Firma versetzt ihn nach Berlin.",
+   "exampleEnglish": "The company is transferring him to Berlin.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "ver",
+   "stem": "fallen",
+   "verb": "verfallen",
+   "meaning": "to decay, to expire",
+   "separable": false,
+   "example": "Der Gutschein verfällt am Freitag.",
+   "exampleEnglish": "The voucher expires on Friday.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "ver",
+   "stem": "hören",
+   "verb": "sich verhören",
+   "meaning": "to mishear",
+   "separable": false,
+   "example": "Da verhöre ich mich bestimmt.",
+   "exampleEnglish": "I'm surely mishearing that.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "be",
+   "stem": "kommen",
+   "verb": "bekommen",
+   "meaning": "to receive, to get",
+   "separable": false,
+   "example": "Ich bekomme jeden Tag zu viele E-Mails.",
+   "exampleEnglish": "I get too many emails every day.",
+   "cefr": "A1"
+  },
+  {
+   "prefix": "be",
+   "stem": "stellen",
+   "verb": "bestellen",
+   "meaning": "to order",
+   "separable": false,
+   "example": "Wir bestellen eine Pizza.",
+   "exampleEnglish": "We're ordering a pizza.",
+   "cefr": "A1"
+  },
+  {
+   "prefix": "be",
+   "stem": "halten",
+   "verb": "behalten",
+   "meaning": "to keep",
+   "separable": false,
+   "example": "Du kannst das Buch behalten.",
+   "exampleEnglish": "You can keep the book.",
+   "cefr": "A2"
+  },
+  {
+   "prefix": "be",
+   "stem": "sprechen",
+   "verb": "besprechen",
+   "meaning": "to discuss",
+   "separable": false,
+   "example": "Das besprechen wir morgen in Ruhe.",
+   "exampleEnglish": "We'll discuss that calmly tomorrow.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "be",
+   "stem": "stehen",
+   "verb": "bestehen",
+   "meaning": "to pass, to consist of",
+   "separable": false,
+   "example": "Die Prüfung besteht aus drei Teilen.",
+   "exampleEnglish": "The exam consists of three parts.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "be",
+   "stem": "setzen",
+   "verb": "besetzen",
+   "meaning": "to occupy",
+   "separable": false,
+   "example": "Dieser Platz ist leider besetzt.",
+   "exampleEnglish": "This seat is taken, unfortunately.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "be",
+   "stem": "legen",
+   "verb": "belegen",
+   "meaning": "to take (a course), to prove",
+   "separable": false,
+   "example": "Ich belege dieses Semester zwei Kurse.",
+   "exampleEnglish": "I'm taking two courses this semester.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "be",
+   "stem": "nehmen",
+   "verb": "sich benehmen",
+   "meaning": "to behave",
+   "separable": false,
+   "example": "Benimm dich bitte anständig.",
+   "exampleEnglish": "Please behave yourself properly.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "be",
+   "stem": "tragen",
+   "verb": "betragen",
+   "meaning": "to amount to",
+   "separable": false,
+   "example": "Die Miete beträgt achthundert Euro.",
+   "exampleEnglish": "The rent amounts to eight hundred euros.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "be",
+   "stem": "denken",
+   "verb": "bedenken",
+   "meaning": "to consider",
+   "separable": false,
+   "example": "Das solltest du gut bedenken.",
+   "exampleEnglish": "You should consider that carefully.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "er",
+   "stem": "halten",
+   "verb": "erhalten",
+   "meaning": "to receive, to preserve",
+   "separable": false,
+   "example": "Wir erhalten Ihre Unterlagen morgen.",
+   "exampleEnglish": "We'll receive your documents tomorrow.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "er",
+   "stem": "fahren",
+   "verb": "erfahren",
+   "meaning": "to find out, to experience",
+   "separable": false,
+   "example": "Davon erfahre ich immer als Letzter.",
+   "exampleEnglish": "I always find out about it last.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "er",
+   "stem": "setzen",
+   "verb": "ersetzen",
+   "meaning": "to replace",
+   "separable": false,
+   "example": "Wir ersetzen das defekte Teil kostenlos.",
+   "exampleEnglish": "We replace the faulty part free of charge.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "er",
+   "stem": "ziehen",
+   "verb": "erziehen",
+   "meaning": "to bring up, to educate",
+   "separable": false,
+   "example": "Sie erzieht ihre Kinder sehr streng.",
+   "exampleEnglish": "She brings her children up very strictly.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "er",
+   "stem": "tragen",
+   "verb": "ertragen",
+   "meaning": "to bear, to endure",
+   "separable": false,
+   "example": "Diesen Lärm ertrage ich nicht mehr.",
+   "exampleEnglish": "I can't bear this noise any longer.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "er",
+   "stem": "geben",
+   "verb": "ergeben",
+   "meaning": "to result in, to yield",
+   "separable": false,
+   "example": "Die Untersuchung ergibt nichts Neues.",
+   "exampleEnglish": "The investigation yields nothing new.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "er",
+   "stem": "stellen",
+   "verb": "erstellen",
+   "meaning": "to draw up, to create",
+   "separable": false,
+   "example": "Ich erstelle den Bericht bis Montag.",
+   "exampleEnglish": "I'll draw the report up by Monday.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "er",
+   "stem": "brechen",
+   "verb": "erbrechen",
+   "meaning": "to vomit",
+   "separable": false,
+   "example": "Dem Kind war schlecht und es erbrach.",
+   "exampleEnglish": "The child felt sick and vomited.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "ent",
+   "stem": "stehen",
+   "verb": "entstehen",
+   "meaning": "to arise, to come into being",
+   "separable": false,
+   "example": "So entstehen die meisten Missverständnisse.",
+   "exampleEnglish": "That is how most misunderstandings arise.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "ent",
+   "stem": "halten",
+   "verb": "enthalten",
+   "meaning": "to contain",
+   "separable": false,
+   "example": "Das Getränk enthält sehr viel Zucker.",
+   "exampleEnglish": "The drink contains a great deal of sugar.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "ent",
+   "stem": "sprechen",
+   "verb": "entsprechen",
+   "meaning": "to correspond to",
+   "separable": false,
+   "example": "Das entspricht nicht den Tatsachen.",
+   "exampleEnglish": "That does not correspond to the facts.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "ent",
+   "stem": "kommen",
+   "verb": "entkommen",
+   "meaning": "to escape",
+   "separable": false,
+   "example": "Der Dieb entkommt durch den Hinterausgang.",
+   "exampleEnglish": "The thief escapes through the back exit.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "ent",
+   "stem": "nehmen",
+   "verb": "entnehmen",
+   "meaning": "to take from, to gather",
+   "separable": false,
+   "example": "Das entnehme ich Ihrem Schreiben.",
+   "exampleEnglish": "I gather that from your letter.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "ent",
+   "stem": "ziehen",
+   "verb": "entziehen",
+   "meaning": "to withdraw, to take away",
+   "separable": false,
+   "example": "Man entzieht ihm den Führerschein.",
+   "exampleEnglish": "They are taking his driving licence away.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "ent",
+   "stem": "fallen",
+   "verb": "entfallen",
+   "meaning": "to be cancelled, to slip one's mind",
+   "separable": false,
+   "example": "Der Termin entfällt leider ersatzlos.",
+   "exampleEnglish": "The appointment is cancelled without replacement.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "ent",
+   "stem": "gehen",
+   "verb": "entgehen",
+   "meaning": "to escape someone's notice",
+   "separable": false,
+   "example": "Mir entgeht in diesem Haus nichts.",
+   "exampleEnglish": "Nothing escapes me in this house.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "zer",
+   "stem": "brechen",
+   "verb": "zerbrechen",
+   "meaning": "to break to pieces",
+   "separable": false,
+   "example": "Das dünne Glas zerbricht sehr leicht.",
+   "exampleEnglish": "The thin glass breaks very easily.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "zer",
+   "stem": "legen",
+   "verb": "zerlegen",
+   "meaning": "to take apart",
+   "separable": false,
+   "example": "Er zerlegt den Motor in alle Einzelteile.",
+   "exampleEnglish": "He takes the engine apart into all its pieces.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "zer",
+   "stem": "fallen",
+   "verb": "zerfallen",
+   "meaning": "to disintegrate",
+   "separable": false,
+   "example": "Die alte Mauer zerfällt langsam.",
+   "exampleEnglish": "The old wall is slowly crumbling.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "zer",
+   "stem": "schlagen",
+   "verb": "zerschlagen",
+   "meaning": "to smash",
+   "separable": false,
+   "example": "Der Sturm zerschlägt alle Fenster.",
+   "exampleEnglish": "The storm smashes all the windows.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "zer",
+   "stem": "setzen",
+   "verb": "zersetzen",
+   "meaning": "to decompose, to corrode",
+   "separable": false,
+   "example": "Die Säure zersetzt das Metall.",
+   "exampleEnglish": "The acid corrodes the metal.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "zer",
+   "stem": "gehen",
+   "verb": "zergehen",
+   "meaning": "to melt, to dissolve",
+   "separable": false,
+   "example": "Die Schokolade zergeht auf der Zunge.",
+   "exampleEnglish": "The chocolate melts on the tongue.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "zer",
+   "stem": "stören",
+   "verb": "zerstören",
+   "meaning": "to destroy",
+   "separable": false,
+   "example": "Das Feuer zerstört das ganze Haus.",
+   "exampleEnglish": "The fire destroys the whole house.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "zer",
+   "stem": "reißen",
+   "verb": "zerreißen",
+   "meaning": "to tear up",
+   "separable": false,
+   "example": "Sie zerreißt den Brief in kleine Stücke.",
+   "exampleEnglish": "She tears the letter into small pieces.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "miss",
+   "stem": "verstehen",
+   "verb": "missverstehen",
+   "meaning": "to misunderstand",
+   "separable": false,
+   "example": "Du missverstehst mich völlig.",
+   "exampleEnglish": "You are completely misunderstanding me.",
+   "cefr": "B1"
+  },
+  {
+   "prefix": "miss",
+   "stem": "fallen",
+   "verb": "missfallen",
+   "meaning": "to displease",
+   "separable": false,
+   "example": "Sein Ton missfällt mir sehr.",
+   "exampleEnglish": "His tone displeases me greatly.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "miss",
+   "stem": "trauen",
+   "verb": "misstrauen",
+   "meaning": "to distrust",
+   "separable": false,
+   "example": "Ich misstraue seinen Versprechen.",
+   "exampleEnglish": "I distrust his promises.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "miss",
+   "stem": "brauchen",
+   "verb": "missbrauchen",
+   "meaning": "to misuse, to abuse",
+   "separable": false,
+   "example": "Er missbraucht mein Vertrauen.",
+   "exampleEnglish": "He abuses my trust.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "miss",
+   "stem": "achten",
+   "verb": "missachten",
+   "meaning": "to disregard",
+   "separable": false,
+   "example": "Sie missachtet die Vorschrift.",
+   "exampleEnglish": "She disregards the regulation.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "miss",
+   "stem": "lingen",
+   "verb": "misslingen",
+   "meaning": "to fail, to go wrong",
+   "separable": false,
+   "example": "Der Kuchen misslingt mir jedes Mal.",
+   "exampleEnglish": "The cake goes wrong for me every time.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "miss",
+   "stem": "deuten",
+   "verb": "missdeuten",
+   "meaning": "to misinterpret",
+   "separable": false,
+   "example": "Man missdeutet solche Sätze leicht.",
+   "exampleEnglish": "Sentences like that are easily misinterpreted.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "miss",
+   "stem": "glücken",
+   "verb": "missglücken",
+   "meaning": "to fail, to miscarry",
+   "separable": false,
+   "example": "Der Versuch missglückt schon wieder.",
+   "exampleEnglish": "The attempt is failing yet again.",
+   "cefr": "B2"
+  },
+  {
+   "prefix": "auf",
+   "stem": "stehen",
+   "verb": "aufstehen",
+   "meaning": "to get up",
+   "separable": true,
+   "example": "Ich stehe jeden Morgen um sechs auf.",
+   "exampleEnglish": "I get up at six every morning.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "machen",
+   "verb": "aufmachen",
+   "meaning": "to open",
+   "separable": true,
+   "example": "Machst du bitte das Fenster auf?",
+   "exampleEnglish": "Will you open the window, please?",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "hören",
+   "verb": "aufhören",
+   "meaning": "to stop",
+   "separable": true,
+   "example": "Hör bitte mit dem Lärm auf.",
+   "exampleEnglish": "Please stop that noise.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "geben",
+   "verb": "aufgeben",
+   "meaning": "to give up, to post",
+   "separable": true,
+   "example": "Gib jetzt bloß nicht auf.",
+   "exampleEnglish": "Don't give up now.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "fallen",
+   "verb": "auffallen",
+   "meaning": "to stand out, to be noticed",
+   "separable": true,
+   "example": "Mir fällt an dem Text etwas auf.",
+   "exampleEnglish": "Something about the text strikes me.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "halten",
+   "verb": "aufhalten",
+   "meaning": "to hold up, to delay",
+   "separable": true,
+   "example": "Der Unfall hält uns eine ganze Stunde auf.",
+   "exampleEnglish": "The accident holds us up for a whole hour.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "nehmen",
+   "verb": "aufnehmen",
+   "meaning": "to record, to take in",
+   "separable": true,
+   "example": "Wir nehmen das Gespräch auf.",
+   "exampleEnglish": "We're recording the conversation.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "ziehen",
+   "verb": "aufziehen",
+   "meaning": "to raise (a child), to wind up",
+   "separable": true,
+   "example": "Sie zieht die Kinder ganz allein auf.",
+   "exampleEnglish": "She raises the children entirely alone.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "schlagen",
+   "verb": "aufschlagen",
+   "meaning": "to open (a book), to pitch",
+   "separable": true,
+   "example": "Schlagt bitte Seite zwanzig auf.",
+   "exampleEnglish": "Please open to page twenty.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "brechen",
+   "verb": "aufbrechen",
+   "meaning": "to set off, to break open",
+   "separable": true,
+   "example": "Wir brechen morgen früh auf.",
+   "exampleEnglish": "We're setting off early tomorrow.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "stellen",
+   "verb": "aufstellen",
+   "meaning": "to set up, to put up",
+   "separable": true,
+   "example": "Sie stellen das Zelt direkt am See auf.",
+   "exampleEnglish": "They're putting the tent up right by the lake.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "auf",
+   "stem": "legen",
+   "verb": "auflegen",
+   "meaning": "to hang up (the phone)",
+   "separable": true,
+   "example": "Bitte leg jetzt nicht auf.",
+   "exampleEnglish": "Please don't hang up now.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "kommen",
+   "verb": "ankommen",
+   "meaning": "to arrive",
+   "separable": true,
+   "example": "Der Zug kommt um sieben an.",
+   "exampleEnglish": "The train arrives at seven.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "ziehen",
+   "verb": "anziehen",
+   "meaning": "to put on (clothes), to attract",
+   "separable": true,
+   "example": "Zieh dir bitte eine Jacke an.",
+   "exampleEnglish": "Put a jacket on, please.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "rufen",
+   "verb": "anrufen",
+   "meaning": "to telephone",
+   "separable": true,
+   "example": "Ich rufe dich heute Abend an.",
+   "exampleEnglish": "I'll call you this evening.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "fangen",
+   "verb": "anfangen",
+   "meaning": "to begin",
+   "separable": true,
+   "example": "Der Film fängt gleich an.",
+   "exampleEnglish": "The film is starting in a moment.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "halten",
+   "verb": "anhalten",
+   "meaning": "to stop",
+   "separable": true,
+   "example": "Der Bus hält gleich an.",
+   "exampleEnglish": "The bus is stopping in a moment.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "sehen",
+   "verb": "ansehen",
+   "meaning": "to look at",
+   "separable": true,
+   "example": "Sieh dir das Bild genau an.",
+   "exampleEnglish": "Look at the picture closely.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "machen",
+   "verb": "anmachen",
+   "meaning": "to turn on",
+   "separable": true,
+   "example": "Mach bitte das Licht an.",
+   "exampleEnglish": "Turn the light on, please.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "nehmen",
+   "verb": "annehmen",
+   "meaning": "to accept, to assume",
+   "separable": true,
+   "example": "Ich nehme das Angebot an.",
+   "exampleEnglish": "I accept the offer.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "geben",
+   "verb": "angeben",
+   "meaning": "to state, to show off",
+   "separable": true,
+   "example": "Geben Sie bitte Ihre Adresse an.",
+   "exampleEnglish": "Please state your address.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "sprechen",
+   "verb": "ansprechen",
+   "meaning": "to address, to appeal to",
+   "separable": true,
+   "example": "Er spricht mich nie direkt an.",
+   "exampleEnglish": "He never addresses me directly.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "stellen",
+   "verb": "anstellen",
+   "meaning": "to hire, to switch on",
+   "separable": true,
+   "example": "Die Firma stellt zehn neue Leute an.",
+   "exampleEnglish": "The company is hiring ten new people.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "an",
+   "stem": "hören",
+   "verb": "anhören",
+   "meaning": "to listen to",
+   "separable": true,
+   "example": "Hör dir das Lied einmal an.",
+   "exampleEnglish": "Have a listen to this song.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "gehen",
+   "verb": "ausgehen",
+   "meaning": "to go out, to run out",
+   "separable": true,
+   "example": "Wir gehen heute Abend aus.",
+   "exampleEnglish": "We're going out this evening.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "sehen",
+   "verb": "aussehen",
+   "meaning": "to look (like)",
+   "separable": true,
+   "example": "Du siehst heute ziemlich müde aus.",
+   "exampleEnglish": "You look rather tired today.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "machen",
+   "verb": "ausmachen",
+   "meaning": "to turn off, to arrange, to matter",
+   "separable": true,
+   "example": "Mach bitte den Fernseher aus.",
+   "exampleEnglish": "Turn the television off, please.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "ziehen",
+   "verb": "ausziehen",
+   "meaning": "to move out, to take off",
+   "separable": true,
+   "example": "Wir ziehen Ende Juni aus.",
+   "exampleEnglish": "We're moving out at the end of June.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "geben",
+   "verb": "ausgeben",
+   "meaning": "to spend, to issue",
+   "separable": true,
+   "example": "Er gibt viel zu viel Geld aus.",
+   "exampleEnglish": "He spends far too much money.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "fallen",
+   "verb": "ausfallen",
+   "meaning": "to be cancelled",
+   "separable": true,
+   "example": "Der Unterricht fällt heute aus.",
+   "exampleEnglish": "Class is cancelled today.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "halten",
+   "verb": "aushalten",
+   "meaning": "to endure",
+   "separable": true,
+   "example": "Diese Hitze halte ich nicht aus.",
+   "exampleEnglish": "I can't stand this heat.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "sprechen",
+   "verb": "aussprechen",
+   "meaning": "to pronounce, to express",
+   "separable": true,
+   "example": "Wie spricht man dieses Wort aus?",
+   "exampleEnglish": "How do you pronounce this word?",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "stellen",
+   "verb": "ausstellen",
+   "meaning": "to exhibit, to issue",
+   "separable": true,
+   "example": "Das Museum stellt zwanzig Bilder aus.",
+   "exampleEnglish": "The museum is exhibiting twenty pictures.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "brechen",
+   "verb": "ausbrechen",
+   "meaning": "to break out",
+   "separable": true,
+   "example": "In der Stadt bricht Panik aus.",
+   "exampleEnglish": "Panic is breaking out in the city.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "denken",
+   "verb": "sich ausdenken",
+   "meaning": "to think up",
+   "separable": true,
+   "example": "Denk dir eine bessere Ausrede aus.",
+   "exampleEnglish": "Think up a better excuse.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "aus",
+   "stem": "kommen",
+   "verb": "auskommen",
+   "meaning": "to get by, to get along",
+   "separable": true,
+   "example": "Mit dem Geld komme ich gut aus.",
+   "exampleEnglish": "I get by well on that money.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "mit",
+   "stem": "kommen",
+   "verb": "mitkommen",
+   "meaning": "to come along",
+   "separable": true,
+   "example": "Kommst du heute Abend mit?",
+   "exampleEnglish": "Are you coming along tonight?",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "mit",
+   "stem": "nehmen",
+   "verb": "mitnehmen",
+   "meaning": "to take along",
+   "separable": true,
+   "example": "Nimm bitte den Schirm mit.",
+   "exampleEnglish": "Take the umbrella with you.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "mit",
+   "stem": "machen",
+   "verb": "mitmachen",
+   "meaning": "to join in",
+   "separable": true,
+   "example": "Bei dem Spiel mache ich nicht mit.",
+   "exampleEnglish": "I'm not joining in that game.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "mit",
+   "stem": "fahren",
+   "verb": "mitfahren",
+   "meaning": "to ride along",
+   "separable": true,
+   "example": "Ich fahre morgen gern bei euch mit.",
+   "exampleEnglish": "I'll gladly ride along with you tomorrow.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "mit",
+   "stem": "gehen",
+   "verb": "mitgehen",
+   "meaning": "to go along",
+   "separable": true,
+   "example": "Geht ihr nachher auch mit?",
+   "exampleEnglish": "Are you going along later too?",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "mit",
+   "stem": "bringen",
+   "verb": "mitbringen",
+   "meaning": "to bring along",
+   "separable": true,
+   "example": "Bring bitte etwas zu trinken mit.",
+   "exampleEnglish": "Bring something to drink, please.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "mit",
+   "stem": "halten",
+   "verb": "mithalten",
+   "meaning": "to keep up",
+   "separable": true,
+   "example": "Bei dem Tempo halte ich nicht mit.",
+   "exampleEnglish": "I can't keep up at that pace.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "mit",
+   "stem": "denken",
+   "verb": "mitdenken",
+   "meaning": "to think along, to pay attention",
+   "separable": true,
+   "example": "Bei der Arbeit denkt er kaum mit.",
+   "exampleEnglish": "He barely thinks along at work.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "mit",
+   "stem": "hören",
+   "verb": "mithören",
+   "meaning": "to listen in",
+   "separable": true,
+   "example": "Am Telefon hört jemand mit.",
+   "exampleEnglish": "Someone is listening in on the phone.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "nach",
+   "stem": "denken",
+   "verb": "nachdenken",
+   "meaning": "to think, to reflect",
+   "separable": true,
+   "example": "Ich denke oft über diese Frage nach.",
+   "exampleEnglish": "I often think about this question.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "nach",
+   "stem": "machen",
+   "verb": "nachmachen",
+   "meaning": "to imitate, to copy",
+   "separable": true,
+   "example": "Das Kind macht einfach alles nach.",
+   "exampleEnglish": "The child copies absolutely everything.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "nach",
+   "stem": "sehen",
+   "verb": "nachsehen",
+   "meaning": "to check, to look up",
+   "separable": true,
+   "example": "Ich sehe im Kalender kurz nach.",
+   "exampleEnglish": "I'll just check in the calendar.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "nach",
+   "stem": "schlagen",
+   "verb": "nachschlagen",
+   "meaning": "to look up (in a book)",
+   "separable": true,
+   "example": "Schlag das Wort im Wörterbuch nach.",
+   "exampleEnglish": "Look the word up in the dictionary.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "nach",
+   "stem": "geben",
+   "verb": "nachgeben",
+   "meaning": "to give in",
+   "separable": true,
+   "example": "Am Ende gibt sie doch nach.",
+   "exampleEnglish": "In the end she gives in after all.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "nach",
+   "stem": "kommen",
+   "verb": "nachkommen",
+   "meaning": "to follow on, to comply",
+   "separable": true,
+   "example": "Geh schon vor, ich komme gleich nach.",
+   "exampleEnglish": "Go on ahead, I'll follow shortly.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "nach",
+   "stem": "gehen",
+   "verb": "nachgehen",
+   "meaning": "to follow up, to run slow",
+   "separable": true,
+   "example": "Meine Uhr geht zwei Minuten nach.",
+   "exampleEnglish": "My watch runs two minutes slow.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "nach",
+   "stem": "sprechen",
+   "verb": "nachsprechen",
+   "meaning": "to repeat after",
+   "separable": true,
+   "example": "Sprechen Sie mir den Satz bitte nach.",
+   "exampleEnglish": "Please repeat the sentence after me.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "nach",
+   "stem": "legen",
+   "verb": "nachlegen",
+   "meaning": "to add more",
+   "separable": true,
+   "example": "Leg bitte noch ein Holzscheit nach.",
+   "exampleEnglish": "Put another log on, please.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "stellen",
+   "verb": "vorstellen",
+   "meaning": "to introduce, to imagine",
+   "separable": true,
+   "example": "Ich stelle dir gleich meinen Bruder vor.",
+   "exampleEnglish": "I'll introduce my brother to you in a moment.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "schlagen",
+   "verb": "vorschlagen",
+   "meaning": "to suggest",
+   "separable": true,
+   "example": "Ich schlage einen anderen Termin vor.",
+   "exampleEnglish": "I suggest a different date.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "kommen",
+   "verb": "vorkommen",
+   "meaning": "to occur, to seem",
+   "separable": true,
+   "example": "So etwas kommt hier selten vor.",
+   "exampleEnglish": "Something like that rarely occurs here.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "gehen",
+   "verb": "vorgehen",
+   "meaning": "to proceed, to run fast",
+   "separable": true,
+   "example": "Wie gehen wir jetzt am besten vor?",
+   "exampleEnglish": "How do we best proceed now?",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "machen",
+   "verb": "vormachen",
+   "meaning": "to demonstrate, to fool",
+   "separable": true,
+   "example": "Mach mir den Handgriff bitte einmal vor.",
+   "exampleEnglish": "Show me the manoeuvre once, please.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "nehmen",
+   "verb": "sich vornehmen",
+   "meaning": "to resolve to do",
+   "separable": true,
+   "example": "Ich nehme mir jedes Jahr dasselbe vor.",
+   "exampleEnglish": "I resolve on the same thing every year.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "sehen",
+   "verb": "vorsehen",
+   "meaning": "to plan for, to provide for",
+   "separable": true,
+   "example": "Das Gesetz sieht hohe Strafen vor.",
+   "exampleEnglish": "The law provides for heavy penalties.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "tragen",
+   "verb": "vortragen",
+   "meaning": "to present, to recite",
+   "separable": true,
+   "example": "Sie trägt ihr Gedicht der Klasse vor.",
+   "exampleEnglish": "She recites her poem to the class.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "ziehen",
+   "verb": "vorziehen",
+   "meaning": "to prefer, to bring forward",
+   "separable": true,
+   "example": "Ich ziehe den früheren Termin vor.",
+   "exampleEnglish": "I prefer the earlier appointment.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "vor",
+   "stem": "legen",
+   "verb": "vorlegen",
+   "meaning": "to present, to submit",
+   "separable": true,
+   "example": "Legen Sie bitte Ihren Ausweis vor.",
+   "exampleEnglish": "Please present your identity card.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "hören",
+   "verb": "zuhören",
+   "meaning": "to listen",
+   "separable": true,
+   "example": "Hör mir bitte einen Moment zu.",
+   "exampleEnglish": "Please listen to me for a moment.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "machen",
+   "verb": "zumachen",
+   "meaning": "to close",
+   "separable": true,
+   "example": "Mach bitte die Tür zu.",
+   "exampleEnglish": "Close the door, please.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "nehmen",
+   "verb": "zunehmen",
+   "meaning": "to increase, to put on weight",
+   "separable": true,
+   "example": "Im Winter nehme ich immer zu.",
+   "exampleEnglish": "I always put on weight in winter.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "geben",
+   "verb": "zugeben",
+   "meaning": "to admit",
+   "separable": true,
+   "example": "Er gibt seinen Fehler nie zu.",
+   "exampleEnglish": "He never admits his mistake.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "sehen",
+   "verb": "zusehen",
+   "meaning": "to watch",
+   "separable": true,
+   "example": "Sie sieht dem Spiel eine Stunde zu.",
+   "exampleEnglish": "She watches the game for an hour.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "kommen",
+   "verb": "zukommen",
+   "meaning": "to come toward, to be due",
+   "separable": true,
+   "example": "Da kommt viel Arbeit auf uns zu.",
+   "exampleEnglish": "A lot of work is coming our way.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "stellen",
+   "verb": "zustellen",
+   "meaning": "to deliver",
+   "separable": true,
+   "example": "Die Post stellt das Paket morgen zu.",
+   "exampleEnglish": "The post office delivers the parcel tomorrow.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "schlagen",
+   "verb": "zuschlagen",
+   "meaning": "to slam, to strike",
+   "separable": true,
+   "example": "Der Wind schlägt die Tür zu.",
+   "exampleEnglish": "The wind slams the door shut.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "legen",
+   "verb": "sich zulegen",
+   "meaning": "to get oneself",
+   "separable": true,
+   "example": "Ich lege mir bald ein Fahrrad zu.",
+   "exampleEnglish": "I'm getting myself a bicycle soon.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "zu",
+   "stem": "fallen",
+   "verb": "zufallen",
+   "meaning": "to fall shut",
+   "separable": true,
+   "example": "Die Tür fällt von allein zu.",
+   "exampleEnglish": "The door falls shut by itself.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "fahren",
+   "verb": "abfahren",
+   "meaning": "to depart",
+   "separable": true,
+   "example": "Der Zug fährt in zehn Minuten ab.",
+   "exampleEnglish": "The train departs in ten minutes.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "nehmen",
+   "verb": "abnehmen",
+   "meaning": "to lose weight, to take off",
+   "separable": true,
+   "example": "Im Sommer nehme ich immer ab.",
+   "exampleEnglish": "I always lose weight in summer.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "holen",
+   "verb": "abholen",
+   "meaning": "to pick up",
+   "separable": true,
+   "example": "Ich hole dich um acht ab.",
+   "exampleEnglish": "I'll pick you up at eight.",
+   "cefr": "A1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "sagen",
+   "verb": "absagen",
+   "meaning": "to cancel",
+   "separable": true,
+   "example": "Wir sagen das Treffen leider ab.",
+   "exampleEnglish": "We're cancelling the meeting, unfortunately.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "geben",
+   "verb": "abgeben",
+   "meaning": "to hand in",
+   "separable": true,
+   "example": "Geben Sie das Formular am Schalter ab.",
+   "exampleEnglish": "Hand the form in at the counter.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "stellen",
+   "verb": "abstellen",
+   "meaning": "to park, to switch off",
+   "separable": true,
+   "example": "Stell bitte den Motor ab.",
+   "exampleEnglish": "Switch the engine off, please.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "legen",
+   "verb": "ablegen",
+   "meaning": "to take off, to sit (an exam)",
+   "separable": true,
+   "example": "Legen Sie bitte den Mantel ab.",
+   "exampleEnglish": "Please take your coat off.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "brechen",
+   "verb": "abbrechen",
+   "meaning": "to break off, to abort",
+   "separable": true,
+   "example": "Wir brechen den Versuch hier ab.",
+   "exampleEnglish": "We're aborting the experiment here.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "halten",
+   "verb": "abhalten",
+   "meaning": "to hold (an event), to keep from",
+   "separable": true,
+   "example": "Nichts hält ihn von der Arbeit ab.",
+   "exampleEnglish": "Nothing keeps him from his work.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "ab",
+   "stem": "sehen",
+   "verb": "absehen",
+   "meaning": "to refrain from, to foresee",
+   "separable": true,
+   "example": "Von einer Strafe sehen wir diesmal ab.",
+   "exampleEnglish": "We're refraining from a penalty this time.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "über",
+   "stem": "setzen",
+   "verb": "übersetzen",
+   "meaning": "to ferry across",
+   "separable": true,
+   "example": "Der Fährmann setzt uns ans andere Ufer über.",
+   "exampleEnglish": "The ferryman takes us across to the other bank.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "über",
+   "stem": "setzen",
+   "verb": "übersetzen",
+   "meaning": "to translate",
+   "separable": false,
+   "example": "Sie übersetzt den Vertrag ins Deutsche.",
+   "exampleEnglish": "She is translating the contract into German.",
+   "cefr": "B1",
+   "stress": "stem"
+  },
+  {
+   "prefix": "über",
+   "stem": "gehen",
+   "verb": "übergehen",
+   "meaning": "to turn into, to pass over to",
+   "separable": true,
+   "example": "Das Gespräch geht schnell in einen Streit über.",
+   "exampleEnglish": "The conversation quickly turns into an argument.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "über",
+   "stem": "gehen",
+   "verb": "übergehen",
+   "meaning": "to ignore, to pass somebody over",
+   "separable": false,
+   "example": "Man übergeht sie bei jeder Beförderung.",
+   "exampleEnglish": "They pass her over for every promotion.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "über",
+   "stem": "ziehen",
+   "verb": "überziehen",
+   "meaning": "to put on over",
+   "separable": true,
+   "example": "Zieh dir noch einen Pullover über.",
+   "exampleEnglish": "Put a jumper on over that.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "über",
+   "stem": "ziehen",
+   "verb": "überziehen",
+   "meaning": "to overdraw",
+   "separable": false,
+   "example": "Er überzieht sein Konto jeden Monat.",
+   "exampleEnglish": "He overdraws his account every month.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "über",
+   "stem": "nehmen",
+   "verb": "übernehmen",
+   "meaning": "to take over",
+   "separable": false,
+   "example": "Sie übernimmt die Leitung im Mai.",
+   "exampleEnglish": "She takes over the management in May.",
+   "cefr": "B1",
+   "stress": "stem"
+  },
+  {
+   "prefix": "über",
+   "stem": "sehen",
+   "verb": "übersehen",
+   "meaning": "to overlook",
+   "separable": false,
+   "example": "Ich übersehe solche Fehler ständig.",
+   "exampleEnglish": "I overlook mistakes like that constantly.",
+   "cefr": "B1",
+   "stress": "stem"
+  },
+  {
+   "prefix": "über",
+   "stem": "tragen",
+   "verb": "übertragen",
+   "meaning": "to transmit, to broadcast",
+   "separable": false,
+   "example": "Das Spiel wird live übertragen.",
+   "exampleEnglish": "The match is broadcast live.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "über",
+   "stem": "legen",
+   "verb": "überlegen",
+   "meaning": "to think over",
+   "separable": false,
+   "example": "Ich überlege es mir noch.",
+   "exampleEnglish": "I'm still thinking it over.",
+   "cefr": "A2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "über",
+   "stem": "hören",
+   "verb": "überhören",
+   "meaning": "to fail to hear",
+   "separable": false,
+   "example": "Ich überhöre den Wecker fast jeden Morgen.",
+   "exampleEnglish": "I sleep through the alarm almost every morning.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "über",
+   "stem": "fallen",
+   "verb": "überfallen",
+   "meaning": "to attack, to mug",
+   "separable": false,
+   "example": "Räuber überfallen die Bank am Montag.",
+   "exampleEnglish": "Robbers attack the bank on Monday.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "um",
+   "stem": "fahren",
+   "verb": "umfahren",
+   "meaning": "to knock down by driving",
+   "separable": true,
+   "example": "Der Fahrer fährt das Schild um.",
+   "exampleEnglish": "The driver knocks the sign down.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "um",
+   "stem": "fahren",
+   "verb": "umfahren",
+   "meaning": "to drive around",
+   "separable": false,
+   "example": "Wir umfahren die Baustelle großräumig.",
+   "exampleEnglish": "We drive around the roadworks in a wide arc.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "um",
+   "stem": "stellen",
+   "verb": "umstellen",
+   "meaning": "to rearrange, to switch over",
+   "separable": true,
+   "example": "Wir stellen die Möbel im Wohnzimmer um.",
+   "exampleEnglish": "We're rearranging the furniture in the living room.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "um",
+   "stem": "stellen",
+   "verb": "umstellen",
+   "meaning": "to surround",
+   "separable": false,
+   "example": "Die Polizei umstellt das ganze Gebäude.",
+   "exampleEnglish": "The police surround the whole building.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "um",
+   "stem": "gehen",
+   "verb": "umgehen",
+   "meaning": "to deal with, to handle",
+   "separable": true,
+   "example": "Mit Kindern geht sie sehr geduldig um.",
+   "exampleEnglish": "She deals with children very patiently.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "um",
+   "stem": "gehen",
+   "verb": "umgehen",
+   "meaning": "to bypass, to evade",
+   "separable": false,
+   "example": "Er umgeht die Frage sehr geschickt.",
+   "exampleEnglish": "He evades the question very skilfully.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "um",
+   "stem": "ziehen",
+   "verb": "umziehen",
+   "meaning": "to move house, to change clothes",
+   "separable": true,
+   "example": "Wir ziehen im August nach Köln um.",
+   "exampleEnglish": "We're moving to Cologne in August.",
+   "cefr": "A2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "um",
+   "stem": "sehen",
+   "verb": "sich umsehen",
+   "meaning": "to look around",
+   "separable": true,
+   "example": "Sieh dich in Ruhe im Laden um.",
+   "exampleEnglish": "Have a good look around the shop.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "um",
+   "stem": "kommen",
+   "verb": "umkommen",
+   "meaning": "to perish",
+   "separable": true,
+   "example": "Bei dem Unglück kommen drei Menschen um.",
+   "exampleEnglish": "Three people perish in the accident.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "um",
+   "stem": "denken",
+   "verb": "umdenken",
+   "meaning": "to rethink",
+   "separable": true,
+   "example": "Hier denken wir alle langsam um.",
+   "exampleEnglish": "We are all slowly rethinking things here.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "um",
+   "stem": "armen",
+   "verb": "umarmen",
+   "meaning": "to embrace",
+   "separable": false,
+   "example": "Sie umarmt ihre Mutter zur Begrüßung.",
+   "exampleEnglish": "She embraces her mother in greeting.",
+   "cefr": "B1",
+   "stress": "stem"
+  },
+  {
+   "prefix": "durch",
+   "stem": "brechen",
+   "verb": "durchbrechen",
+   "meaning": "to break in two",
+   "separable": true,
+   "example": "Der Ast bricht unter dem Gewicht durch.",
+   "exampleEnglish": "The branch breaks in two under the weight.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "durch",
+   "stem": "brechen",
+   "verb": "durchbrechen",
+   "meaning": "to break through a barrier",
+   "separable": false,
+   "example": "Die Demonstranten durchbrechen die Absperrung.",
+   "exampleEnglish": "The demonstrators break through the barrier.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "durch",
+   "stem": "fahren",
+   "verb": "durchfahren",
+   "meaning": "to drive through without stopping",
+   "separable": true,
+   "example": "Wir fahren bis München durch.",
+   "exampleEnglish": "We're driving straight through to Munich.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "durch",
+   "stem": "fahren",
+   "verb": "durchfahren",
+   "meaning": "to run through, to travel through",
+   "separable": false,
+   "example": "Ein Schreck durchfährt mich.",
+   "exampleEnglish": "A shock runs through me.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "durch",
+   "stem": "setzen",
+   "verb": "durchsetzen",
+   "meaning": "to push through, to get one's way",
+   "separable": true,
+   "example": "Sie setzt ihren Vorschlag schließlich durch.",
+   "exampleEnglish": "She finally pushes her proposal through.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "durch",
+   "stem": "setzen",
+   "verb": "durchsetzen",
+   "meaning": "to intersperse, to riddle",
+   "separable": false,
+   "example": "Fehler durchsetzen den ganzen Text.",
+   "exampleEnglish": "Mistakes riddle the whole text.",
+   "cefr": "B2",
+   "stress": "stem"
+  },
+  {
+   "prefix": "durch",
+   "stem": "kommen",
+   "verb": "durchkommen",
+   "meaning": "to get through",
+   "separable": true,
+   "example": "Am Telefon komme ich einfach nicht durch.",
+   "exampleEnglish": "I simply can't get through on the phone.",
+   "cefr": "B2",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "durch",
+   "stem": "halten",
+   "verb": "durchhalten",
+   "meaning": "to hold out",
+   "separable": true,
+   "example": "Halt bitte noch zehn Minuten durch.",
+   "exampleEnglish": "Hold out for another ten minutes, please.",
+   "cefr": "B1",
+   "stress": "prefix"
+  },
+  {
+   "prefix": "durch",
+   "stem": "sehen",
+   "verb": "durchsehen",
+   "meaning": "to look through, to check",
+   "separable": true,
+   "example": "Sieh die Rechnung bitte noch einmal durch.",
+   "exampleEnglish": "Please look through the invoice once more.",
+   "cefr": "B2",
+   "stress": "prefix"
+  }
+ ]
+}

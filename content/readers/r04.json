@@ -1,0 +1,231 @@
+{
+ "id": "r04",
+ "title": "Warum Flaschen Geld wert sind",
+ "cefr": "A2",
+ "subtitle": "Das deutsche Pfandsystem und was es bewirkt",
+ "paragraphs": [
+  "Wer zum ersten Mal in einem deutschen Supermarkt einkauft, wundert sich oft über den Preis. Eine Flasche Wasser kostet plötzlich fünfundzwanzig Cent mehr als gedacht. Dieses Geld heißt Pfand. Man bekommt es zurück, sobald man die leere Flasche wieder in den Laden bringt.",
+  "Das System ist alt, aber es funktioniert erstaunlich gut. Fast alle Getränkeflaschen aus Plastik und Glas haben Pfand. Für eine Plastikflasche bekommt man fünfundzwanzig Cent, für eine Bierflasche acht Cent, für einen Kasten sogar mehrere Euro. In jedem größeren Supermarkt steht ein Automat, der die Flaschen frisst und einen Bon ausdruckt.",
+  "Der Effekt ist deutlich. In Deutschland werden mehr als neunzig Prozent der Pfandflaschen zurückgebracht. In Ländern ohne Pfand liegen die Zahlen viel niedriger. Wer einmal fünfundzwanzig Cent für eine Flasche bezahlt hat, wirft sie nicht einfach weg.",
+  "Es gibt noch einen zweiten Effekt, über den weniger gern gesprochen wird. Menschen mit wenig Geld sammeln Flaschen in Parks und an Bahnhöfen. Für manche ist das ein wichtiger Teil ihres Einkommens. Manche Leute stellen ihre leeren Flaschen deshalb neben den Mülleimer statt hinein, damit sich niemand bücken muss.",
+  "Nicht jede Flasche ist gleich. Manche werden gewaschen und bis zu fünfzig Mal wieder gefüllt. Andere werden geschmolzen und zu neuem Plastik verarbeitet. Umweltschützer sagen, nur die erste Art sei wirklich gut, denn Schmelzen kostet viel Energie.",
+  "Für Besucher aus dem Ausland bleibt das System trotzdem verwirrend. Welche Flasche hat Pfand und welche nicht? Die Antwort steht klein auf dem Etikett. Wer sich nicht sicher ist, nimmt die Flasche einfach mit und probiert es am Automaten.",
+  "Wer das System verstehen will, achtet am besten auf zwei Zeichen auf der Flasche. Das eine bedeutet, dass die Flasche gewaschen und neu gefüllt wird. Das andere bedeutet, dass sie eingeschmolzen wird. Beide kosten Pfand, aber nur das erste spart wirklich Energie. Nach ein paar Wochen erkennt man die Zeichen automatisch, und das Sammeln der leeren Flaschen neben der Wohnungstür gehört einfach zum Alltag."
+ ],
+ "questions": [
+  {
+   "question": "Was ist Pfand?",
+   "answers": [
+    "Geld das man für die Flasche zurückbekommt",
+    "ein Betrag den man beim Kauf zahlt und zurückerhält",
+    "Geld für die leere Flasche"
+   ]
+  },
+  {
+   "question": "Wie viel Pfand kostet eine Plastikflasche?",
+   "answers": [
+    "fünfundzwanzig Cent",
+    "25 Cent",
+    "fünfundzwanzig"
+   ]
+  },
+  {
+   "question": "Wie viele Pfandflaschen kommen in Deutschland zurück?",
+   "answers": [
+    "mehr als neunzig Prozent",
+    "über 90 Prozent",
+    "neunzig Prozent"
+   ]
+  },
+  {
+   "question": "Warum stellen manche Leute Flaschen neben den Mülleimer?",
+   "answers": [
+    "damit Sammler sie leichter nehmen können",
+    "damit sich niemand bücken muss",
+    "für Menschen die Flaschen sammeln"
+   ]
+  },
+  {
+   "question": "Welche Art von Flasche finden Umweltschützer besser?",
+   "answers": [
+    "die Flasche die wieder gefüllt wird",
+    "Mehrwegflaschen",
+    "die gewaschen und neu gefüllt wird"
+   ]
+  }
+ ],
+ "summary": "In Deutschland zahlt man beim Kauf von Getränken ein Pfand, das man beim Zurückbringen der Flasche wiederbekommt. Das System sorgt dafür, dass über neunzig Prozent der Flaschen zurückkommen. Für manche Menschen ist das Sammeln von Flaschen außerdem eine Einnahmequelle.",
+ "glossary": [
+  {
+   "lemma": "Pfand",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "deposit (on a bottle)"
+  },
+  {
+   "lemma": "fünfundzwanzig",
+   "pos": "num",
+   "gloss": "twenty-five"
+  },
+  {
+   "lemma": "füllen",
+   "pos": "verb",
+   "gloss": "to fill"
+  },
+  {
+   "lemma": "Zeichen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "sign, mark"
+  },
+  {
+   "lemma": "einkaufen",
+   "pos": "verb",
+   "gloss": "to shop, to buy"
+  },
+  {
+   "lemma": "Getränkeflasche",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "drinks bottle"
+  },
+  {
+   "lemma": "Plastikflasche",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "plastic bottle"
+  },
+  {
+   "lemma": "Bierflasche",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "beer bottle"
+  },
+  {
+   "lemma": "Kasten",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "crate, box"
+  },
+  {
+   "lemma": "groß",
+   "pos": "adj",
+   "gloss": "big, large"
+  },
+  {
+   "lemma": "Bon",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "receipt, voucher"
+  },
+  {
+   "lemma": "ausdrucken",
+   "pos": "verb",
+   "gloss": "to print out"
+  },
+  {
+   "lemma": "neunzig",
+   "pos": "num",
+   "gloss": "ninety"
+  },
+  {
+   "lemma": "Pfandflasche",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "returnable bottle"
+  },
+  {
+   "lemma": "zurückbringen",
+   "pos": "verb",
+   "gloss": "to bring back, to return"
+  },
+  {
+   "lemma": "Land",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "country, state, land"
+  },
+  {
+   "lemma": "zweit",
+   "pos": "adj",
+   "gloss": "second"
+  },
+  {
+   "lemma": "Park",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "park"
+  },
+  {
+   "lemma": "Einkommen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "income"
+  },
+  {
+   "lemma": "hinein",
+   "pos": "adv",
+   "gloss": "into, inwards"
+  },
+  {
+   "lemma": "bücken",
+   "pos": "verb",
+   "gloss": "to bend down"
+  },
+  {
+   "lemma": "verarbeiten",
+   "pos": "verb",
+   "gloss": "to process"
+  },
+  {
+   "lemma": "Umweltschützer",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "environmentalist"
+  },
+  {
+   "lemma": "Ausland",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "abroad, foreign countries"
+  },
+  {
+   "lemma": "Etikett",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "label"
+  },
+  {
+   "lemma": "achten",
+   "pos": "verb",
+   "gloss": "to pay attention, to respect"
+  },
+  {
+   "lemma": "einschmelzen",
+   "pos": "verb",
+   "gloss": "to melt down"
+  },
+  {
+   "lemma": "sparen",
+   "pos": "verb",
+   "gloss": "to save"
+  },
+  {
+   "lemma": "erkennen",
+   "pos": "verb",
+   "gloss": "to recognise"
+  },
+  {
+   "lemma": "automatisch",
+   "pos": "adj",
+   "gloss": "automatic"
+  },
+  {
+   "lemma": "Wohnungstür",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "flat door, apartment door"
+  }
+ ],
+ "wordCount": 320
+}

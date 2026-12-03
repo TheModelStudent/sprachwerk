@@ -1,0 +1,348 @@
+{
+ "id": "r06",
+ "title": "Der stille Sonntag",
+ "cefr": "B1",
+ "subtitle": "Warum in Deutschland sonntags fast alles geschlossen ist",
+ "paragraphs": [
+  "Wer an einem Sonntagmorgen zum ersten Mal durch eine deutsche Innenstadt läuft, hält die Stadt womöglich für evakuiert. Die Geschäfte sind zu, die Rollläden unten, die Fußgängerzone leer. Nur eine Bäckerei hat für ein paar Stunden geöffnet, und vor ihr steht eine erstaunlich lange Schlange.",
+  "Der Grund ist ein Gesetz, das älter ist als die Bundesrepublik. Die Verfassung schützt den Sonntag ausdrücklich als Tag der Arbeitsruhe und der seelischen Erhebung. Diese Formulierung stammt aus dem Jahr 1919 und steht bis heute unverändert im Grundgesetz. Kaum ein anderer Satz aus jener Zeit greift so unmittelbar in den Alltag ein.",
+  "Konkret bedeutet das: Läden bleiben geschlossen. Ausnahmen gibt es für Bahnhöfe, Flughäfen, Tankstellen und Apotheken im Notdienst, außerdem für einige verkaufsoffene Sonntage im Jahr, die jede Stadt einzeln beschließen muss. Wer sonntags Milch braucht und keinen Bahnhof in der Nähe hat, hat schlicht Pech.",
+  "Diskutiert wird darüber seit Jahrzehnten. Der Handel argumentiert, dass Kunden längst online bestellen und Pakete auch sonntags ankommen. Wenn ein Klick erlaubt sei, warum dann nicht ein Ladenbesuch? Gewerkschaften halten dagegen, dass hinter jedem geöffneten Laden Menschen stehen, die dann arbeiten müssen, meist zu schlechten Bedingungen. Die Kirchen wiederum verteidigen den Sonntag als gemeinsamen freien Tag, der allen gehört.",
+  "Interessant ist, dass die Zustimmung in der Bevölkerung stabil bleibt. In Umfragen sprechen sich regelmäßig deutliche Mehrheiten dafür aus, den Sonntag so zu lassen, wie er ist. Selbst viele jüngere Befragte, die sonst wenig von Traditionen halten, wollen einen Tag, an dem niemand einkaufen muss.",
+  "Man kann darin eine kollektive Vereinbarung sehen. Solange alle Läden zu sind, verpasst niemand etwas. Öffnete ein einziger, müssten die anderen nachziehen, und der freie Tag wäre für die Beschäftigten verloren. Der Zwang schützt in diesem Fall genau das, was er einschränkt.",
+  "Für Zugezogene bleibt es trotzdem eine Umstellung. Man lernt schnell, samstags an den Sonntag zu denken. Und irgendwann merkt man, dass ein Tag ohne Geschäfte auch ein Tag ohne Entscheidungen ist. Manche empfinden das als Einschränkung, andere als das genaue Gegenteil."
+ ],
+ "questions": [
+  {
+   "question": "Warum sind sonntags die Geschäfte geschlossen?",
+   "answers": [
+    "weil ein Gesetz es vorschreibt",
+    "das Grundgesetz schützt den Sonntag",
+    "wegen der gesetzlichen Sonntagsruhe"
+   ]
+  },
+  {
+   "question": "Aus welchem Jahr stammt die Formulierung im Grundgesetz?",
+   "answers": [
+    "aus dem Jahr 1919",
+    "1919",
+    "von 1919"
+   ]
+  },
+  {
+   "question": "Welche Ausnahmen nennt der Text?",
+   "answers": [
+    "Bahnhöfe Flughäfen Tankstellen und Apotheken",
+    "Bahnhöfe und Tankstellen",
+    "Apotheken im Notdienst und Bahnhöfe"
+   ]
+  },
+  {
+   "question": "Womit argumentieren die Gewerkschaften?",
+   "answers": [
+    "die Beschäftigten müssten dann arbeiten",
+    "hinter jedem Laden stehen Menschen die arbeiten",
+    "wegen der Arbeitsbedingungen"
+   ]
+  },
+  {
+   "question": "Wie steht die Bevölkerung zum geschlossenen Sonntag?",
+   "answers": [
+    "die Mehrheit ist dafür ihn zu behalten",
+    "die Zustimmung bleibt stabil",
+    "deutliche Mehrheiten wollen ihn so lassen"
+   ]
+  }
+ ],
+ "summary": "In Deutschland bleiben die Geschäfte sonntags geschlossen, weil das Grundgesetz den Sonntag als Ruhetag schützt. Handel und Gewerkschaften streiten seit Jahrzehnten darüber, doch die Mehrheit der Bevölkerung will die Regelung behalten. Sie funktioniert als kollektive Vereinbarung, die den freien Tag für alle sichert.",
+ "glossary": [
+  {
+   "lemma": "sonntags",
+   "pos": "adv",
+   "gloss": "on Sundays"
+  },
+  {
+   "lemma": "Sonntagmorgen",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "Sunday morning"
+  },
+  {
+   "lemma": "Innenstadt",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "city centre"
+  },
+  {
+   "lemma": "evakuieren",
+   "pos": "verb",
+   "gloss": "to evacuate"
+  },
+  {
+   "lemma": "Rollladen",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "roller shutter"
+  },
+  {
+   "lemma": "Fußgängerzone",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "pedestrian zone"
+  },
+  {
+   "lemma": "Bäckerei",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "bakery"
+  },
+  {
+   "lemma": "öffnen",
+   "pos": "verb",
+   "gloss": "to open"
+  },
+  {
+   "lemma": "Schlange",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "queue, snake"
+  },
+  {
+   "lemma": "Bundesrepublik",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "Federal Republic"
+  },
+  {
+   "lemma": "Verfassung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "constitution"
+  },
+  {
+   "lemma": "ausdrücklich",
+   "pos": "adj",
+   "gloss": "explicit, express"
+  },
+  {
+   "lemma": "Arbeitsruhe",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "rest from work"
+  },
+  {
+   "lemma": "seelisch",
+   "pos": "adj",
+   "gloss": "mental, spiritual"
+  },
+  {
+   "lemma": "Erhebung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "survey, elevation"
+  },
+  {
+   "lemma": "Formulierung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "wording, formulation"
+  },
+  {
+   "lemma": "stammen",
+   "pos": "verb",
+   "gloss": "to come from, to originate"
+  },
+  {
+   "lemma": "unverändert",
+   "pos": "adj",
+   "gloss": "unchanged"
+  },
+  {
+   "lemma": "Grundgesetz",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Basic Law (German constitution)"
+  },
+  {
+   "lemma": "ander",
+   "pos": "adj",
+   "gloss": "other"
+  },
+  {
+   "lemma": "unmittelbar",
+   "pos": "adj",
+   "gloss": "immediate, direct"
+  },
+  {
+   "lemma": "Flughafen",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "airport"
+  },
+  {
+   "lemma": "Tankstelle",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "petrol station"
+  },
+  {
+   "lemma": "Apotheke",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "pharmacy"
+  },
+  {
+   "lemma": "Notdienst",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "emergency service"
+  },
+  {
+   "lemma": "verkaufsoffen",
+   "pos": "adj",
+   "gloss": "open for trading (of a Sunday)"
+  },
+  {
+   "lemma": "Milch",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "milk"
+  },
+  {
+   "lemma": "schlicht",
+   "pos": "adj",
+   "gloss": "simple, plain"
+  },
+  {
+   "lemma": "Pech",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "bad luck"
+  },
+  {
+   "lemma": "Kunde",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "customer"
+  },
+  {
+   "lemma": "online",
+   "pos": "adv",
+   "gloss": "online"
+  },
+  {
+   "lemma": "Paket",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "parcel, package"
+  },
+  {
+   "lemma": "ankommen",
+   "pos": "verb",
+   "gloss": "to arrive"
+  },
+  {
+   "lemma": "Klick",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "click"
+  },
+  {
+   "lemma": "Ladenbesuch",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "shop visit"
+  },
+  {
+   "lemma": "interessant",
+   "pos": "adj",
+   "gloss": "interesting"
+  },
+  {
+   "lemma": "Zustimmung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "approval, agreement"
+  },
+  {
+   "lemma": "selbst",
+   "pos": "adv",
+   "gloss": "even; oneself"
+  },
+  {
+   "lemma": "jung",
+   "pos": "adj",
+   "gloss": "young"
+  },
+  {
+   "lemma": "Befragte",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "respondent, person surveyed"
+  },
+  {
+   "lemma": "Tradition",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "tradition"
+  },
+  {
+   "lemma": "Vereinbarung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "agreement"
+  },
+  {
+   "lemma": "nachziehen",
+   "pos": "verb",
+   "gloss": "to follow suit"
+  },
+  {
+   "lemma": "Beschäftigte",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "employee"
+  },
+  {
+   "lemma": "Fall",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "case, fall"
+  },
+  {
+   "lemma": "einschränken",
+   "pos": "verb",
+   "gloss": "to restrict, to limit"
+  },
+  {
+   "lemma": "Zugezogene",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "newcomer, person who moved in"
+  },
+  {
+   "lemma": "Umstellung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "changeover, adjustment"
+  },
+  {
+   "lemma": "samstags",
+   "pos": "adv",
+   "gloss": "on Saturdays"
+  },
+  {
+   "lemma": "Einschränkung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "restriction"
+  },
+  {
+   "lemma": "Gegenteil",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "opposite"
+  }
+ ],
+ "wordCount": 328
+}

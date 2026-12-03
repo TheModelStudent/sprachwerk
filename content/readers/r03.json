@@ -1,0 +1,250 @@
+{
+ "id": "r03",
+ "title": "Der Späti",
+ "cefr": "A2",
+ "subtitle": "Warum kleine Läden in Berlin so wichtig sind",
+ "paragraphs": [
+  "In Berlin gibt es Läden, die aufhaben, wenn alles andere zu ist. Sie heißen Spätkauf oder kurz Späti. Man bekommt dort Getränke, Zigaretten, Schokolade, manchmal auch Klopapier und Batterien. Und man bekommt etwas, das schwerer zu beschreiben ist: einen Ort, an dem abends immer jemand ist.",
+  "Ein Späti ist selten schön. Das Licht ist zu hell, die Regale stehen eng, und der Kühlschrank brummt. Aber genau deshalb funktioniert er. Wer um elf Uhr abends merkt, dass er kein Bier für seine Gäste hat, geht nicht in den Supermarkt, denn der hat längst geschlossen. Er geht zum Späti an der Ecke.",
+  "In anderen Städten gibt es Ähnliches, aber in Berlin gehört der Späti zum Stadtbild. Vor der Tür stehen ein paar Bierkästen als Sitzplätze. Im Sommer sitzen dort Leute, die sich vorher nicht kannten, und reden bis nach Mitternacht.",
+  "Rechtlich ist die Sache schwierig. In Deutschland gibt es ein Gesetz, das den Verkauf am Sonntag stark begrenzt. Viele Spätis öffnen trotzdem, und immer wieder gibt es Ärger mit der Stadt. Manche Besitzer haben schon hohe Strafen bezahlt. Sie sagen, ohne den Sonntag lohne sich der Laden nicht.",
+  "Dazu kommt die Miete. In vielen Vierteln sind die Mieten so stark gestiegen, dass kleine Läden verschwinden. An ihrer Stelle öffnen Cafés, in denen ein Kaffee fünf Euro kostet. Wer lange in einem Viertel wohnt, merkt das sofort.",
+  "Vielleicht ist der Späti deshalb so beliebt geworden. Er ist billig, er ist offen, und er fragt nicht, wer man ist. In einer Stadt, die sich schnell verändert, bleibt er ein Stück Alltag, auf das man sich verlassen kann.",
+  "Wer länger in Berlin lebt, hat meistens einen bestimmten Späti, zu dem er geht. Man kennt den Besitzer, man weiß, wo die Milch steht, und man bekommt manchmal etwas angeschrieben, wenn das Geld gerade fehlt. Solche kleinen Beziehungen entstehen nicht in großen Läden. Sie entstehen dort, wo jemand jeden Abend hinter derselben Kasse sitzt und die Gesichter wiedererkennt."
+ ],
+ "questions": [
+  {
+   "question": "Was kann man in einem Späti kaufen?",
+   "answers": [
+    "Getränke Zigaretten und Schokolade",
+    "Getränke und kleine Dinge",
+    "Bier Süßigkeiten und Klopapier"
+   ]
+  },
+  {
+   "question": "Warum geht man abends zum Späti und nicht in den Supermarkt?",
+   "answers": [
+    "der Supermarkt hat geschlossen",
+    "Supermärkte sind abends zu",
+    "weil der Supermarkt nicht mehr offen ist"
+   ]
+  },
+  {
+   "question": "Welches rechtliche Problem haben viele Spätis?",
+   "answers": [
+    "der Verkauf am Sonntag ist begrenzt",
+    "sie dürfen sonntags nicht öffnen",
+    "das Gesetz verbietet den Sonntagsverkauf"
+   ]
+  },
+  {
+   "question": "Warum verschwinden kleine Läden aus manchen Vierteln?",
+   "answers": [
+    "die Mieten sind zu stark gestiegen",
+    "wegen der hohen Mieten",
+    "sie können die Miete nicht mehr zahlen"
+   ]
+  },
+  {
+   "question": "Was macht den Späti für viele Menschen wertvoll?",
+   "answers": [
+    "er ist billig und immer offen",
+    "man trifft dort Leute",
+    "er gehört zum Alltag"
+   ]
+  }
+ ],
+ "summary": "Spätis sind kleine Berliner Läden, die abends und nachts geöffnet haben. Sie sind praktisch, billig und zugleich ein sozialer Treffpunkt im Viertel. Strenge Sonntagsgesetze und steigende Mieten bedrohen aber ihre Zukunft.",
+ "glossary": [
+  {
+   "lemma": "Späti",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "late-night corner shop (Berlin)"
+  },
+  {
+   "lemma": "Berlin",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "Berlin"
+  },
+  {
+   "lemma": "Besitzer",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "owner"
+  },
+  {
+   "lemma": "aufhaben",
+   "pos": "verb",
+   "gloss": "to be open (of a shop)"
+  },
+  {
+   "lemma": "Spätkauf",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "late-night shop"
+  },
+  {
+   "lemma": "Zigarette",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "cigarette"
+  },
+  {
+   "lemma": "Schokolade",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "chocolate"
+  },
+  {
+   "lemma": "Klopapier",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "toilet paper"
+  },
+  {
+   "lemma": "Batterie",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "battery"
+  },
+  {
+   "lemma": "beschreiben",
+   "pos": "verb",
+   "gloss": "to describe"
+  },
+  {
+   "lemma": "hell",
+   "pos": "adj",
+   "gloss": "bright, light"
+  },
+  {
+   "lemma": "Regal",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "shelf, shelving unit"
+  },
+  {
+   "lemma": "Kühlschrank",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "fridge, refrigerator"
+  },
+  {
+   "lemma": "brummen",
+   "pos": "verb",
+   "gloss": "to hum, to drone"
+  },
+  {
+   "lemma": "Gast",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "guest"
+  },
+  {
+   "lemma": "Ecke",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "corner"
+  },
+  {
+   "lemma": "Bierkasten",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "crate of beer"
+  },
+  {
+   "lemma": "Sitzplatz",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "seat"
+  },
+  {
+   "lemma": "Mitternacht",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "midnight"
+  },
+  {
+   "lemma": "Verkauf",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "sale, selling"
+  },
+  {
+   "lemma": "begrenzen",
+   "pos": "verb",
+   "gloss": "to limit, to restrict"
+  },
+  {
+   "lemma": "Ärger",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "trouble, annoyance"
+  },
+  {
+   "lemma": "hoch",
+   "pos": "adj",
+   "gloss": "high, tall"
+  },
+  {
+   "lemma": "lohnen",
+   "pos": "verb",
+   "gloss": "to be worth it"
+  },
+  {
+   "lemma": "Viertel",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "quarter, district"
+  },
+  {
+   "lemma": "Café",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "café"
+  },
+  {
+   "lemma": "Kaffee",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "coffee"
+  },
+  {
+   "lemma": "Milch",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "milk"
+  },
+  {
+   "lemma": "anschreiben",
+   "pos": "verb",
+   "gloss": "to put on the tab, to write to"
+  },
+  {
+   "lemma": "Beziehung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "relationship"
+  },
+  {
+   "lemma": "Kasse",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "till, checkout"
+  },
+  {
+   "lemma": "Gesicht",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "face"
+  },
+  {
+   "lemma": "wiedererkennen",
+   "pos": "verb",
+   "gloss": "to recognise again"
+  }
+ ],
+ "wordCount": 321
+}

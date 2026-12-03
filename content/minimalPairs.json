@@ -1,0 +1,112 @@
+{
+ "version": "2026-07-26.1",
+ "description": "Minimal pairs for the ear-training module (SPEC §3.6.4). Each pair differs in exactly ONE phonemic contrast, which is what makes it a minimal pair and what makes the drill diagnostic: getting it wrong points at a specific sound, not at 'listening' in general.",
+ "contrasts": [
+  {
+   "id": "vowel-length",
+   "tag": "pron.vowel-length",
+   "label": "Long vs short vowel",
+   "statement": "A doubled vowel, a silent h, or ie means the vowel is long. A doubled consonant means it is short.",
+   "why": "Vowel length is phonemic in German: it is the only thing separating these words, so ignoring it makes you unintelligible rather than merely accented."
+  },
+  {
+   "id": "umlaut",
+   "tag": "pron.umlaut",
+   "label": "Umlaut vs plain vowel",
+   "statement": "ä, ö and ü are separate vowels, produced with the tongue where the plain vowel is but the lips rounded (ö, ü) or spread (ä).",
+   "why": "English has no ö or ü, so the ear does not hear them until it is trained to. Most plurals and most comparatives depend on this contrast."
+  },
+  {
+   "id": "ch-laut",
+   "tag": "pron.ch-laut",
+   "label": "ich-Laut vs ach-Laut vs sch",
+   "statement": "ch is soft after i, e, ä, ö, ü and consonants; hard after a, o, u; and sch is a third sound entirely.",
+   "why": "Which ch you get is fully predictable from the preceding vowel, so this is a rule to apply rather than a set of words to memorise."
+  },
+  {
+   "id": "final-devoicing",
+   "tag": "pron.final-devoicing",
+   "label": "Final devoicing",
+   "statement": "b, d, g at the end of a word are pronounced p, t, k. Rad and Rat are homophones.",
+   "why": "The spelling keeps the voiced letter because the plural reveals it — Räder, not *Räter. Hearing them as identical is correct; the difference is grammatical, not audible."
+  },
+  {
+   "id": "diphthong",
+   "tag": "pron.vowel-length",
+   "label": "ei vs eu/äu",
+   "statement": "ei is [aɪ] as in English 'eye'. eu and äu are both [ɔʏ], as in English 'boy'.",
+   "why": "Both are spelled with vowel pairs an English reader wants to say the English way, and the two German diphthongs are nothing like each other."
+  },
+  {
+   "id": "r-vocalisation",
+   "tag": "pron.r",
+   "label": "Vocalised r",
+   "statement": "Final -er is a vowel close to a short 'a'. An r before a consonant colours the vowel rather than being pronounced.",
+   "why": "The English r is the single most audible marker of an English accent in German, and word-final -er is where it is most avoidable."
+  }
+ ],
+ "pairs": [
+  { "contrast": "vowel-length", "a": "Staat", "b": "Stadt", "aGloss": "state", "bGloss": "city", "aGender": "m", "bGender": "f", "note": "Staat has a long a, Stadt a short one — the doubled t is what shortens it." },
+  { "contrast": "vowel-length", "a": "Ofen", "b": "offen", "aGloss": "oven", "bGloss": "open", "aGender": "m" },
+  { "contrast": "vowel-length", "a": "Miete", "b": "Mitte", "aGloss": "rent", "bGloss": "middle", "aGender": "f", "bGender": "f" },
+  { "contrast": "vowel-length", "a": "fühlen", "b": "füllen", "aGloss": "to feel", "bGloss": "to fill" },
+  { "contrast": "vowel-length", "a": "Wahl", "b": "Wall", "aGloss": "election, choice", "bGloss": "rampart", "aGender": "f", "bGender": "m" },
+  { "contrast": "vowel-length", "a": "beten", "b": "Betten", "aGloss": "to pray", "bGloss": "beds" },
+  { "contrast": "vowel-length", "a": "Bahn", "b": "Bann", "aGloss": "train, track", "bGloss": "ban, spell", "aGender": "f", "bGender": "m" },
+  { "contrast": "vowel-length", "a": "Höhle", "b": "Hölle", "aGloss": "cave", "bGloss": "hell", "aGender": "f", "bGender": "f" },
+  { "contrast": "vowel-length", "a": "Rate", "b": "Ratte", "aGloss": "instalment", "bGloss": "rat", "aGender": "f", "bGender": "f" },
+  { "contrast": "vowel-length", "a": "Schafe", "b": "schaffe", "aGloss": "sheep (pl.)", "bGloss": "I manage" },
+  { "contrast": "vowel-length", "a": "ihn", "b": "in", "aGloss": "him", "bGloss": "in" },
+  { "contrast": "vowel-length", "a": "Hüte", "b": "Hütte", "aGloss": "hats", "bGloss": "hut, cabin", "bGender": "f" },
+
+  { "contrast": "umlaut", "a": "Mutter", "b": "Mütter", "aGloss": "mother", "bGloss": "mothers", "aGender": "f", "bGender": "f" },
+  { "contrast": "umlaut", "a": "schon", "b": "schön", "aGloss": "already", "bGloss": "beautiful" },
+  { "contrast": "umlaut", "a": "Vater", "b": "Väter", "aGloss": "father", "bGloss": "fathers", "aGender": "m", "bGender": "m" },
+  { "contrast": "umlaut", "a": "Bruder", "b": "Brüder", "aGloss": "brother", "bGloss": "brothers", "aGender": "m", "bGender": "m" },
+  { "contrast": "umlaut", "a": "konnte", "b": "könnte", "aGloss": "could (past)", "bGloss": "could (would be able)", "note": "Indicative against Konjunktiv II — the umlaut is the entire difference in meaning." },
+  { "contrast": "umlaut", "a": "Zug", "b": "Züge", "aGloss": "train", "bGloss": "trains", "aGender": "m" },
+  { "contrast": "umlaut", "a": "Apfel", "b": "Äpfel", "aGloss": "apple", "bGloss": "apples", "aGender": "m", "bGender": "m" },
+  { "contrast": "umlaut", "a": "Stuhl", "b": "Stühle", "aGloss": "chair", "bGloss": "chairs", "aGender": "m" },
+  { "contrast": "umlaut", "a": "lesen", "b": "lösen", "aGloss": "to read", "bGloss": "to solve" },
+  { "contrast": "umlaut", "a": "Kuchen", "b": "Küchen", "aGloss": "cake", "bGloss": "kitchens", "aGender": "m", "bGender": "f" },
+  { "contrast": "umlaut", "a": "Ofen", "b": "Öfen", "aGloss": "oven", "bGloss": "ovens", "aGender": "m", "bGender": "m" },
+  { "contrast": "umlaut", "a": "Sohn", "b": "Söhne", "aGloss": "son", "bGloss": "sons", "aGender": "m" },
+
+  { "contrast": "ch-laut", "a": "Kirche", "b": "Kirsche", "aGloss": "church", "bGloss": "cherry", "aGender": "f", "bGender": "f" },
+  { "contrast": "ch-laut", "a": "dich", "b": "doch", "aGloss": "you (acc.)", "bGloss": "but, though", "note": "The vowel decides the ch: i gives the soft ich-Laut, o the hard ach-Laut." },
+  { "contrast": "ch-laut", "a": "München", "b": "mischen", "aGloss": "Munich", "bGloss": "to mix" },
+  { "contrast": "ch-laut", "a": "Löcher", "b": "Löscher", "aGloss": "holes", "bGloss": "extinguishers" },
+  { "contrast": "ch-laut", "a": "Nacht", "b": "nackt", "aGloss": "night", "bGloss": "naked", "aGender": "f" },
+  { "contrast": "ch-laut", "a": "Buch", "b": "Bucht", "aGloss": "book", "bGloss": "bay", "aGender": "n", "bGender": "f" },
+  { "contrast": "ch-laut", "a": "Woche", "b": "Wodka", "aGloss": "week", "bGloss": "vodka", "aGender": "f", "bGender": "m" },
+  { "contrast": "ch-laut", "a": "Milch", "b": "Milz", "aGloss": "milk", "bGloss": "spleen", "aGender": "f", "bGender": "f" },
+  { "contrast": "ch-laut", "a": "Licht", "b": "liegt", "aGloss": "light", "bGloss": "lies, is situated", "aGender": "n" },
+  { "contrast": "ch-laut", "a": "Recht", "b": "regt", "aGloss": "right, law", "bGloss": "stirs", "aGender": "n" },
+
+  { "contrast": "final-devoicing", "a": "Rad", "b": "Rat", "aGloss": "wheel, bike", "bGloss": "advice", "aGender": "n", "bGender": "m", "homophone": true, "note": "These are genuinely identical in speech. Only context tells them apart — and the plural gives the spelling away: Räder against Räte." },
+  { "contrast": "final-devoicing", "a": "Bund", "b": "bunt", "aGloss": "federation", "bGloss": "colourful", "aGender": "m", "homophone": true },
+  { "contrast": "final-devoicing", "a": "Tod", "b": "tot", "aGloss": "death", "bGloss": "dead", "aGender": "m", "homophone": true },
+  { "contrast": "final-devoicing", "a": "seid", "b": "seit", "aGloss": "(you) are", "bGloss": "since", "homophone": true, "note": "The commonest spelling mistake in German, and it is a spelling mistake precisely because there is no audible difference." },
+  { "contrast": "final-devoicing", "a": "Wand", "b": "wandt", "aGloss": "wall", "bGloss": "turned (in verwandt)", "aGender": "f", "homophone": true },
+  { "contrast": "final-devoicing", "a": "Weg", "b": "weck", "aGloss": "way", "bGloss": "wake (imp.)", "aGender": "m", "homophone": true },
+  { "contrast": "final-devoicing", "a": "gelb", "b": "Gelp", "aGloss": "yellow", "bGloss": "(nonsense word)", "homophone": true, "note": "gelb ends in a p sound. The b comes back in gelbe." },
+  { "contrast": "final-devoicing", "a": "Held", "b": "hellt", "aGloss": "hero", "bGloss": "brightens", "aGender": "m", "homophone": true },
+
+  { "contrast": "diphthong", "a": "Leute", "b": "Laute", "aGloss": "people", "bGloss": "sounds", "note": "eu is [ɔʏ], au is [aʊ] — nothing alike." },
+  { "contrast": "diphthong", "a": "heute", "b": "Haute", "aGloss": "today", "bGloss": "(skin, French)" },
+  { "contrast": "diphthong", "a": "Eile", "b": "Eule", "aGloss": "haste", "bGloss": "owl", "aGender": "f", "bGender": "f" },
+  { "contrast": "diphthong", "a": "Seile", "b": "Säule", "aGloss": "ropes", "bGloss": "column", "bGender": "f", "note": "äu and eu are the same sound; ei is different." },
+  { "contrast": "diphthong", "a": "Beile", "b": "Beule", "aGloss": "axes", "bGloss": "bump, dent", "bGender": "f" },
+  { "contrast": "diphthong", "a": "Feier", "b": "Feuer", "aGloss": "celebration", "bGloss": "fire", "aGender": "f", "bGender": "n" },
+  { "contrast": "diphthong", "a": "Meise", "b": "Mäuse", "aGloss": "titmouse", "bGloss": "mice", "aGender": "f", "note": "äu is the same sound as eu — Mäuse rhymes with Kreuze, not with Meise." },
+  { "contrast": "diphthong", "a": "leiten", "b": "läuten", "aGloss": "to lead", "bGloss": "to ring (a bell)" },
+
+  { "contrast": "r-vocalisation", "a": "Vater", "b": "Vata", "aGloss": "father", "bGloss": "(how it sounds)", "aGender": "m", "homophone": true, "note": "Written -er, spoken as a short a. This is not sloppiness; it is standard." },
+  { "contrast": "r-vocalisation", "a": "besser", "b": "bessa", "aGloss": "better", "bGloss": "(how it sounds)", "homophone": true },
+  { "contrast": "r-vocalisation", "a": "Bruder", "b": "Bruda", "aGloss": "brother", "bGloss": "(how it sounds)", "aGender": "m", "homophone": true },
+  { "contrast": "r-vocalisation", "a": "Tier", "b": "Tia", "aGloss": "animal", "bGloss": "(how it sounds)", "aGender": "n", "homophone": true },
+  { "contrast": "r-vocalisation", "a": "wird", "b": "wied", "aGloss": "becomes", "bGloss": "(how it sounds)", "homophone": true },
+  { "contrast": "r-vocalisation", "a": "Kinder", "b": "Kinda", "aGloss": "children", "bGloss": "(how it sounds)", "homophone": true },
+  { "contrast": "r-vocalisation", "a": "Wasser", "b": "Wassa", "aGloss": "water", "bGloss": "(how it sounds)", "aGender": "n", "homophone": true }
+ ]
+}

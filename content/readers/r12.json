@@ -1,0 +1,429 @@
+{
+ "id": "r12",
+ "title": "Die Bewerbung",
+ "cefr": "B2",
+ "subtitle": "Eine kurze Geschichte",
+ "paragraphs": [
+  "Frau Adamczyk hatte sich vorgenommen, diesmal nicht zu lächeln, bevor die andere Seite lächelte. Sie saß im vierten Stock eines Gebäudes, das von außen aussah wie ein Parkhaus, und wartete darauf, dass jemand ihren Namen sagte. Auf dem Tisch lagen Zeitschriften über Innenarchitektur, alle mindestens zwei Jahre alt.",
+  "Sie war einundfünfzig. In den Unterlagen stand das nicht direkt, aber es ließ sich ausrechnen, und sie hatte gelernt, dass es immer ausgerechnet wurde. Vierundzwanzig Jahre Erfahrung, hatte sie geschrieben, und es hatte sich beim Tippen wie eine Drohung angefühlt.",
+  "Der Mann, der sie schließlich abholte, war vielleicht dreiunddreißig und trug Turnschuhe zum Sakko. Er stellte sich mit dem Vornamen vor und fragte, ob sie geduzt werden wolle. Sie sagte, das sei ihr gleich, und merkte sofort, dass das die falsche Antwort war. Man hatte hier eine Meinung zu haben, auch zu Kleinigkeiten.",
+  "Der Raum hieß, laut Schild an der Tür, Kreativraum. Es standen vier verschiedene Stühle darin, keiner davon bequem. An der Wand hing ein Plakat mit dem Satz: Wir scheitern gern und schnell.",
+  "„Erzählen Sie doch mal etwas über sich, das nicht im Lebenslauf steht“, sagte er.",
+  "Sie hatte diese Frage erwartet und trotzdem keine Antwort vorbereitet, weil jede Antwort, die sie sich überlegt hatte, unehrlich klang. Also sagte sie: „Ich habe zwei Jahre lang eine Abteilung geleitet, die es nicht mehr gibt, und ich weiß bis heute nicht, ob das an mir lag.“",
+  "Er lachte, und es klang echt. Dann schrieb er etwas auf, und sie konnte nicht erkennen, ob es gut war.",
+  "Es folgten die üblichen Fragen. Wo sie sich in fünf Jahren sehe. Wie sie mit Konflikten umgehe. Ob sie ein Beispiel für Scheitern nennen könne, und was sie daraus gelernt habe. Sie antwortete ruhig, mit Beispielen, in denen etwas schiefgegangen war, weil sie inzwischen wusste, dass zu glatte Antworten Misstrauen erzeugen.",
+  "Gegen Ende sagte er, ganz beiläufig: „Wir sind hier ein sehr junges Team.“",
+  "Sie sah ihn an und überlegte einen Moment, ob sie es dabei belassen sollte. Sie hatte es oft dabei belassen. Diesmal sagte sie: „Das haben Sie jetzt zweimal gesagt. Beim ersten Mal habe ich es für Zufall gehalten.“",
+  "Es wurde still. Er wurde rot, was sie überraschte, und dann sagte er etwas, das sie ebenfalls überraschte: „Sie haben recht. Entschuldigung.“",
+  "Sie bekam die Stelle nicht. Die Absage kam elf Tage später, freundlich formuliert, mit dem Hinweis, es sei eine sehr schwierige Entscheidung gewesen. Sie las die Mail im Stehen, in der Küche, und stellte fest, dass sie nicht enttäuscht war, sondern etwas anderes, für das ihr das Wort fehlte.",
+  "Vier Monate später schrieb der junge Mann ihr. Er habe die Firma gewechselt, es gebe eine Stelle, und er habe seitdem oft an das Gespräch gedacht. Ob sie sich vorstellen könne, noch einmal zu kommen.",
+  "Sie antwortete am selben Abend. Sie schrieb: Ja. Und darunter, nach kurzem Zögern: Und diesmal duzen wir uns."
+ ],
+ "questions": [
+  {
+   "question": "Wie alt ist Frau Adamczyk?",
+   "answers": [
+    "einundfünfzig",
+    "51",
+    "einundfünfzig Jahre"
+   ]
+  },
+  {
+   "question": "Was steht auf dem Plakat im Kreativraum?",
+   "answers": [
+    "wir scheitern gern und schnell",
+    "ein Satz über Scheitern",
+    "dass man gern und schnell scheitert"
+   ]
+  },
+  {
+   "question": "Warum antwortet sie mit Beispielen von Misserfolg?",
+   "answers": [
+    "weil zu glatte Antworten Misstrauen erzeugen",
+    "glatte Antworten wirken unglaubwürdig",
+    "damit es ehrlich wirkt"
+   ]
+  },
+  {
+   "question": "Worauf reagiert sie am Ende des Gesprächs?",
+   "answers": [
+    "auf den Satz über das junge Team",
+    "er sagt zweimal dass das Team jung sei",
+    "auf die Bemerkung zum Alter"
+   ]
+  },
+  {
+   "question": "Wie endet die Geschichte?",
+   "answers": [
+    "er bietet ihr später eine andere Stelle an",
+    "er schreibt ihr nach vier Monaten wegen einer Stelle",
+    "sie sagt zu einer neuen Stelle zu"
+   ]
+  }
+ ],
+ "summary": "Eine einundfünfzigjährige Bewerberin führt ein Vorstellungsgespräch bei einem deutlich jüngeren Personaler und spricht ihn schließlich auf seine wiederholte Bemerkung über das junge Team an. Sie bekommt die Stelle nicht, erhält aber Monate später von demselben Mann ein neues Angebot. Sie sagt zu und setzt diesmal ihre eigene Bedingung.",
+ "glossary": [
+  {
+   "lemma": "diesmal",
+   "pos": "adv",
+   "gloss": "this time"
+  },
+  {
+   "lemma": "belassen",
+   "pos": "verb",
+   "gloss": "to leave (as it is)"
+  },
+  {
+   "lemma": "überraschen",
+   "pos": "verb",
+   "gloss": "to surprise"
+  },
+  {
+   "lemma": "Adamczyk",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "Adamczyk (a surname)"
+  },
+  {
+   "lemma": "vornehmen",
+   "pos": "verb",
+   "gloss": "to carry out, to undertake"
+  },
+  {
+   "lemma": "lächeln",
+   "pos": "verb",
+   "gloss": "to smile"
+  },
+  {
+   "lemma": "viert",
+   "pos": "adj",
+   "gloss": "fourth"
+  },
+  {
+   "lemma": "Stock",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "floor, storey"
+  },
+  {
+   "lemma": "aussehen",
+   "pos": "verb",
+   "gloss": "to look, to appear"
+  },
+  {
+   "lemma": "Parkhaus",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "multi-storey car park"
+  },
+  {
+   "lemma": "Zeitschrift",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "magazine, journal"
+  },
+  {
+   "lemma": "Innenarchitektur",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "interior design"
+  },
+  {
+   "lemma": "einundfünfzig",
+   "pos": "num",
+   "gloss": "fifty-one"
+  },
+  {
+   "lemma": "Unterlage",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "document, paperwork"
+  },
+  {
+   "lemma": "ausrechnen",
+   "pos": "verb",
+   "gloss": "to calculate, to work out"
+  },
+  {
+   "lemma": "ausgerechnet",
+   "pos": "adv",
+   "gloss": "of all things, precisely"
+  },
+  {
+   "lemma": "vierundzwanzig",
+   "pos": "num",
+   "gloss": "twenty-four"
+  },
+  {
+   "lemma": "Vierundzwanzig",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "twenty-four"
+  },
+  {
+   "lemma": "Tippen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "typing"
+  },
+  {
+   "lemma": "Drohung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "threat"
+  },
+  {
+   "lemma": "anfühlen",
+   "pos": "verb",
+   "gloss": "to feel (to the touch)"
+  },
+  {
+   "lemma": "abholen",
+   "pos": "verb",
+   "gloss": "to pick up, to collect"
+  },
+  {
+   "lemma": "dreiunddreißig",
+   "pos": "num",
+   "gloss": "thirty-three"
+  },
+  {
+   "lemma": "Turnschuh",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "trainer, sneaker"
+  },
+  {
+   "lemma": "Sakko",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "suit jacket, blazer"
+  },
+  {
+   "lemma": "Vorname",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "first name"
+  },
+  {
+   "lemma": "duzen",
+   "pos": "verb",
+   "gloss": "to address informally as \"du\""
+  },
+  {
+   "lemma": "Kleinigkeit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "small thing, trifle"
+  },
+  {
+   "lemma": "Schild",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "sign, plate"
+  },
+  {
+   "lemma": "Kreativraum",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "creative room"
+  },
+  {
+   "lemma": "Stuhl",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "chair"
+  },
+  {
+   "lemma": "Wand",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "wall"
+  },
+  {
+   "lemma": "Plakat",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "poster"
+  },
+  {
+   "lemma": "Lebenslauf",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "CV, résumé"
+  },
+  {
+   "lemma": "vorbereiten",
+   "pos": "verb",
+   "gloss": "to prepare"
+  },
+  {
+   "lemma": "unehrlich",
+   "pos": "adj",
+   "gloss": "dishonest"
+  },
+  {
+   "lemma": "Abteilung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "department"
+  },
+  {
+   "lemma": "leiten",
+   "pos": "verb",
+   "gloss": "to lead, to run"
+  },
+  {
+   "lemma": "echt",
+   "pos": "adj",
+   "gloss": "genuine, real"
+  },
+  {
+   "lemma": "erkennen",
+   "pos": "verb",
+   "gloss": "to recognise"
+  },
+  {
+   "lemma": "umgehen",
+   "pos": "verb",
+   "gloss": "to deal with, to handle"
+  },
+  {
+   "lemma": "schiefgehen",
+   "pos": "verb",
+   "gloss": "to go wrong"
+  },
+  {
+   "lemma": "glatt",
+   "pos": "adj",
+   "gloss": "smooth, slippery"
+  },
+  {
+   "lemma": "Misstrauen",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "mistrust"
+  },
+  {
+   "lemma": "erzeugen",
+   "pos": "verb",
+   "gloss": "to create, to generate"
+  },
+  {
+   "lemma": "beiläufig",
+   "pos": "adj",
+   "gloss": "casual, offhand"
+  },
+  {
+   "lemma": "Team",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "team"
+  },
+  {
+   "lemma": "Moment",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "moment"
+  },
+  {
+   "lemma": "Zufall",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "coincidence, chance"
+  },
+  {
+   "lemma": "rot",
+   "pos": "adj",
+   "gloss": "red"
+  },
+  {
+   "lemma": "recht",
+   "pos": "adv",
+   "gloss": "quite, rather"
+  },
+  {
+   "lemma": "Entschuldigung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "apology, excuse"
+  },
+  {
+   "lemma": "bekommen",
+   "pos": "verb",
+   "gloss": "to receive, to get"
+  },
+  {
+   "lemma": "Absage",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "rejection, cancellation"
+  },
+  {
+   "lemma": "formulieren",
+   "pos": "verb",
+   "gloss": "to formulate, to word"
+  },
+  {
+   "lemma": "Hinweis",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "hint, note"
+  },
+  {
+   "lemma": "Mail",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "email"
+  },
+  {
+   "lemma": "Küche",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "kitchen"
+  },
+  {
+   "lemma": "fest",
+   "pos": "adj",
+   "gloss": "firm, permanent"
+  },
+  {
+   "lemma": "enttäuscht",
+   "pos": "adj",
+   "gloss": "disappointed"
+  },
+  {
+   "lemma": "wechseln",
+   "pos": "verb",
+   "gloss": "to change, to switch"
+  },
+  {
+   "lemma": "seitdem",
+   "pos": "adv",
+   "gloss": "since then"
+  },
+  {
+   "lemma": "Gespräch",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "conversation"
+  },
+  {
+   "lemma": "vorstellen",
+   "pos": "verb",
+   "gloss": "to introduce, to imagine"
+  },
+  {
+   "lemma": "selb",
+   "pos": "adj",
+   "gloss": "same"
+  },
+  {
+   "lemma": "Zögern",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "hesitation"
+  }
+ ],
+ "wordCount": 480
+}

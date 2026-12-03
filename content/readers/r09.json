@@ -1,0 +1,455 @@
+{
+ "id": "r09",
+ "title": "Wie der Schlaf das Gedächtnis sortiert",
+ "cefr": "B2",
+ "subtitle": "Was im Gehirn passiert, während wir nichts tun",
+ "paragraphs": [
+  "Lange galt Schlaf als eine Art Pause. Der Körper ruht, das Gehirn schaltet ab, und am nächsten Morgen geht es weiter. Diese Vorstellung ist inzwischen widerlegt. Während wir schlafen, arbeitet das Gehirn an einer Aufgabe, die es tagsüber gar nicht erledigen könnte: Es entscheidet, was von den Erlebnissen des Tages bleiben soll und was verschwinden darf.",
+  "Der entscheidende Vorgang heißt Konsolidierung. Neue Erinnerungen entstehen zunächst im Hippocampus, einer Struktur tief im Inneren des Gehirns. Dort sind sie schnell verfügbar, aber auch instabil. Im Schlaf werden sie in Bruchteilen von Sekunden wieder abgespielt und dabei nach und nach in die Großhirnrinde übertragen, wo Wissen langfristig gespeichert wird. Forscher konnten dieses Abspielen bei Ratten direkt messen: Die Zellen, die beim Durchlaufen eines Labyrinths aktiv waren, feuerten nachts in derselben Reihenfolge, nur um ein Vielfaches schneller.",
+  "Dabei behandelt das Gehirn nicht alles gleich. Informationen, die mit einer Emotion verbunden sind oder von denen der Schlafende erwartet, dass er sie später braucht, werden bevorzugt gefestigt. In einem viel zitierten Experiment lernten zwei Gruppen dieselbe Wortliste. Nur einer Gruppe wurde gesagt, sie werde am nächsten Tag geprüft. Diese Gruppe erinnerte sich nach dem Schlaf deutlich besser, obwohl beide Gruppen gleich lange gelernt hatten. Die Erwartung allein hatte die nächtliche Auswahl beeinflusst.",
+  "Besonders wichtig scheint der Tiefschlaf zu sein, jene Phase, in der sich die Hirnströme zu langsamen, großen Wellen ordnen. Wer in dieser Phase geweckt wird, behält weniger. Umgekehrt lässt sich das Gedächtnis verbessern, wenn man diese Wellen künstlich verstärkt, etwa durch leise Töne, die im richtigen Rhythmus abgespielt werden. Die Effekte sind messbar, wenn auch kleiner, als manche Schlagzeile vermuten lässt.",
+  "Der Traumschlaf, in dem sich die Augen schnell bewegen, spielt offenbar eine andere Rolle. Hier scheint es weniger um das Bewahren einzelner Fakten zu gehen als um das Herstellen von Verbindungen. Wer vor dem Schlafen ein Problem bearbeitet hat, findet danach häufiger eine ungewöhnliche Lösung. Der oft zitierte Rat, eine schwierige Entscheidung zu überschlafen, hat insofern eine reale Grundlage.",
+  "Für alle, die etwas lernen, folgt daraus eine unbequeme Konsequenz. Die Zeit, die man dem Schlaf wegnimmt, um länger zu üben, fehlt genau dort, wo das Geübte haltbar gemacht wird. Eine durchgearbeitete Nacht vor einer Prüfung liefert zwar mehr Wiederholungen, aber weniger von dem Prozess, der aus Wiederholung Wissen macht. Studien mit Studierenden zeigen regelmäßig, dass ausreichender Schlaf stärker mit dem Ergebnis zusammenhängt als die reine Lernzeit.",
+  "Zugleich sollte man vorsichtig sein mit einfachen Rezepten. Vieles von dem, was über Schlaf und Gedächtnis geschrieben wird, beruht auf Laborstudien mit wenigen Teilnehmern, und nicht jeder Befund ließ sich später wiederholen. Dass Schlaf für das Gedächtnis notwendig ist, gilt als gesichert. Wie genau man ihn optimieren könnte, ist eine deutlich offenere Frage.",
+  "Was bleibt, ist ein verändertes Bild. Der Schlaf ist keine Unterbrechung des Lernens, sondern dessen zweite Hälfte. Wer abends aufhört zu üben, hat nicht aufgehört zu lernen. Er hat die Arbeit nur an ein System übergeben, das ohne bewusste Beteiligung weiterarbeitet."
+ ],
+ "questions": [
+  {
+   "question": "Wie hieß der Vorgang, bei dem Erinnerungen dauerhaft werden?",
+   "answers": [
+    "Konsolidierung",
+    "die Konsolidierung",
+    "der Prozess der Konsolidierung"
+   ]
+  },
+  {
+   "question": "Wohin werden neue Erinnerungen im Schlaf übertragen?",
+   "answers": [
+    "in die Großhirnrinde",
+    "vom Hippocampus in die Großhirnrinde",
+    "in die Hirnrinde"
+   ]
+  },
+  {
+   "question": "Was zeigte das Experiment mit den zwei Gruppen?",
+   "answers": [
+    "die Erwartung einer Prüfung verbessert das Erinnern",
+    "wer eine Prüfung erwartet behält mehr",
+    "die Erwartung beeinflusst die Auswahl"
+   ]
+  },
+  {
+   "question": "Welche Schlafphase ist für Fakten besonders wichtig?",
+   "answers": [
+    "der Tiefschlaf",
+    "die Tiefschlafphase",
+    "der Schlaf mit langsamen Wellen"
+   ]
+  },
+  {
+   "question": "Welche Konsequenz hat das für Lernende?",
+   "answers": [
+    "zu wenig Schlaf schadet dem Lernen",
+    "man sollte nicht auf Schlaf verzichten um zu lernen",
+    "Schlaf ist wichtiger als zusätzliche Lernzeit"
+   ]
+  }
+ ],
+ "summary": "Im Schlaf entscheidet das Gehirn, welche Erinnerungen des Tages dauerhaft gespeichert werden, und überträgt sie vom Hippocampus in die Großhirnrinde. Besonders der Tiefschlaf festigt Fakten, während der Traumschlaf eher neue Verbindungen herstellt. Für Lernende bedeutet das, dass verlorener Schlaf die zweite Hälfte des Lernens kostet.",
+ "glossary": [
+  {
+   "lemma": "Welle",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "wave"
+  },
+  {
+   "lemma": "ruhen",
+   "pos": "verb",
+   "gloss": "to rest"
+  },
+  {
+   "lemma": "schalten",
+   "pos": "verb",
+   "gloss": "to switch"
+  },
+  {
+   "lemma": "widerlegen",
+   "pos": "verb",
+   "gloss": "to refute, to disprove"
+  },
+  {
+   "lemma": "tagsüber",
+   "pos": "adv",
+   "gloss": "during the day"
+  },
+  {
+   "lemma": "erledigen",
+   "pos": "verb",
+   "gloss": "to deal with, to get done"
+  },
+  {
+   "lemma": "Erlebnis",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "experience"
+  },
+  {
+   "lemma": "entscheidend",
+   "pos": "adj",
+   "gloss": "decisive, crucial"
+  },
+  {
+   "lemma": "Konsolidierung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "consolidation"
+  },
+  {
+   "lemma": "Hippocampus",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "hippocampus"
+  },
+  {
+   "lemma": "Innere",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "interior, inside"
+  },
+  {
+   "lemma": "verfügbar",
+   "pos": "adj",
+   "gloss": "available"
+  },
+  {
+   "lemma": "instabil",
+   "pos": "adj",
+   "gloss": "unstable"
+  },
+  {
+   "lemma": "Großhirnrinde",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "cerebral cortex"
+  },
+  {
+   "lemma": "langfristig",
+   "pos": "adj",
+   "gloss": "long-term"
+  },
+  {
+   "lemma": "speichern",
+   "pos": "verb",
+   "gloss": "to store, to save"
+  },
+  {
+   "lemma": "Ratte",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "rat"
+  },
+  {
+   "lemma": "durchlaufen",
+   "pos": "verb",
+   "gloss": "to run through, to pass through"
+  },
+  {
+   "lemma": "Labyrinth",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "maze, labyrinth"
+  },
+  {
+   "lemma": "aktiv",
+   "pos": "adj",
+   "gloss": "active"
+  },
+  {
+   "lemma": "feuern",
+   "pos": "verb",
+   "gloss": "to fire"
+  },
+  {
+   "lemma": "nachts",
+   "pos": "adv",
+   "gloss": "at night"
+  },
+  {
+   "lemma": "Vielfaches",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "multiple"
+  },
+  {
+   "lemma": "behandeln",
+   "pos": "verb",
+   "gloss": "to treat, to deal with"
+  },
+  {
+   "lemma": "verbinden",
+   "pos": "verb",
+   "gloss": "to connect, to join"
+  },
+  {
+   "lemma": "Schlafende",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "sleeper, sleeping person"
+  },
+  {
+   "lemma": "bevorzugen",
+   "pos": "verb",
+   "gloss": "to prefer"
+  },
+  {
+   "lemma": "zitieren",
+   "pos": "verb",
+   "gloss": "to quote, to cite"
+  },
+  {
+   "lemma": "Wortliste",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "word list"
+  },
+  {
+   "lemma": "prüfen",
+   "pos": "verb",
+   "gloss": "to test, to check"
+  },
+  {
+   "lemma": "erinnern",
+   "pos": "verb",
+   "gloss": "to remember, to remind"
+  },
+  {
+   "lemma": "Erwartung",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "expectation"
+  },
+  {
+   "lemma": "nächtlich",
+   "pos": "adj",
+   "gloss": "nocturnal, nightly"
+  },
+  {
+   "lemma": "beeinflussen",
+   "pos": "verb",
+   "gloss": "to influence"
+  },
+  {
+   "lemma": "Tiefschlaf",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "deep sleep"
+  },
+  {
+   "lemma": "Hirnstrom",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "brainwave"
+  },
+  {
+   "lemma": "ordnen",
+   "pos": "verb",
+   "gloss": "to order, to arrange"
+  },
+  {
+   "lemma": "künstlich",
+   "pos": "adj",
+   "gloss": "artificial"
+  },
+  {
+   "lemma": "verstärken",
+   "pos": "verb",
+   "gloss": "to strengthen, to amplify"
+  },
+  {
+   "lemma": "leise",
+   "pos": "adj",
+   "gloss": "quiet, soft"
+  },
+  {
+   "lemma": "messbar",
+   "pos": "adj",
+   "gloss": "measurable"
+  },
+  {
+   "lemma": "Schlagzeile",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "headline"
+  },
+  {
+   "lemma": "vermuten",
+   "pos": "verb",
+   "gloss": "to suspect, to presume"
+  },
+  {
+   "lemma": "Traumschlaf",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "dream sleep, REM sleep"
+  },
+  {
+   "lemma": "bewegen",
+   "pos": "verb",
+   "gloss": "to move"
+  },
+  {
+   "lemma": "Faktum",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "fact"
+  },
+  {
+   "lemma": "Fakten",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "facts"
+  },
+  {
+   "lemma": "herstellen",
+   "pos": "verb",
+   "gloss": "to produce, to establish"
+  },
+  {
+   "lemma": "bearbeiten",
+   "pos": "verb",
+   "gloss": "to process, to work on"
+  },
+  {
+   "lemma": "häufig",
+   "pos": "adj",
+   "gloss": "frequent"
+  },
+  {
+   "lemma": "ungewöhnlich",
+   "pos": "adj",
+   "gloss": "unusual"
+  },
+  {
+   "lemma": "überschlafen",
+   "pos": "verb",
+   "gloss": "to sleep on (a decision)"
+  },
+  {
+   "lemma": "real",
+   "pos": "adj",
+   "gloss": "real"
+  },
+  {
+   "lemma": "wegnehmen",
+   "pos": "verb",
+   "gloss": "to take away"
+  },
+  {
+   "lemma": "geübt",
+   "pos": "adj",
+   "gloss": "practised, skilled"
+  },
+  {
+   "lemma": "haltbar",
+   "pos": "adj",
+   "gloss": "durable, tenable"
+  },
+  {
+   "lemma": "durcharbeiten",
+   "pos": "verb",
+   "gloss": "to work through"
+  },
+  {
+   "lemma": "liefern",
+   "pos": "verb",
+   "gloss": "to deliver, to supply"
+  },
+  {
+   "lemma": "Studierende",
+   "pos": "noun",
+   "gender": "m",
+   "gloss": "student"
+  },
+  {
+   "lemma": "ausreichend",
+   "pos": "adj",
+   "gloss": "sufficient, adequate"
+  },
+  {
+   "lemma": "zusammenhängen",
+   "pos": "verb",
+   "gloss": "to be connected"
+  },
+  {
+   "lemma": "Lernzeit",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "study time"
+  },
+  {
+   "lemma": "vorsichtig",
+   "pos": "adj",
+   "gloss": "careful, cautious"
+  },
+  {
+   "lemma": "Rezept",
+   "pos": "noun",
+   "gender": "n",
+   "gloss": "recipe, prescription"
+  },
+  {
+   "lemma": "beruhen",
+   "pos": "verb",
+   "gloss": "to be based on"
+  },
+  {
+   "lemma": "Laborstudie",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "laboratory study"
+  },
+  {
+   "lemma": "notwendig",
+   "pos": "adj",
+   "gloss": "necessary"
+  },
+  {
+   "lemma": "sichern",
+   "pos": "verb",
+   "gloss": "to secure, to safeguard"
+  },
+  {
+   "lemma": "verändert",
+   "pos": "adj",
+   "gloss": "changed, altered"
+  },
+  {
+   "lemma": "zweit",
+   "pos": "adj",
+   "gloss": "second"
+  },
+  {
+   "lemma": "Hälfte",
+   "pos": "noun",
+   "gender": "f",
+   "gloss": "half"
+  },
+  {
+   "lemma": "übergeben",
+   "pos": "verb",
+   "gloss": "to hand over"
+  },
+  {
+   "lemma": "bewusst",
+   "pos": "adj",
+   "gloss": "conscious, deliberate"
+  },
+  {
+   "lemma": "weiterarbeiten",
+   "pos": "verb",
+   "gloss": "to keep working"
+  }
+ ],
+ "wordCount": 487
+}
