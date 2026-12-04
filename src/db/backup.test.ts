@@ -5,6 +5,7 @@ import { exportProgress } from './transfer';
 import { backupMeta, readJournal } from './backupStore';
 import {
   backupNow,
+  compareProgress,
   fileIsAhead,
   fingerprintOf,
   localFingerprint,
@@ -128,7 +129,9 @@ describe('the overwrite guard', () => {
     const established = await exportProgress(rich);
     await rich.delete();
 
-    await study(0);
+    // One review, not none: a wholly empty machine is stopped earlier still, by
+    // the floor that refuses to write anything at all before the first session.
+    await study(1);
     const { sink, state } = fakeSink(established);
 
     const outcome = await backupNow({ sink, database: db });
@@ -136,7 +139,7 @@ describe('the overwrite guard', () => {
     expect(outcome.status).toBe('conflict');
     if (outcome.status === 'conflict') {
       expect(outcome.file.reviews).toBe(40);
-      expect(outcome.local.reviews).toBe(0);
+      expect(outcome.local.reviews).toBe(1);
     }
     expect(state.writes).toBe(0);
     expect(state.current).toBe(established);
@@ -189,6 +192,75 @@ describe('the overwrite guard', () => {
     expect(fileIsAhead({ ...fresh, reviews: 1 }, fresh)).toBe(true);
     expect(fileIsAhead(fresh, { ...fresh, reviews: 1 })).toBe(false);
     expect(fileIsAhead(fresh, fresh)).toBe(false);
+  });
+});
+
+describe('an empty machine', () => {
+  it('never writes, even into a folder that looks empty', async () => {
+    // A new Mac with a cloud folder that has not synced down yet sees no file.
+    // Writing then puts an empty backup in, and the drive can carry that over
+    // the real one. Refusing until something has been studied closes the whole
+    // window.
+    await study(0);
+    const { sink, state } = fakeSink(null);
+
+    expect(await backupNow({ sink, database: db })).toEqual({
+      status: 'skipped',
+      reason: 'nothing-yet',
+    });
+    expect(state.writes).toBe(0);
+  });
+
+  it('starts writing as soon as there is something to save', async () => {
+    await study(1);
+    const { sink, state } = fakeSink(null);
+
+    expect((await backupNow({ sink, database: db })).status).toBe('written');
+    expect(state.writes).toBe(1);
+  });
+
+  it('still lets the learner force it, having been told', async () => {
+    await study(0);
+    const { sink, state } = fakeSink(null);
+
+    expect((await backupNow({ sink, database: db, force: true })).status).toBe('written');
+    expect(state.writes).toBe(1);
+  });
+});
+
+describe('divergence', () => {
+  const base = { reviews: 0, errors: 0, drills: 0, writings: 0, takes: 0, exams: 0, latest: 0 };
+
+  it('is not the same as the folder being ahead', () => {
+    // 10 reviews and 1 writing in the folder against 500 reviews and none here.
+    // A single total would call this "behind" and invite an overwrite that
+    // cannot be undone.
+    const file = { ...base, reviews: 10, writings: 1 };
+    const local = { ...base, reviews: 500 };
+
+    expect(compareProgress(file, local)).toBe('diverged');
+    expect(fileIsAhead(file, local)).toBe(true);
+  });
+
+  it('names the three clean cases', () => {
+    expect(compareProgress({ ...base, reviews: 5 }, { ...base })).toBe('file-ahead');
+    expect(compareProgress({ ...base }, { ...base, reviews: 5 })).toBe('local-ahead');
+    expect(compareProgress({ ...base, reviews: 5 }, { ...base, reviews: 5 })).toBe('same');
+  });
+
+  it('reports the relation on the conflict so the UI can word it', async () => {
+    const other = new SprachwerkDB(`sprachwerk-div-${Date.now()}`);
+    await other.open();
+    await study(40, other);
+    const established = await exportProgress(other);
+    await other.delete();
+
+    await study(2);
+    const { sink } = fakeSink(established);
+
+    const outcome = await backupNow({ sink, database: db });
+    expect(outcome.status).toBe('conflict');
+    if (outcome.status === 'conflict') expect(outcome.relation).toBe('file-ahead');
   });
 });
 

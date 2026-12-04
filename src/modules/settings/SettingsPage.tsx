@@ -374,7 +374,12 @@ export function SettingsPage() {
                               }
                             : outcome.status === 'failed'
                               ? { tone: 'bad', text: outcome.error }
-                              : { tone: 'bad', text: 'Nothing was written.' },
+                              : outcome.status === 'skipped' && outcome.reason === 'nothing-yet'
+                                ? {
+                                    tone: 'ok',
+                                    text: 'Nothing to back up yet — do a session first.',
+                                  }
+                                : { tone: 'bad', text: 'Nothing was written.' },
                       );
                     });
                   }}
@@ -388,8 +393,12 @@ export function SettingsPage() {
 
         {backup.conflict && (
           <Row
-            label="Folder is ahead"
-            hint={`That folder holds ${backup.conflict.file.reviews} reviews; this machine has ${backup.conflict.local.reviews}. Automatic backups are paused so the better copy is not overwritten. Restoring replaces everything here. Overwriting replaces everything there, keeping one rotated copy behind it.`}
+            label={backup.conflict.relation === 'diverged' ? 'Folder has diverged' : 'Folder is ahead'}
+            hint={
+              backup.conflict.relation === 'diverged'
+                ? `That folder and this machine each hold work the other does not: ${backup.conflict.file.reviews} reviews there against ${backup.conflict.local.reviews} here, and the other counts differ too. Nothing can merge them — whichever you pick, the other side's work is lost. Export this machine first if you are unsure.`
+                : `That folder holds ${backup.conflict.file.reviews} reviews; this machine has ${backup.conflict.local.reviews}. Automatic backups are paused so the better copy is not overwritten. Restoring replaces everything here. Overwriting replaces everything there, keeping one rotated copy behind it.`
+            }
           >
             <div className="flex flex-wrap items-center justify-end gap-2">
               <button
@@ -397,7 +406,15 @@ export function SettingsPage() {
                 className="btn"
                 disabled={backup.busy}
                 onClick={() => {
-                  void backup.restore().then((text) => setStatus({ tone: 'ok', text }));
+                  if (
+                    !window.confirm(
+                      `Restoring replaces ALL progress on this machine with the copy in that folder: ${backup.conflict?.file.reviews ?? 0} reviews there against ${backup.conflict?.local.reviews ?? 0} here. Anything this machine has that the folder does not will be gone. Continue?`,
+                    )
+                  )
+                    return;
+                  void backup.restore().then(({ ok, text }) => {
+                    setStatus({ tone: ok ? 'ok' : 'bad', text });
+                  });
                 }}
               >
                 Restore from folder
@@ -413,8 +430,18 @@ export function SettingsPage() {
                     )
                   )
                     return;
-                  void backup.run({ force: true }).then(() => {
-                    setStatus({ tone: 'ok', text: 'Folder overwritten.' });
+                  void backup.run({ force: true }).then((outcome) => {
+                    setStatus(
+                      outcome?.status === 'written'
+                        ? { tone: 'ok', text: 'Folder overwritten.' }
+                        : {
+                            tone: 'bad',
+                            text:
+                              outcome?.status === 'failed'
+                                ? outcome.error
+                                : 'Nothing was written.',
+                          },
+                    );
                   });
                 }}
               >

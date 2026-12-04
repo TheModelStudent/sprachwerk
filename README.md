@@ -68,7 +68,7 @@ in [`macos/README.md`](macos/README.md).
 | `npm run dev` | dev server |
 | `npm run check` | validate content + typecheck + tests |
 | `npm run validate:content` | zod-validate `/content`, with skill-tag coverage |
-| `npm test` | vitest (601 tests) |
+| `npm test` | vitest (607 tests) |
 | `npm run build` | typecheck, production build, service worker |
 | `npm run app` | build the macOS app |
 | `npm run stats` | lexicon coverage and the highest-value words to add next |
@@ -148,10 +148,16 @@ the app is honest about both rather than assuming either:
   it at iCloud Drive, Dropbox or Google Drive and your progress reaches your
   other machines as a side effect of a drive that already syncs.
 
-The backup never overwrites a copy holding more progress than the machine
-writing it, so pointing a fresh install at an established folder offers to
-restore rather than quietly destroying four months of work. The previous backup
-is always kept alongside the current one.
+The backup never overwrites a copy holding work the writing machine does not
+have, so pointing a fresh install at an established folder offers to restore
+rather than quietly destroying four months of work. It also refuses to write
+anything at all before the first session, because a cloud folder on a new
+machine may not have synced down yet and an empty backup would be carried over
+the real one. The previous backup is always kept alongside the current one.
+
+Where each side holds something the other lacks, it says so and calls it
+diverged rather than offering a winner — nothing can merge them, and whichever
+you pick, the other side goes.
 
 This is backup and restore, not sync. The folder holds one file; studying on two
 machines in the same period means one of them wins. Settings says so.

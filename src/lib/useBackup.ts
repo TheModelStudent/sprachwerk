@@ -11,6 +11,7 @@ import {
   activeSink,
   backupNow,
   backupState,
+  compareProgress,
   fileIsAhead,
   fingerprintOf,
   localFingerprint,
@@ -18,6 +19,7 @@ import {
   type BackupOutcome,
   type BackupReadiness,
   type Fingerprint,
+  type Relation,
 } from '../db/backup';
 import type { BackupJournal } from '../db/backupStore';
 import { EMPTY_JOURNAL, writeJournal } from '../db/backupStore';
@@ -30,8 +32,8 @@ export interface BackupView {
   readiness: BackupReadiness;
   label: string | null;
   journal: BackupJournal;
-  /** Set when the folder holds more progress than this machine does. */
-  conflict: { file: Fingerprint; local: Fingerprint } | null;
+  /** Set when writing would lose something only the folder has. */
+  conflict: { file: Fingerprint; local: Fingerprint; relation: Relation } | null;
   busy: boolean;
 }
 
@@ -50,7 +52,7 @@ export function useBackup(): BackupView & {
   choose: () => Promise<void>;
   resume: () => Promise<void>;
   run: (options?: { force?: boolean }) => Promise<BackupOutcome | null>;
-  restore: () => Promise<string>;
+  restore: () => Promise<{ ok: boolean; text: string }>;
   forget: () => Promise<void>;
 } {
   const [view, setView] = useState<BackupView>(INITIAL);
@@ -80,7 +82,9 @@ export function useBackup(): BackupView & {
       const file = existing === null ? null : fingerprintOf(existing);
       if (file) {
         const local = await localFingerprint();
-        if (fileIsAhead(file, local)) conflict = { file, local };
+        if (fileIsAhead(file, local)) {
+          conflict = { file, local, relation: compareProgress(file, local) };
+        }
       }
     }
     setView({
@@ -141,12 +145,19 @@ export function useBackup(): BackupView & {
     restore: () =>
       withBusy(async () => {
         const sink = activeSink();
-        if (!sink) return 'There is no backup folder on this device.';
+        if (!sink) return { ok: false, text: 'There is no backup folder on this device.' };
         const outcome = await restoreFrom(sink);
-        if (outcome.status === 'empty') return 'That folder holds no backup yet.';
-        if (outcome.status === 'failed') return `Could not restore: ${outcome.error}`;
+        if (outcome.status === 'empty') {
+          return { ok: false, text: 'That folder holds no backup yet.' };
+        }
+        if (outcome.status === 'failed') {
+          return { ok: false, text: `Could not restore: ${outcome.error}` };
+        }
         const { report } = outcome;
-        return `Restored ${report.cards} cards and ${report.reviewLog} reviews. Reload to see them.`;
+        return {
+          ok: true,
+          text: `Restored ${report.cards} cards and ${report.reviewLog} reviews. Reload to see them.`,
+        };
       }),
 
     forget: () =>
@@ -160,7 +171,7 @@ export function useBackup(): BackupView & {
 /** Why backups are paused, in the terms of the host doing the writing. */
 export function pausedReason(kind: BackupView['kind']): string {
   return kind === 'native'
-    ? 'That folder cannot be reached. It may have been deleted, renamed, or it may be on a drive that is not mounted.'
+    ? 'That folder cannot be reached. It may have been deleted or renamed, or it may be on a drive that is not mounted \u2014 reconnect it, or choose another folder with Change.'
     : 'The browser needs one click before it will write to that folder again. It drops the permission each time it restarts; the macOS app does not.';
 }
 

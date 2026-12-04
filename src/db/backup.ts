@@ -136,33 +136,59 @@ export function fingerprintOf(json: string): Fingerprint | null {
   };
 }
 
+const AXES = ['reviews', 'errors', 'drills', 'writings', 'takes', 'exams'] as const;
+
+export type Relation =
+  /** The folder holds work this machine does not. */
+  | 'file-ahead'
+  /** This machine holds work the folder does not. Safe to write. */
+  | 'local-ahead'
+  /** Each side has something the other lacks. Nothing can merge them. */
+  | 'diverged'
+  | 'same';
+
 /**
- * Is the file worth more than what is on this machine?
+ * How the folder's copy stands against this machine's.
  *
- * The case this exists for: a second Mac, or a reinstall, is pointed at the
- * folder that already holds a year of work. It has a full set of seeded cards
- * and no history, so without this check its first automatic write would replace
- * the real backup, and the next would replace the rotated copy behind it. Two
- * writes, everything gone.
+ * The case this exists for: a second Mac, or a reinstall, pointed at the folder
+ * that already holds a year of work. It has a full set of seeded cards and no
+ * history, so without this its first automatic write would replace the real
+ * backup and the next would replace the rotated copy behind it. Two writes,
+ * everything gone.
  *
- * Any single count being higher in the file is enough. Being conservative here
- * costs a dismissible conflict notice; being wrong costs the data.
+ * Compared axis by axis rather than by a single total, because the totals can
+ * tie while the contents differ. That also means `diverged` is a real answer
+ * and has to be named: a folder with ten reviews and one piece of writing is
+ * not simply "behind" a machine with five hundred reviews and none, and calling
+ * it that would invite someone to overwrite work they cannot get back.
  */
+export function compareProgress(file: Fingerprint, local: Fingerprint): Relation {
+  const fileAhead = AXES.some((axis) => file[axis] > local[axis]);
+  const localAhead = AXES.some((axis) => local[axis] > file[axis]);
+  if (fileAhead && localAhead) return 'diverged';
+  if (fileAhead) return 'file-ahead';
+  if (localAhead) return 'local-ahead';
+  return 'same';
+}
+
+/** True when writing would lose something the folder has and this machine lacks. */
 export function fileIsAhead(file: Fingerprint, local: Fingerprint): boolean {
-  return (
-    file.reviews > local.reviews ||
-    file.errors > local.errors ||
-    file.drills > local.drills ||
-    file.writings > local.writings ||
-    file.takes > local.takes ||
-    file.exams > local.exams
-  );
+  const relation = compareProgress(file, local);
+  return relation === 'file-ahead' || relation === 'diverged';
+}
+
+/** Nothing has been studied here yet. */
+export function isEmpty(mark: Fingerprint): boolean {
+  return AXES.every((axis) => mark[axis] === 0);
 }
 
 export type BackupOutcome =
   | { status: 'written'; bytes: number }
-  | { status: 'skipped'; reason: 'no-sink' | 'unset' | 'needs-permission' | 'unchanged' }
-  | { status: 'conflict'; file: Fingerprint; local: Fingerprint }
+  | {
+      status: 'skipped';
+      reason: 'no-sink' | 'unset' | 'needs-permission' | 'unchanged' | 'nothing-yet';
+    }
+  | { status: 'conflict'; file: Fingerprint; local: Fingerprint; relation: Relation }
   | { status: 'failed'; error: string };
 
 let inFlight: Promise<BackupOutcome> | null = null;
@@ -207,17 +233,30 @@ async function runBackup({
 
   try {
     if (!force) {
+      const local = await localFingerprint(database);
+
+      // Nothing studied here yet, so there is nothing worth writing and a real
+      // risk in writing it. A folder in a synced drive on a machine that has
+      // just been set up may not have pulled the backup down: the folder reads
+      // as empty, an empty backup goes in, and the drive carries that over the
+      // real one. Refusing until there is something to save removes the whole
+      // window.
+      if (isEmpty(local)) return { status: 'skipped', reason: 'nothing-yet' };
+
       const existing = await target.read();
       if (existing !== null) {
         const fileMark = fingerprintOf(existing);
-        const local = await localFingerprint(database);
         // An unreadable file is not a reason to refuse: it is corrupt or from
         // another app, and the rotation keeps it anyway.
         if (fileMark && fileIsAhead(fileMark, local)) {
+          const relation = compareProgress(fileMark, local);
           await writeJournal({
-            lastError: 'The backup in that folder holds more progress than this machine.',
+            lastError:
+              relation === 'diverged'
+                ? 'That folder and this machine each hold work the other does not.'
+                : 'The backup in that folder holds more progress than this machine.',
           });
-          return { status: 'conflict', file: fileMark, local };
+          return { status: 'conflict', file: fileMark, local, relation };
         }
       }
     }
