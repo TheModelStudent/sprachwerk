@@ -44,6 +44,16 @@ export interface BackupJournal {
   /** Human-readable reason the last attempt failed, or null if it succeeded. */
   lastError: string | null;
   lastTriedAt: number | null;
+  /**
+   * The progress fingerprint at the last successful write, as JSON.
+   *
+   * This is what makes a backup survive the app being quit. The automatic
+   * trigger is a quiet period, so closing the app a minute after the last card
+   * loses that write and nothing would ever notice. On the next launch the
+   * current fingerprint is compared with this one, and a difference means work
+   * was done that never reached the folder.
+   */
+  lastWrote: string | null;
 }
 
 export class BackupMetaDB extends Dexie {
@@ -64,6 +74,7 @@ export const EMPTY_JOURNAL: BackupJournal = {
   lastBytes: null,
   lastError: null,
   lastTriedAt: null,
+  lastWrote: null,
 };
 
 export async function readTarget(meta: BackupMetaDB = backupMeta): Promise<BackupTarget | null> {

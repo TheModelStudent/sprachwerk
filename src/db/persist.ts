@@ -153,7 +153,7 @@ export const PERSIST_COPY: Record<
     tone: 'text-ok',
     glyph: '\u2713',
     detail:
-      'This is the macOS app, so your progress lives in the app\u2019s own storage rather than a browser cache. Nothing evicts it, and it survives quitting, relaunching and rebuilding the app. Export anyway — it is the only copy that outlives this Mac.',
+      'This is the macOS app, so your progress lives in the app\u2019s own storage rather than a browser cache. Nothing evicts it, and it survives quitting, relaunching and rebuilding the app. It will not survive this Mac, though — that is what the backup folder above is for.',
   },
   persistent: {
     label: 'Protected',

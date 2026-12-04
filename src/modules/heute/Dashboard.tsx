@@ -15,7 +15,7 @@ import { PlanCard } from '../produce/PlanRunner';
 import { exportReminder } from '../../srs/report';
 import { exportProgress, suggestedFilename } from '../../db/transfer';
 import { saveJson } from '../../lib/download';
-import { sinceLabel, useBackup } from '../../lib/useBackup';
+import { pausedReason, sinceLabel, useBackup } from '../../lib/useBackup';
 
 interface Snapshot {
   counts: QueueCounts;
@@ -91,7 +91,7 @@ function DataSafetyBanner() {
     return (
       <Warning
         tone="bad"
-        text="Backups are paused — the browser forgot its permission for your backup folder when it restarted. One click restores it."
+        text={`Backups are paused. ${pausedReason(backup.kind)}`}
         action={toSettings}
       />
     );

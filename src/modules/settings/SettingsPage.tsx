@@ -10,7 +10,7 @@ import {
   storageStatus,
   type StorageStatus,
 } from '../../db/persist';
-import { sinceLabel, useBackup } from '../../lib/useBackup';
+import { pausedReason, sinceLabel, useBackup } from '../../lib/useBackup';
 import {
   germanVoices,
   isSupported,
@@ -330,8 +330,8 @@ export function SettingsPage() {
               backup.journal.lastError
                 ? backup.journal.lastError
                 : backup.readiness === 'needs-permission'
-                  ? 'The browser needs one click before it will write to that folder again. It forgets the permission each time it restarts; the macOS app does not.'
-                  : 'Written automatically. Pressing the button does the same thing immediately.'
+                  ? pausedReason(backup.kind)
+                  : 'Written automatically, a couple of minutes after you stop and at the end of each session. Pressing the button does it now.'
             }
           >
             <div className="flex flex-wrap items-center justify-end gap-2">

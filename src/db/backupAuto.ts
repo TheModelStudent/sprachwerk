@@ -22,7 +22,7 @@
  * to it — which would make each backup trigger the next one forever.
  */
 import { db } from './schema';
-import { backupNow, activeSink } from './backup';
+import { backupNow, catchUp, activeSink } from './backup';
 
 /** Long enough that a review session is one write, not forty. */
 const QUIET_MS = 120_000;
@@ -81,6 +81,10 @@ export function startAutoBackup(): void {
       if (document.visibilityState === 'hidden') flush();
     });
   }
+
+  // Whatever the last session did not get to write. Deferred past first paint:
+  // this reads every progress table and can export megabytes.
+  setTimeout(() => void catchUp(), 4_000);
 }
 
 /** Write whatever is outstanding now. For the moment a session ends. */

@@ -8,7 +8,9 @@ import {
   fileIsAhead,
   fingerprintOf,
   localFingerprint,
+  catchUp,
   restoreFrom,
+  setSinkForTests,
   type BackupReadiness,
   type BackupSink,
 } from './backup';
@@ -110,6 +112,7 @@ beforeEach(async () => {
 });
 
 afterEach(async () => {
+  setSinkForTests(undefined);
   await db.delete();
   vi.useRealTimers();
 });
@@ -258,6 +261,39 @@ describe('writing', () => {
 
     expect(state.writes).toBe(1);
     expect(a).toEqual(b);
+  });
+});
+
+describe('catching up after a quit', () => {
+  it('writes when the last session ended before the quiet period elapsed', async () => {
+    await study(5);
+    const { sink, state } = fakeSink();
+    setSinkForTests(sink);
+
+    // First launch backs up and records what it wrote.
+    expect((await backupNow({ sink, database: db })).status).toBe('written');
+    expect(state.writes).toBe(1);
+
+    // More studying, then the app is quit before the timer fires.
+    await study(4);
+
+    expect((await catchUp(db)).status).toBe('written');
+    expect(state.writes).toBe(2);
+  });
+
+  it('does nothing when the folder already holds exactly this', async () => {
+    await study(5);
+    const { sink, state } = fakeSink();
+    setSinkForTests(sink);
+
+    await backupNow({ sink, database: db });
+    expect(await catchUp(db)).toEqual({ status: 'skipped', reason: 'unchanged' });
+    expect(state.writes).toBe(1);
+  });
+
+  it('stays quiet when there is no sink at all', async () => {
+    setSinkForTests(null);
+    expect(await catchUp(db)).toEqual({ status: 'skipped', reason: 'no-sink' });
   });
 });
 

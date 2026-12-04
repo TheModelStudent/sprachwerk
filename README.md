@@ -68,7 +68,7 @@ in [`macos/README.md`](macos/README.md).
 | `npm run dev` | dev server |
 | `npm run check` | validate content + typecheck + tests |
 | `npm run validate:content` | zod-validate `/content`, with skill-tag coverage |
-| `npm test` | vitest (592 tests) |
+| `npm test` | vitest (601 tests) |
 | `npm run build` | typecheck, production build, service worker |
 | `npm run app` | build the macOS app |
 | `npm run stats` | lexicon coverage and the highest-value words to add next |
@@ -156,8 +156,11 @@ is always kept alongside the current one.
 This is backup and restore, not sync. The folder holds one file; studying on two
 machines in the same period means one of them wins. Settings says so.
 
-Available in the macOS app and in Chrome and Edge. Safari and Firefox have no
-way for a page to write to a folder, so there the manual export is still it.
+Verified end to end in the macOS app. In Chrome and Edge it uses the File
+System Access API and the code path is feature-detected but has not been
+exercised on a real browser yet — if Settings offers you a folder, it is
+available; if it says the browser cannot write to one, the manual export is
+still it. Safari and Firefox have no way for a page to write to a folder at all.
 
 ## Where things are
 

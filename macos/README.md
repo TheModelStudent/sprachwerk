@@ -168,9 +168,18 @@ The folder is stored as a bookmark rather than a path, so it still resolves
 after being renamed or moved, which is ordinary inside a synced drive.
 `--probe-backup` resolves one round trip and reports `BOOKMARK ok`.
 
-Three `NS…FolderUsageDescription` keys are in the Info.plist. A folder chosen
-through an open panel is accessible for that run; the second launch reaches it
-cold, and without a usage string TCC refuses with no prompt and no error —
-the same failure shape as the microphone under the hardened runtime. Measured
-against `~/Documents`: `ready: true`, write and read-back correct, rotation
-intact.
+Three `NS…FolderUsageDescription` keys are in the Info.plist, on the theory
+that a folder chosen through an open panel is accessible for that run only and
+the second launch reaches it cold — the same shape as the microphone under the
+hardened runtime.
+
+What is measured, rather than assumed, is the outcome. With the keys present,
+`tccutil reset SystemPolicyDocumentsFolder com.sprachwerk.app` run first and the
+app launched through `open -n -a` so that it is its own responsible process
+rather than inheriting a shell's file access, a write into `~/Documents`
+landed: `ready: true`, write and read-back correct, rotation intact, bookmark
+resolving. Whether the keys are what made that work is not established — only
+that it works with them.
+
+That is also why `--probe-out` exists: a probe launched through `open` has
+nowhere to print.

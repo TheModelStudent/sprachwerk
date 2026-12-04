@@ -227,13 +227,41 @@ async function runBackup({
     const json = await exportProgress(database, { stamp: false });
     await target.write(json);
     const bytes = new Blob([json]).size;
-    await writeJournal({ lastOkAt: Date.now(), lastBytes: bytes, lastError: null });
+    await writeJournal({
+      lastOkAt: Date.now(),
+      lastBytes: bytes,
+      lastError: null,
+      lastWrote: JSON.stringify(await localFingerprint(database)),
+    });
     return { status: 'written', bytes };
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     await writeJournal({ lastError: message });
     return { status: 'failed', error: message };
   }
+}
+
+/**
+ * Write anything the last session did not manage to.
+ *
+ * The automatic trigger is a quiet period after the last change, which means
+ * quitting shortly after the last card loses that write — and with nothing to
+ * catch it, a learner who always closes the app promptly would never be backed
+ * up at all while the UI said everything was fine. This runs once at boot and
+ * compares what is here with what was last written.
+ */
+export async function catchUp(database: SprachwerkDB = db): Promise<BackupOutcome> {
+  const sink = activeSink();
+  if (!sink) return { status: 'skipped', reason: 'no-sink' };
+
+  const journal = await readJournal();
+  // Never written: either no folder yet, or a first run. backupNow decides
+  // which, and its guard is what protects an established folder.
+  if (journal.lastWrote !== null) {
+    const current = JSON.stringify(await localFingerprint(database));
+    if (current === journal.lastWrote) return { status: 'skipped', reason: 'unchanged' };
+  }
+  return backupNow({ database });
 }
 
 export type RestoreOutcome =

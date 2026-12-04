@@ -9,6 +9,7 @@ import { GRADE_LABELS, GRADES, type Grade } from '../../srs/fsrs';
 import { speak } from '../../audio/tts';
 import { isMined } from '../../db/seed';
 import { CardPrompt, isAudioFirst, KIND_LABEL, KIND_PLACEHOLDER, usesTiles } from './CardPrompt';
+import { flushBackup } from '../../db/backupAuto';
 
 const GRADE_STYLES: Record<Grade, string> = {
   1: 'border-bad/40 text-bad hover:bg-bad/10',
@@ -47,6 +48,13 @@ export function SessionRunner() {
     if (phase !== 'idle') return;
     void (isGauntlet ? startGauntlet() : start());
   }, [phase, start, startGauntlet, isGauntlet]);
+
+  // The end of a session is the moment worth backing up, and it is also the
+  // moment someone is most likely to quit. The quiet-period timer would lose
+  // that write; this does not wait for it.
+  useEffect(() => {
+    if (phase === 'done') flushBackup();
+  }, [phase]);
 
   // Focus follows the phase: typing while answering, keyboard-global while
   // grading, so 1-4 and Space are not swallowed by the input.

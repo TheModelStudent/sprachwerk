@@ -189,6 +189,11 @@ final class BackupStore {
     static let shared = BackupStore()
 
     private let bookmarkKey = "backupFolderBookmark"
+    /// Display only. Kept beside the bookmark so a folder that has been deleted
+    /// or is on an unmounted drive still has a name: without it the page sees
+    /// no label, reads that as "none chosen", and backups stop with the UI
+    /// cheerfully showing nothing wrong.
+    private let labelKey = "backupFolderLabel"
     private let currentName = "sprachwerk-progress.json"
     private let previousName = "sprachwerk-progress.previous.json"
 
@@ -224,8 +229,12 @@ final class BackupStore {
     }
 
     func label() -> String? {
-        guard let url = try? folder() else { return nil }
-        return (url.path as NSString).abbreviatingWithTildeInPath
+        if let url = try? folder() {
+            return (url.path as NSString).abbreviatingWithTildeInPath
+        }
+        // Resolution failed but something was chosen: report it so the app can
+        // say "paused" rather than "not set up".
+        return UserDefaults.standard.string(forKey: labelKey)
     }
 
     /// True when a folder is set and a write would land.
@@ -259,8 +268,10 @@ final class BackupStore {
                       + "also carries it to your other machines."
         guard panel.runModal() == .OK, let url = panel.url else { return nil }
         guard let data = try? url.bookmarkData() else { return nil }
+        let shown = (url.path as NSString).abbreviatingWithTildeInPath
         UserDefaults.standard.set(data, forKey: bookmarkKey)
-        return (url.path as NSString).abbreviatingWithTildeInPath
+        UserDefaults.standard.set(shown, forKey: labelKey)
+        return shown
     }
 
     func read() throws -> String? {
@@ -289,6 +300,7 @@ final class BackupStore {
 
     func forget() {
         UserDefaults.standard.removeObject(forKey: bookmarkKey)
+        UserDefaults.standard.removeObject(forKey: labelKey)
     }
 }
 
@@ -710,12 +722,26 @@ final class Controller: NSObject, NSApplicationDelegate, WKNavigationDelegate,
                              == folder.resolvingSymlinksInPath().path ? "ok" : "moved"
                     }
                 }
-                print("BACKUP \(value) ROTATED \(rotated) BOOKMARK \(bookmark)")
+                let line = "BACKUP \(value) ROTATED \(rotated) BOOKMARK \(bookmark)"
+                print(line)
+                self.writeProbeOutput(line)
             case .failure(let error):
                 print("BACKUP_ERR \(error)")
+                self.writeProbeOutput("BACKUP_ERR \(error)")
             }
             NSApp.terminate(nil)
         }
+    }
+
+    /// `--probe-out FILE` exists because TCC judges the *responsible process*.
+    /// A probe started from a shell inherits that shell's file access, so a
+    /// write to ~/Documents proves nothing about what happens when the learner
+    /// opens the app from the Dock. Launching it with `open -n -a` makes it
+    /// responsible for itself — and then stdout goes nowhere, hence this.
+    func writeProbeOutput(_ line: String) {
+        let args = CommandLine.arguments
+        guard let i = args.firstIndex(of: "--probe-out"), i + 1 < args.count else { return }
+        try? line.write(toFile: args[i + 1], atomically: true, encoding: .utf8)
     }
 
     // MARK: Reporting

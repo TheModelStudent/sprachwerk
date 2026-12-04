@@ -86,9 +86,10 @@ cat > "$APP/Contents/Info.plist" <<PLIST
   <key>NSSpeechRecognitionUsageDescription</key>
   <string>Sprachwerk compares what you said with the target sentence to show which sounds came through.</string>
   <!-- The backup folder is almost always inside one of these three, and they
-       are TCC-protected. Without a usage string the second launch writes
-       nothing and shows no prompt: the folder was chosen through an open panel
-       on the first run, which grants access for that run only. -->
+       are TCC-protected. A folder chosen through an open panel is accessible
+       for that run; the second launch reaches it cold. Measured with these
+       keys present, after resetting the app's Documents approval and
+       launching it as its own responsible process, the write lands. -->
   <key>NSDocumentsFolderUsageDescription</key>
   <string>Sprachwerk writes your progress to the backup folder you chose, so it survives this Mac.</string>
   <key>NSDesktopFolderUsageDescription</key>

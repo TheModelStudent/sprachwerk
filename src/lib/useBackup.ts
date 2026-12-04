@@ -20,11 +20,13 @@ import {
   type Fingerprint,
 } from '../db/backup';
 import type { BackupJournal } from '../db/backupStore';
-import { EMPTY_JOURNAL } from '../db/backupStore';
+import { EMPTY_JOURNAL, writeJournal } from '../db/backupStore';
 
 export interface BackupView {
   /** False where this host cannot write a file without the learner driving it. */
   available: boolean;
+  /** Which host is writing, so the copy can describe the real cause. */
+  kind: 'native' | 'folder' | null;
   readiness: BackupReadiness;
   label: string | null;
   journal: BackupJournal;
@@ -35,6 +37,7 @@ export interface BackupView {
 
 const INITIAL: BackupView = {
   available: false,
+  kind: null,
   readiness: 'unavailable',
   label: null,
   journal: EMPTY_JOURNAL,
@@ -82,6 +85,7 @@ export function useBackup(): BackupView & {
     }
     setView({
       available: true,
+      kind: sink.kind,
       readiness: state.readiness,
       label: state.label,
       journal: state.journal,
@@ -113,7 +117,16 @@ export function useBackup(): BackupView & {
 
     choose: () =>
       withBusy(async () => {
-        await activeSink()?.choose();
+        const picked = await activeSink()?.choose();
+        if (!picked) return;
+        // The journal described the previous folder. Keeping it would show a
+        // red failure, or a green tick, for a folder that has never been
+        // written to.
+        await writeJournal({ ...EMPTY_JOURNAL });
+        // Write immediately rather than waiting for the next change: a folder
+        // chosen and then left empty looks exactly like a folder that is not
+        // working. The guard still refuses to clobber an established backup.
+        await backupNow();
       }),
 
     // Must run inside the click: the File System Access permission prompt is
@@ -139,8 +152,16 @@ export function useBackup(): BackupView & {
     forget: () =>
       withBusy(async () => {
         await activeSink()?.forget();
+        await writeJournal({ ...EMPTY_JOURNAL });
       }),
   };
+}
+
+/** Why backups are paused, in the terms of the host doing the writing. */
+export function pausedReason(kind: BackupView['kind']): string {
+  return kind === 'native'
+    ? 'That folder cannot be reached. It may have been deleted, renamed, or it may be on a drive that is not mounted.'
+    : 'The browser needs one click before it will write to that folder again. It drops the permission each time it restarts; the macOS app does not.';
 }
 
 /** "4 minutes ago", for a timestamp that is usually very recent. */
