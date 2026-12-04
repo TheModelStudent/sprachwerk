@@ -175,8 +175,126 @@ final class BundleSchemeHandler: NSObject, WKURLSchemeHandler {
 
 // MARK: - The application
 
+
+// MARK: - Backup folder
+//
+// The learner picks a folder once — typically inside iCloud Drive, Dropbox or
+// Google Drive — and every backup lands there, so the progress reaches their
+// other machine through a drive that already syncs. No account, no server.
+//
+// SWIFT OWNS THE FOLDER AND THE FILENAMES. The page sends nothing but the JSON
+// body. Letting it pass a filename would be a path-traversal hole for anything
+// that ever managed to run in the web view.
+final class BackupStore {
+    static let shared = BackupStore()
+
+    private let bookmarkKey = "backupFolderBookmark"
+    private let currentName = "sprachwerk-progress.json"
+    private let previousName = "sprachwerk-progress.previous.json"
+
+    /// Set only by `--probe-backup`, which must never touch the real preference
+    /// or the learner's actual folder.
+    var scratch: URL?
+
+    enum Failure: LocalizedError {
+        case noFolder
+        case unreadable(String)
+        var errorDescription: String? {
+            switch self {
+            case .noFolder: return "No backup folder has been chosen."
+            case .unreadable(let why): return why
+            }
+        }
+    }
+
+    /// A bookmark rather than a path, so the folder still resolves after it is
+    /// renamed or moved — which is ordinary for a folder inside a synced drive.
+    private func folder() throws -> URL {
+        if let scratch { return scratch }
+        guard let data = UserDefaults.standard.data(forKey: bookmarkKey) else {
+            throw Failure.noFolder
+        }
+        var stale = false
+        let url = try URL(resolvingBookmarkData: data, options: [],
+                          relativeTo: nil, bookmarkDataIsStale: &stale)
+        if stale, let fresh = try? url.bookmarkData() {
+            UserDefaults.standard.set(fresh, forKey: bookmarkKey)
+        }
+        return url
+    }
+
+    func label() -> String? {
+        guard let url = try? folder() else { return nil }
+        return (url.path as NSString).abbreviatingWithTildeInPath
+    }
+
+    /// True when a folder is set and a write would land.
+    ///
+    /// A folder that does not exist yet still counts, because `write` creates
+    /// it: a synced drive can take a moment to materialise a folder after a
+    /// restart, and reporting "paused" for that would send the learner to
+    /// Settings to fix something that is not broken. What must read as not
+    /// ready is a folder whose parent is gone — an unmounted volume, a deleted
+    /// path — where creating it would silently put backups somewhere wrong.
+    func ready() -> Bool {
+        guard let url = try? folder() else { return false }
+        let fm = FileManager.default
+        var isDirectory: ObjCBool = false
+        if fm.fileExists(atPath: url.path, isDirectory: &isDirectory) {
+            return isDirectory.boolValue && fm.isWritableFile(atPath: url.path)
+        }
+        return fm.isWritableFile(atPath: url.deletingLastPathComponent().path)
+    }
+
+    @MainActor
+    func choose() -> String? {
+        let panel = NSOpenPanel()
+        panel.canChooseFiles = false
+        panel.canChooseDirectories = true
+        panel.canCreateDirectories = true
+        panel.allowsMultipleSelection = false
+        panel.prompt = "Use this folder"
+        panel.message = "Sprachwerk will keep a copy of your progress here. "
+                      + "A folder inside iCloud Drive, Dropbox or Google Drive "
+                      + "also carries it to your other machines."
+        guard panel.runModal() == .OK, let url = panel.url else { return nil }
+        guard let data = try? url.bookmarkData() else { return nil }
+        UserDefaults.standard.set(data, forKey: bookmarkKey)
+        return (url.path as NSString).abbreviatingWithTildeInPath
+    }
+
+    func read() throws -> String? {
+        let file = try folder().appendingPathComponent(currentName)
+        guard FileManager.default.fileExists(atPath: file.path) else { return nil }
+        return try String(contentsOf: file, encoding: .utf8)
+    }
+
+    /// Rotate, then write atomically.
+    ///
+    /// The rotation is the whole safety net: a single file means one bad write
+    /// — a full disk, a crash mid-save, an export that throws halfway — takes
+    /// the only copy with it. The previous good backup survives one bad one.
+    func write(_ json: String) throws {
+        let dir = try folder()
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        let current = dir.appendingPathComponent(currentName)
+        let previous = dir.appendingPathComponent(previousName)
+        let fm = FileManager.default
+        if fm.fileExists(atPath: current.path) {
+            try? fm.removeItem(at: previous)
+            try? fm.copyItem(at: current, to: previous)
+        }
+        try json.write(to: current, atomically: true, encoding: .utf8)
+    }
+
+    func forget() {
+        UserDefaults.standard.removeObject(forKey: bookmarkKey)
+    }
+}
+
 final class Controller: NSObject, NSApplicationDelegate, WKNavigationDelegate,
-                        WKUIDelegate, WKDownloadDelegate {
+                        WKUIDelegate, WKDownloadDelegate,
+                        WKScriptMessageHandlerWithReply {
 
     private var window: NSWindow!
     private var web: WKWebView!
@@ -184,9 +302,11 @@ final class Controller: NSObject, NSApplicationDelegate, WKNavigationDelegate,
                        || CommandLine.arguments.contains("--probe-export")
                        || CommandLine.arguments.contains("--probe-mic")
                        || CommandLine.arguments.contains("--probe-shot")
+                       || CommandLine.arguments.contains("--probe-backup")
     private let probingExport = CommandLine.arguments.contains("--probe-export")
     private let probingMic = CommandLine.arguments.contains("--probe-mic")
     private let probingShot = CommandLine.arguments.contains("--probe-shot")
+    private let probingBackup = CommandLine.arguments.contains("--probe-backup")
     private var probeDestination: URL?
 
     // MARK: Launch
@@ -213,6 +333,11 @@ final class Controller: NSObject, NSApplicationDelegate, WKNavigationDelegate,
                   + "addEventListener('securitypolicyviolation',e=>__cspViolations.push(e.violatedDirective+' <- '+e.blockedURI));",
             injectionTime: .atDocumentStart, forMainFrameOnly: true)
         config.userContentController.addUserScript(catcher)
+
+        // The backup bridge. `WithReply` so the page can await a real result
+        // and show the actual failure instead of a shrug.
+        config.userContentController.addScriptMessageHandler(
+            self, contentWorld: .page, name: "backup")
 
         web.navigationDelegate = self
         web.uiDelegate = self
@@ -354,7 +479,8 @@ final class Controller: NSObject, NSApplicationDelegate, WKNavigationDelegate,
     }
 
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
-        if probingShot { runShotProbe() }
+        if probingBackup { runBackupProbe() }
+        else if probingShot { runShotProbe() }
         else if probingExport { runExportProbe() }
         else if probingMic { runMicProbe() }
         else if probing { runProbe() }
@@ -471,6 +597,124 @@ final class Controller: NSObject, NSApplicationDelegate, WKNavigationDelegate,
         alert.addButton(withTitle: "Cancel")
         alert.beginSheetModal(for: window) {
             completionHandler($0 == .alertFirstButtonReturn ? field.stringValue : nil)
+        }
+    }
+
+    // MARK: Backup bridge
+
+    /// The page asks; `BackupStore` decides where and under what name.
+    ///
+    /// Every reply is either a value or a string that is safe to show the
+    /// learner. Swallowing the reason here would leave Settings able to say
+    /// only that something went wrong, which is the state this whole feature
+    /// exists to get out of.
+    func userContentController(_ controller: WKUserContentController,
+                               didReceive message: WKScriptMessage,
+                               replyHandler: @escaping (Any?, String?) -> Void) {
+        guard message.name == "backup",
+              let body = message.body as? [String: Any],
+              let op = body["op"] as? String else {
+            replyHandler(nil, "Malformed backup request.")
+            return
+        }
+
+        let store = BackupStore.shared
+        do {
+            switch op {
+            case "describe":
+                replyHandler(store.label(), nil)
+            case "ready":
+                replyHandler(store.ready(), nil)
+            case "choose":
+                // The panel is modal and must run on the main actor; the
+                // handler already does.
+                replyHandler(store.choose(), nil)
+            case "read":
+                replyHandler(try store.read(), nil)
+            case "write":
+                guard let json = body["json"] as? String else {
+                    replyHandler(nil, "Backup request carried no content.")
+                    return
+                }
+                try store.write(json)
+                replyHandler(true, nil)
+            case "forget":
+                store.forget()
+                replyHandler(true, nil)
+            default:
+                replyHandler(nil, "Unknown backup operation.")
+            }
+        } catch {
+            replyHandler(nil, error.localizedDescription)
+        }
+    }
+
+    /// `--probe-backup [folder]` drives the whole bridge from the page.
+    ///
+    /// It writes into a scratch folder set here and never stored, because a
+    /// probe runs against the learner's real database and must not be able to
+    /// adopt, move or forget their actual backup folder. Restore is never
+    /// exercised for the same reason: it replaces every table.
+    func runBackupProbe() {
+        let args = CommandLine.arguments
+        let folder: URL
+        if let i = args.firstIndex(of: "--probe-backup"), i + 1 < args.count,
+           !args[i + 1].hasPrefix("--") {
+            folder = URL(fileURLWithPath: (args[i + 1] as NSString).expandingTildeInPath)
+        } else {
+            folder = URL(fileURLWithPath: NSTemporaryDirectory())
+                .appendingPathComponent("sprachwerk-backup-probe-\(UUID().uuidString)")
+        }
+        BackupStore.shared.scratch = folder
+
+        let js = """
+        const call = (op, extra = {}) =>
+          window.webkit.messageHandlers.backup.postMessage({ op, ...extra });
+        const out = { folder: await call("describe"), ready: await call("ready") };
+
+        out.emptyRead = await call("read");           // nothing there yet
+        await call("write", { json: JSON.stringify({ mark: "first" }) });
+        out.afterFirst = await call("read");
+        await call("write", { json: JSON.stringify({ mark: "second" }) });
+        out.afterSecond = await call("read");
+
+        try {
+          await call("write");                        // no body at all
+          out.rejectedEmptyWrite = false;
+        } catch (e) { out.rejectedEmptyWrite = String(e); }
+
+        try {
+          await call("nonsense");
+          out.rejectedUnknownOp = false;
+        } catch (e) { out.rejectedUnknownOp = String(e); }
+
+        return JSON.stringify(out);
+        """
+
+        web.callAsyncJavaScript(js, in: nil, in: .page) { result in
+            switch result {
+            case .success(let value):
+                // The rotated copy is checked from Swift: the page has no way
+                // to see it, which is the point.
+                let previous = folder.appendingPathComponent("sprachwerk-progress.previous.json")
+                let rotated = (try? String(contentsOf: previous, encoding: .utf8)) ?? "none"
+                // What has to survive a relaunch is the bookmark, so resolve
+                // one here rather than trusting that it would. Nothing is
+                // stored: the real preference key is never touched by a probe.
+                var bookmark = "failed"
+                if let data = try? folder.bookmarkData() {
+                    var stale = false
+                    if let back = try? URL(resolvingBookmarkData: data, options: [],
+                                           relativeTo: nil, bookmarkDataIsStale: &stale) {
+                        bookmark = back.resolvingSymlinksInPath().path
+                             == folder.resolvingSymlinksInPath().path ? "ok" : "moved"
+                    }
+                }
+                print("BACKUP \(value) ROTATED \(rotated) BOOKMARK \(bookmark)")
+            case .failure(let error):
+                print("BACKUP_ERR \(error)")
+            }
+            NSApp.terminate(nil)
         }
     }
 
@@ -754,8 +998,12 @@ final class Controller: NSObject, NSApplicationDelegate, WKNavigationDelegate,
           const text = (document.body.innerText || "").replace(/\\s+/g, " ");
           const at = text.indexOf("Storage");
           out.storageRow = at < 0 ? null : text.slice(at, at + 180);
-          out.protectButton = [...document.querySelectorAll("button")]
-            .some((b) => (b.textContent || "").trim() === "Protect");
+          const folderAt = text.indexOf("Backup folder");
+          out.backupRow = folderAt < 0 ? null : text.slice(folderAt, folderAt + 200);
+          out.buttons = [...document.querySelectorAll("button")]
+            .map((b) => (b.textContent || "").trim())
+            .filter((t) => ["Protect", "Choose…", "Change…", "Back up now",
+                            "Resume", "Forget"].includes(t));
         } catch (e) { out.storageRowError = String(e); }
 
         location.hash = "#/";

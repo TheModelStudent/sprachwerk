@@ -75,6 +75,51 @@ async function seedProgress(): Promise<void> {
   await db.settings.put(settings);
 }
 
+describe('mock exam sittings', () => {
+  // These were written to the database from Phase 7 onward but left out of the
+  // envelope, so every export dropped them and every import deleted the ones
+  // already stored. A sitting exists only to be compared with the same set
+  // taken a month later, which made the omission a quiet way to destroy the
+  // single thing it was for.
+  const sitting = {
+    setId: 'b2-set-1',
+    ts: NOW.getTime(),
+    lesen: { correct: 14, total: 20 },
+    hoeren: { correct: 11, total: 15 },
+    schreibenWords: 180,
+    schreibenSelf: 3,
+    minutesTaken: 92,
+  };
+
+  it('survives a round trip', async () => {
+    await db.examAttempts.add(sitting);
+    const json = await exportProgress(db);
+    expect(JSON.parse(json).examAttempts).toHaveLength(1);
+
+    await db.examAttempts.clear();
+    const report = await importProgress(json, db);
+
+    expect(report.examAttempts).toBe(1);
+    const restored = await db.examAttempts.toArray();
+    expect(restored).toHaveLength(1);
+    expect(restored[0]?.lesen).toEqual({ correct: 14, total: 20 });
+    expect(restored[0]?.schreibenSelf).toBe(3);
+  });
+
+  it('accepts an export written before they were included', async () => {
+    await db.examAttempts.add(sitting);
+    const envelope = JSON.parse(await exportProgress(db));
+    delete envelope.examAttempts;
+
+    const report = await importProgress(JSON.stringify(envelope), db);
+
+    expect(report.examAttempts).toBe(0);
+    // Replacing everything means replacing this too; the old export simply has
+    // none, and that is the honest outcome rather than a merge.
+    expect(await db.examAttempts.count()).toBe(0);
+  });
+});
+
 describe('export', () => {
   it('writes a versioned envelope with every progress table', async () => {
     await seedProgress();

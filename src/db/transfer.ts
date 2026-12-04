@@ -19,6 +19,7 @@ import {
   DEFAULT_SETTINGS,
   DRILL_KINDS,
   SKILL_TAGS,
+  type ExamAttempt,
   type ReaderText,
   type Recording,
   type ReviewCard,
@@ -201,6 +202,17 @@ const speakingTakeSchema = z.object({
   notes: z.string().optional(),
 });
 
+const examAttemptSchema = z.object({
+  setId: z.string(),
+  ts: z.number(),
+  lesen: z.object({ correct: z.number(), total: z.number() }),
+  hoeren: z.object({ correct: z.number(), total: z.number() }),
+  schreibenWords: z.number(),
+  schreibenSelf: z.number().optional(),
+  sprechenSelf: z.number().optional(),
+  minutesTaken: z.number(),
+});
+
 const recordingSchema = z.object({
   refId: z.string(),
   ts: z.number(),
@@ -235,6 +247,13 @@ export const envelopeSchema = z.object({
   // point of storing it.
   writings: z.array(writingSchema).default([]),
   speakingTakes: z.array(speakingTakeSchema).default([]),
+  // Added in schema v7 and, until now, written to the database but never put in
+  // the envelope — so every export silently dropped the learner's mock exam
+  // sittings, and every import deleted the ones already there. A sitting exists
+  // only to be compared with the same set taken a month later, so losing it
+  // destroyed the single thing it was for. Defaulted, so exports written before
+  // this fix still import.
+  examAttempts: z.array(examAttemptSchema).default([]),
 });
 
 export type ExportEnvelope = z.infer<typeof envelopeSchema>;
@@ -257,7 +276,16 @@ function base64ToBlob(base64: string, mimeType: string): Blob {
   return new Blob([bytes], { type: mimeType });
 }
 
-export async function exportProgress(database: SprachwerkDB = db): Promise<string> {
+/**
+ * `stamp` records the moment as the last export, which silences the reminder
+ * banner. An automatic folder backup passes false: it keeps its own journal,
+ * and letting it clear that banner would tell the learner they had taken a
+ * copy they can hold when they had not.
+ */
+export async function exportProgress(
+  database: SprachwerkDB = db,
+  { stamp = true }: { stamp?: boolean } = {},
+): Promise<string> {
   const [
     settings,
     cards,
@@ -270,6 +298,7 @@ export async function exportProgress(database: SprachwerkDB = db): Promise<strin
     takes,
     writings,
     speakingTakes,
+    examAttempts,
   ] = await Promise.all([
     database.settings.get('app'),
     database.cards.toArray(),
@@ -282,6 +311,7 @@ export async function exportProgress(database: SprachwerkDB = db): Promise<strin
     database.recordings.toArray(),
     database.writings.toArray(),
     database.speakingTakes.toArray(),
+    database.examAttempts.toArray(),
   ]);
 
   const recordings = await Promise.all(
@@ -312,16 +342,19 @@ export async function exportProgress(database: SprachwerkDB = db): Promise<strin
     recordings,
     writings,
     speakingTakes,
+    examAttempts,
   };
 
   // Stamped here rather than in the UI, so an export triggered from the command
   // palette silences the reminder just as an export from Settings does.
-  await database.settings.put({
-    ...DEFAULT_SETTINGS,
-    ...(settings ?? {}),
-    id: 'app',
-    lastExportAt: Date.now(),
-  });
+  if (stamp) {
+    await database.settings.put({
+      ...DEFAULT_SETTINGS,
+      ...(settings ?? {}),
+      id: 'app',
+      lastExportAt: Date.now(),
+    });
+  }
 
   return JSON.stringify(envelope, null, 2);
 }
@@ -337,6 +370,7 @@ export interface ImportReport {
   recordings: number;
   writings: number;
   speakingTakes: number;
+  examAttempts: number;
   contentVersionMatches: boolean;
   importedContentVersion: string;
 }
@@ -395,6 +429,7 @@ export async function importProgress(
       database.recordings,
       database.writings,
       database.speakingTakes,
+      database.examAttempts,
       database.sentences,
       database.settings,
     ],
@@ -409,6 +444,7 @@ export async function importProgress(
         database.recordings.clear(),
         database.writings.clear(),
         database.speakingTakes.clear(),
+        database.examAttempts.clear(),
       ]);
       // Only the mined sentences are cleared — the seeded ones are reinstated by
       // the next seed() and clearing them here would break every content card
@@ -449,6 +485,9 @@ export async function importProgress(
       if (envelope.speakingTakes.length > 0) {
         await database.speakingTakes.bulkAdd(envelope.speakingTakes as SpeakingTake[]);
       }
+      if (envelope.examAttempts.length > 0) {
+        await database.examAttempts.bulkAdd(envelope.examAttempts as ExamAttempt[]);
+      }
       await database.settings.put(settings);
     },
   );
@@ -464,6 +503,7 @@ export async function importProgress(
     recordings: envelope.recordings.length,
     writings: envelope.writings.length,
     speakingTakes: envelope.speakingTakes.length,
+    examAttempts: envelope.examAttempts.length,
     contentVersionMatches: envelope.contentVersion === CONTENT_VERSION,
     importedContentVersion: envelope.contentVersion,
   };

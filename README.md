@@ -2,7 +2,9 @@
 
 An A2→B2 German acquisition engine. Local-first, offline, no backend, no
 accounts, no telemetry, no network calls at runtime. Your progress is a database
-on your own machine and one JSON file you can export at any time.
+on your own machine, backed up automatically to a folder you choose — put that
+folder in iCloud Drive or Dropbox and it follows you to your other machines,
+still with no server and no account.
 
 ## Try it
 
@@ -66,7 +68,7 @@ in [`macos/README.md`](macos/README.md).
 | `npm run dev` | dev server |
 | `npm run check` | validate content + typecheck + tests |
 | `npm run validate:content` | zod-validate `/content`, with skill-tag coverage |
-| `npm test` | vitest (574 tests) |
+| `npm test` | vitest (592 tests) |
 | `npm run build` | typecheck, production build, service worker |
 | `npm run app` | build the macOS app |
 | `npm run stats` | lexicon coverage and the highest-value words to add next |
@@ -131,6 +133,32 @@ Every drill in every module feeds the same error log.
 In any answer field, typing `ae` `oe` `ue` `ss` becomes `ä` `ö` `ü` `ß`.
 Backspace immediately after undoes it.
 
+## Your progress
+
+It lives in IndexedDB on the machine you study on. Two things protect it, and
+the app is honest about both rather than assuming either:
+
+- **Persistence.** Browsers treat site storage as evictable by default, and
+  Safari deletes it after seven days without a visit. The app asks for
+  persistent storage at boot and Settings reports the answer, including when the
+  browser refuses — which it often does. The macOS app is not subject to this at
+  all; its data is in its own container.
+- **A backup folder.** Pick one in Settings and your whole progress is written
+  there as a single JSON file a couple of minutes after you stop studying. Point
+  it at iCloud Drive, Dropbox or Google Drive and your progress reaches your
+  other machines as a side effect of a drive that already syncs.
+
+The backup never overwrites a copy holding more progress than the machine
+writing it, so pointing a fresh install at an established folder offers to
+restore rather than quietly destroying four months of work. The previous backup
+is always kept alongside the current one.
+
+This is backup and restore, not sync. The folder holds one file; studying on two
+machines in the same period means one of them wins. Settings says so.
+
+Available in the macOS app and in Chrome and Edge. Safari and Firefox have no
+way for a page to write to a folder, so there the manual export is still it.
+
 ## Where things are
 
 - **`content/`** — the entire curriculum as hand-editable JSON. Format and
@@ -144,6 +172,8 @@ Backspace immediately after undoes it.
   lexicon decide, rather than trying to be right on its own.
 - **`src/srs/fsrs.ts`** — the only file that imports `ts-fsrs`.
 - **`src/srs/errorLog.ts`** — the error log that decides what gets drilled.
+- **`src/db/backup.ts`** — when a backup happens and when it must not.
+- **`src/db/persist.ts`** — whether the browser may delete your progress.
 - **`macos/Sprachwerk.swift`** — the entire macOS wrapper.
 
 ## Editing content

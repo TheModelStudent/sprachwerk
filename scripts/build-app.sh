@@ -85,6 +85,16 @@ cat > "$APP/Contents/Info.plist" <<PLIST
   <string>Sprachwerk records your voice for shadowing and speaking practice. Recordings stay on this Mac.</string>
   <key>NSSpeechRecognitionUsageDescription</key>
   <string>Sprachwerk compares what you said with the target sentence to show which sounds came through.</string>
+  <!-- The backup folder is almost always inside one of these three, and they
+       are TCC-protected. Without a usage string the second launch writes
+       nothing and shows no prompt: the folder was chosen through an open panel
+       on the first run, which grants access for that run only. -->
+  <key>NSDocumentsFolderUsageDescription</key>
+  <string>Sprachwerk writes your progress to the backup folder you chose, so it survives this Mac.</string>
+  <key>NSDesktopFolderUsageDescription</key>
+  <string>Sprachwerk writes your progress to the backup folder you chose, so it survives this Mac.</string>
+  <key>NSDownloadsFolderUsageDescription</key>
+  <string>Sprachwerk writes your progress to the backup folder you chose, so it survives this Mac.</string>
 </dict>
 </plist>
 PLIST

@@ -89,6 +89,7 @@ The only way to check what survives inside a WKWebView is from inside it.
 APP=dist-mac/Sprachwerk.app/Contents/MacOS/Sprachwerk
 
 $APP --probe              # APIs, voices, every route, CSP violations, persistence
+$APP --probe-backup DIR   # the backup bridge, against a scratch folder
 $APP --probe-export       # drives a real <a download>, reports bytes on disk
 $APP --probe-mic          # records ~1s, round-trips it through IndexedDB; also TTS
 $APP --probe-shot out.png # renders the window to a PNG
@@ -105,6 +106,8 @@ What they reported on the shipped build:
 | persistence | marker survives quit, relaunch, and a full rebuild |
 | storage quota | 19,661 MB, against 1,589 MB for the same build in a browser |
 | Settings storage row | reports the app container; no Protect button offered |
+| backup bridge | writes, reads back, rotates, and refuses a body-less write |
+| folder bookmark | survives a round trip through `bookmarkData` |
 
 `--probe` writes a marker on its first run and reports it on every later run, so
 running it twice is the persistence proof.
@@ -148,3 +151,26 @@ The first time a recording drill runs, macOS asks for microphone access. That
 dialog is the OS's and has to be accepted by hand, once. Until it is answered
 `getUserMedia` neither resolves nor rejects — which is why the probe time-boxes
 it rather than hanging, and why `--probe-mic` runs in the foreground.
+
+### The backup bridge
+
+The learner picks a folder; the wrapper writes to it. The split is deliberate:
+**Swift owns the folder and both filenames, and the page only ever sends the
+JSON body.** A filename crossing that boundary would be a path-traversal hole
+for anything that ever managed to run inside the web view, and there is no
+reason for the page to know where the folder is.
+
+The handler is a `WKScriptMessageHandlerWithReply`, so a failure arrives at the
+page as a real message — "The disk is full", not a shrug. Settings shows that
+string verbatim, which is the whole point of a backup that reports on itself.
+
+The folder is stored as a bookmark rather than a path, so it still resolves
+after being renamed or moved, which is ordinary inside a synced drive.
+`--probe-backup` resolves one round trip and reports `BOOKMARK ok`.
+
+Three `NS…FolderUsageDescription` keys are in the Info.plist. A folder chosen
+through an open panel is accessible for that run; the second launch reaches it
+cold, and without a usage string TCC refuses with no prompt and no error —
+the same failure shape as the microphone under the hardened runtime. Measured
+against `~/Documents`: `ready: true`, write and read-back correct, rotation
+intact.

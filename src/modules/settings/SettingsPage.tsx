@@ -10,6 +10,7 @@ import {
   storageStatus,
   type StorageStatus,
 } from '../../db/persist';
+import { sinceLabel, useBackup } from '../../lib/useBackup';
 import {
   germanVoices,
   isSupported,
@@ -83,6 +84,7 @@ export function SettingsPage() {
   const [status, setStatus] = useState<{ tone: 'ok' | 'bad'; text: string } | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const [storage, setStorage] = useState<StorageStatus | null>(null);
+  const backup = useBackup();
 
   useEffect(() => {
     void loadVoices().then(setVoices);
@@ -285,6 +287,142 @@ export function SettingsPage() {
         <div className="border-b border-ink-800 py-3">
           <div className="label">Your data</div>
         </div>
+
+        {/* The folder is the only copy that outlives this machine without the
+            learner remembering anything, so it comes before manual export. */}
+        <Row
+          label="Backup folder"
+          hint={
+            backup.available
+              ? 'Every few minutes, and after each session, your whole progress is written here as one file. Pick a folder inside iCloud Drive, Dropbox or Google Drive and it reaches your other machines too. This is backup and restore, not sync: studying on two machines at once means one of them wins.'
+              : 'This browser cannot write to a folder on its own, so progress has to be exported by hand. The macOS app can, and so can Chrome and Edge.'
+          }
+        >
+          <div className="flex flex-wrap items-center justify-end gap-2">
+            {backup.label && (
+              <span className="font-mono text-2xs text-ink-300">{backup.label}</span>
+            )}
+            <button
+              type="button"
+              className="btn"
+              disabled={!backup.available || backup.busy}
+              onClick={() => void backup.choose()}
+            >
+              {backup.label ? 'Change…' : 'Choose…'}
+            </button>
+            {backup.label && (
+              <button
+                type="button"
+                className="btn"
+                disabled={backup.busy}
+                onClick={() => void backup.forget()}
+              >
+                Forget
+              </button>
+            )}
+          </div>
+        </Row>
+
+        {backup.available && backup.readiness !== 'unset' && (
+          <Row
+            label="Last backup"
+            hint={
+              backup.journal.lastError
+                ? backup.journal.lastError
+                : backup.readiness === 'needs-permission'
+                  ? 'The browser needs one click before it will write to that folder again. It forgets the permission each time it restarts; the macOS app does not.'
+                  : 'Written automatically. Pressing the button does the same thing immediately.'
+            }
+          >
+            <div className="flex flex-wrap items-center justify-end gap-2">
+              <span
+                className={`font-mono text-2xs ${
+                  backup.journal.lastError ? 'text-bad' : 'text-ok'
+                }`}
+              >
+                {backup.journal.lastError ? '!' : '\u2713'} {sinceLabel(backup.journal.lastOkAt)}
+              </span>
+              {backup.journal.lastBytes != null && (
+                <span className="font-mono text-2xs text-ink-500">
+                  {formatBytes(backup.journal.lastBytes)}
+                </span>
+              )}
+              {backup.readiness === 'needs-permission' ? (
+                <button
+                  type="button"
+                  className="btn"
+                  disabled={backup.busy}
+                  onClick={() => void backup.resume()}
+                >
+                  Resume
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  className="btn"
+                  disabled={backup.busy}
+                  onClick={() => {
+                    void backup.run().then((outcome) => {
+                      if (!outcome) return;
+                      setStatus(
+                        outcome.status === 'written'
+                          ? { tone: 'ok', text: `Backed up ${formatBytes(outcome.bytes)}.` }
+                          : outcome.status === 'conflict'
+                            ? {
+                                tone: 'bad',
+                                text: 'That folder holds more progress than this machine. Restore from it, or overwrite it deliberately.',
+                              }
+                            : outcome.status === 'failed'
+                              ? { tone: 'bad', text: outcome.error }
+                              : { tone: 'bad', text: 'Nothing was written.' },
+                      );
+                    });
+                  }}
+                >
+                  Back up now
+                </button>
+              )}
+            </div>
+          </Row>
+        )}
+
+        {backup.conflict && (
+          <Row
+            label="Folder is ahead"
+            hint={`That folder holds ${backup.conflict.file.reviews} reviews; this machine has ${backup.conflict.local.reviews}. Automatic backups are paused so the better copy is not overwritten. Restoring replaces everything here. Overwriting replaces everything there, keeping one rotated copy behind it.`}
+          >
+            <div className="flex flex-wrap items-center justify-end gap-2">
+              <button
+                type="button"
+                className="btn"
+                disabled={backup.busy}
+                onClick={() => {
+                  void backup.restore().then((text) => setStatus({ tone: 'ok', text }));
+                }}
+              >
+                Restore from folder
+              </button>
+              <button
+                type="button"
+                className="btn"
+                disabled={backup.busy}
+                onClick={() => {
+                  if (
+                    !window.confirm(
+                      'The folder holds more progress than this machine. Overwriting replaces it with what is here. The previous backup is kept alongside as sprachwerk-progress.previous.json. Continue?',
+                    )
+                  )
+                    return;
+                  void backup.run({ force: true }).then(() => {
+                    setStatus({ tone: 'ok', text: 'Folder overwritten.' });
+                  });
+                }}
+              >
+                Overwrite anyway
+              </button>
+            </div>
+          </Row>
+        )}
 
         {/* Whether the browser may delete this data is the single most
             consequential fact about it, and until now it was invisible. It sits

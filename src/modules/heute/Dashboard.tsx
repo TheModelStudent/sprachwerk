@@ -15,6 +15,7 @@ import { PlanCard } from '../produce/PlanRunner';
 import { exportReminder } from '../../srs/report';
 import { exportProgress, suggestedFilename } from '../../db/transfer';
 import { saveJson } from '../../lib/download';
+import { sinceLabel, useBackup } from '../../lib/useBackup';
 
 interface Snapshot {
   counts: QueueCounts;
@@ -24,15 +25,100 @@ interface Snapshot {
   retention: { reviews: number; retained: number; rate: number } | null;
 }
 
+/** One banner shape, because two stacked warnings get read as wallpaper. */
+function Warning({
+  tone,
+  text,
+  action,
+  onDismiss,
+}: {
+  tone: 'almost' | 'bad';
+  text: string;
+  action?: { label: string; run: () => void };
+  onDismiss?: () => void;
+}) {
+  const colour = tone === 'bad' ? 'border-bad/40 bg-bad/10 text-bad' : 'border-almost/40 bg-almost/10 text-almost';
+  return (
+    <div className={`mb-5 flex flex-wrap items-center gap-3 rounded-lg border p-4 ${colour}`}>
+      <p className="min-w-0 flex-1 text-2xs leading-relaxed">{text}</p>
+      {action && (
+        <button type="button" onClick={action.run} className="btn shrink-0 text-2xs">
+          {action.label}
+        </button>
+      )}
+      {onDismiss && (
+        <button
+          type="button"
+          onClick={onDismiss}
+          className="shrink-0 text-2xs text-ink-600 hover:text-ink-300"
+        >
+          Later
+        </button>
+      )}
+    </div>
+  );
+}
+
 /**
- * All progress lives in one browser's IndexedDB, which a cleared cache erases
- * without warning. The nudge is measured from the last export rather than shown
- * on a timer, so acting on it makes it disappear.
+ * The one banner about losing everything.
+ *
+ * Order matters. A backup that has stopped is worse than never having set one
+ * up, because the learner believes they are covered; it is shown in red and
+ * cannot be dismissed into silence by having once pressed Export. A backup that
+ * is working is the one case where nothing is shown at all: a copy does exist
+ * somewhere else, which is exactly what the old nudge was asking for.
  */
-function ExportReminderBanner() {
+function DataSafetyBanner() {
+  const navigate = useNavigate();
   const settings = useSettings((state) => state.settings);
   const [dismissed, setDismissed] = useState(false);
+  const backup = useBackup();
   const reminder = exportReminder(settings.lastExportAt);
+
+  const toSettings = { label: 'Fix in Settings', run: () => navigate('/settings') };
+
+  if (backup.conflict) {
+    return (
+      <Warning
+        tone="bad"
+        text={`Backups are paused. The folder holds ${backup.conflict.file.reviews} reviews and this machine has ${backup.conflict.local.reviews}, so writing would overwrite the better copy.`}
+        action={toSettings}
+      />
+    );
+  }
+
+  if (backup.readiness === 'needs-permission') {
+    return (
+      <Warning
+        tone="bad"
+        text="Backups are paused — the browser forgot its permission for your backup folder when it restarted. One click restores it."
+        action={toSettings}
+      />
+    );
+  }
+
+  if (backup.journal.lastError) {
+    return (
+      <Warning
+        tone="bad"
+        text={`The last backup failed: ${backup.journal.lastError}`}
+        action={toSettings}
+      />
+    );
+  }
+
+  // Working, and recent enough that nothing needs saying.
+  if (backup.readiness === 'ready' && backup.journal.lastOkAt !== null) {
+    const stale = Date.now() - backup.journal.lastOkAt > 7 * 86_400_000;
+    if (!stale) return null;
+    return (
+      <Warning
+        tone="almost"
+        text={`Your backup folder was last written ${sinceLabel(backup.journal.lastOkAt)}. Nothing has been copied out of this machine since.`}
+        action={toSettings}
+      />
+    );
+  }
 
   if (!reminder.due || dismissed) return null;
 
@@ -42,23 +128,20 @@ function ExportReminderBanner() {
   };
 
   return (
-    <div className="mb-5 flex flex-wrap items-center gap-3 rounded-lg border border-almost/40 bg-almost/10 p-4">
-      <p className="min-w-0 flex-1 text-2xs leading-relaxed text-almost">
-        {reminder.daysSince === null
+    <Warning
+      tone="almost"
+      text={
+        reminder.daysSince === null
           ? 'You have never exported your progress. It lives only on this device — nothing anywhere else has a copy.'
-          : `Last export was ${reminder.daysSince} days ago. Everything lives only on this device.`}
-      </p>
-      <button type="button" onClick={() => void download()} className="btn shrink-0 text-2xs">
-        Export now
-      </button>
-      <button
-        type="button"
-        onClick={() => setDismissed(true)}
-        className="shrink-0 text-2xs text-ink-600 hover:text-ink-300"
-      >
-        Later
-      </button>
-    </div>
+          : `Last export was ${reminder.daysSince} days ago. Everything lives only on this device.`
+      }
+      action={
+        backup.available
+          ? { label: 'Set up a backup folder', run: () => navigate('/settings') }
+          : { label: 'Export now', run: () => void download() }
+      }
+      onDismiss={() => setDismissed(true)}
+    />
   );
 }
 
@@ -121,7 +204,7 @@ export function Dashboard() {
 
   return (
     <div className="mx-auto max-w-2xl">
-      <ExportReminderBanner />
+      <DataSafetyBanner />
 
       <header className="mb-8">
         <h1 className="text-lg font-medium text-ink-50">Heute</h1>
